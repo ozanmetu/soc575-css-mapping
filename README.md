@@ -13,3 +13,7 @@ Exploratory mapping of **WHO** produces Computational Social Science (RQ1) and *
 - **Honesty:** Staggered launch years mean early periods have zero/low counts for newer venues; abstract-level coding can compress theory.
 - **Justice & Diversity:** English-language, venue-bounded OpenAlex indexing under-represents non-English, Global South, and non-journal CSS work.
 - **Resilience:** All filter rules, model names/dates, and manual audit checks are logged in `docs/decision-log.md` and `code/llm_coding_prompt.md`.
+
+## Data Strategy
+-Raw OpenAlex metadata exports for the four included journals (EPJ Data Science, Big Data & Society, Journal of Computational Social Science, and Journal of Social Computing) are stored in docs/raw. 
+-To keep this first-time course project manageable, the corpus includes only post-2009 journals—excluding Social Science Computer Review (pre-2009) and JASSS (focused primarily on computer simulation rather than data-driven CSS).
