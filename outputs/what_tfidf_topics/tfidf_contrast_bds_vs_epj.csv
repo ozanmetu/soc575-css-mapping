@@ -1,0 +1,31 @@
+﻿side,term,tfidf_diff
+Big Data & Society,data,0.4037
+Big Data & Society,ai,0.1118
+Big Data & Society,big,0.1103
+Big Data & Society,big data,0.0976
+Big Data & Society,digital,0.096
+Big Data & Society,article,0.0864
+Big Data & Society,algorithmic,0.0752
+Big Data & Society,intelligence,0.0543
+Big Data & Society,practices,0.0541
+Big Data & Society,artificial,0.0518
+Big Data & Society,governance,0.051
+Big Data & Society,artificial intelligence,0.0501
+Big Data & Society,surveillance,0.0468
+Big Data & Society,research,0.0451
+Big Data & Society,technologies,0.043
+EPJ Data Science,network,-0.1801
+EPJ Data Science,networks,-0.1483
+EPJ Data Science,social,-0.1274
+EPJ Data Science,mobility,-0.1011
+EPJ Data Science,patterns,-0.0996
+EPJ Data Science,using,-0.0956
+EPJ Data Science,time,-0.0903
+EPJ Data Science,information,-0.0896
+EPJ Data Science,based,-0.0885
+EPJ Data Science,results,-0.0866
+EPJ Data Science,model,-0.0844
+EPJ Data Science,online,-0.0766
+EPJ Data Science,different,-0.0742
+EPJ Data Science,temporal,-0.0708
+EPJ Data Science,large,-0.0701

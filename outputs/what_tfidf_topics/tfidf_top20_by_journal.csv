@@ -1,0 +1,81 @@
+﻿journal,rank,term,tfidf_score
+Big Data & Society,1,data,0.7618
+Big Data & Society,2,social,0.156
+Big Data & Society,3,digital,0.1417
+Big Data & Society,4,ai,0.1408
+Big Data & Society,5,big,0.1222
+Big Data & Society,6,research,0.1215
+Big Data & Society,7,big data,0.1055
+Big Data & Society,8,article,0.1042
+Big Data & Society,9,public,0.0882
+Big Data & Society,10,algorithmic,0.0821
+Big Data & Society,11,analysis,0.0819
+Big Data & Society,12,paper,0.0767
+Big Data & Society,13,study,0.0765
+Big Data & Society,14,systems,0.0761
+Big Data & Society,15,use,0.07
+Big Data & Society,16,practices,0.0676
+Big Data & Society,17,intelligence,0.0631
+Big Data & Society,18,political,0.0631
+Big Data & Society,19,new,0.062
+Big Data & Society,20,work,0.0617
+EPJ Data Science,1,data,0.3581
+EPJ Data Science,2,social,0.2834
+EPJ Data Science,3,network,0.1981
+EPJ Data Science,4,networks,0.1606
+EPJ Data Science,5,based,0.1497
+EPJ Data Science,6,study,0.1409
+EPJ Data Science,7,using,0.1379
+EPJ Data Science,8,information,0.1349
+EPJ Data Science,9,analysis,0.1297
+EPJ Data Science,10,different,0.1178
+EPJ Data Science,11,time,0.1165
+EPJ Data Science,12,online,0.1109
+EPJ Data Science,13,patterns,0.1106
+EPJ Data Science,14,model,0.1102
+EPJ Data Science,15,results,0.1066
+EPJ Data Science,16,mobility,0.1063
+EPJ Data Science,17,human,0.101
+EPJ Data Science,18,media,0.0997
+EPJ Data Science,19,large,0.0987
+EPJ Data Science,20,users,0.0902
+Journal of Computational Social Science,1,social,0.3428
+Journal of Computational Social Science,2,data,0.261
+Journal of Computational Social Science,3,analysis,0.2034
+Journal of Computational Social Science,4,media,0.1923
+Journal of Computational Social Science,5,study,0.1765
+Journal of Computational Social Science,6,using,0.1718
+Journal of Computational Social Science,7,based,0.1635
+Journal of Computational Social Science,8,model,0.1626
+Journal of Computational Social Science,9,social media,0.1347
+Journal of Computational Social Science,10,online,0.1338
+Journal of Computational Social Science,11,learning,0.1319
+Journal of Computational Social Science,12,information,0.118
+Journal of Computational Social Science,13,network,0.1161
+Journal of Computational Social Science,14,models,0.1115
+Journal of Computational Social Science,15,language,0.1059
+Journal of Computational Social Science,16,news,0.1031
+Journal of Computational Social Science,17,results,0.0985
+Journal of Computational Social Science,18,users,0.0975
+Journal of Computational Social Science,19,approach,0.0966
+Journal of Computational Social Science,20,political,0.0938
+Journal of Social Computing,1,social,0.3762
+Journal of Social Computing,2,data,0.2314
+Journal of Social Computing,3,model,0.1765
+Journal of Social Computing,4,based,0.1731
+Journal of Social Computing,5,analysis,0.1532
+Journal of Social Computing,6,information,0.1432
+Journal of Social Computing,7,study,0.1348
+Journal of Social Computing,8,network,0.1265
+Journal of Social Computing,9,networks,0.1215
+Journal of Social Computing,10,ethics,0.1165
+Journal of Social Computing,11,ai,0.1115
+Journal of Social Computing,12,using,0.1099
+Journal of Social Computing,13,research,0.1049
+Journal of Social Computing,14,learning,0.1032
+Journal of Social Computing,15,results,0.0966
+Journal of Social Computing,16,systems,0.0966
+Journal of Social Computing,17,human,0.0949
+Journal of Social Computing,18,tech,0.0931
+Journal of Social Computing,19,models,0.0916
+Journal of Social Computing,20,paper,0.0899
