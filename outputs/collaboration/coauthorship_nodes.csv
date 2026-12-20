@@ -1,0 +1,5722 @@
+﻿author,n_papers,degree,in_largest_component,is_isolate
+Bruno Lepri,18,76,True,False
+Alessandro Vespignani,6,49,True,False
+John S. Brownstein,2,44,True,False
+Laurent Hébert‐Dufresne,3,41,True,False
+Alex Pentland,12,41,True,False
+Samuel V. Scarpino,2,39,True,False
+Jonathan Michael Read,2,38,True,False
+David R. Harper,1,35,True,False
+Christian Stefansen,1,35,True,False
+David L. Swerdlow,1,35,True,False
+Derek J. Smith,1,35,True,False
+Deborah Thompson,1,35,True,False
+Geoffrey Colin Fairchild,1,35,True,False
+Hannah Eleanor Clapham,1,35,True,False
+Gabriel J. Milinovich,1,35,True,False
+Elaine Okanyene Nsoesie,1,35,True,False
+Amy Wesolowski,1,35,True,False
+Lyn Finelli,1,35,True,False
+Marc Lipsitch,1,35,True,False
+Philip M. Polgreen,1,35,True,False
+Michael A. Johansson,1,35,True,False
+Michael J. Paul,1,35,True,False
+Nicholas Generous,1,35,True,False
+Marisa Bargsten,1,35,True,False
+Lauren W. Ancel,1,35,True,False
+Lauren A Castro,1,35,True,False
+Kevin Konty,1,35,True,False
+Reid Priedhorsky,1,35,True,False
+Stephen G. Eubank,1,35,True,False
+Dylan B. George,1,35,True,False
+Donald R. Olson,1,35,True,False
+Derek A. T. Cummings,1,35,True,False
+Isabel Rodríguez-Barraquer,1,35,True,False
+Benjamin M. Althouse,1,35,True,False
+Sara Y. Del Valle,1,35,True,False
+John W. Ayers,1,35,True,False
+Jan Baumbach,1,35,True,False
+Joseph D Miller,1,35,True,False
+Ciro Cattuto,8,31,True,False
+Burkhard Schäfer,3,30,False,False
+David García,9,29,True,False
+Emilio Ferrara,15,28,True,False
+Renaud Lambiotte,11,27,True,False
+Hyejin Youn,3,27,True,False
+Daniele Quercia,12,27,True,False
+Fujio Toriumi,9,24,True,False
+Márton Karsai,7,24,True,False
+Rossano Schifanella,7,24,True,False
+Filippo Menczer,10,24,True,False
+Mirco Musolesi,9,23,True,False
+Giulio Rossetti,7,23,True,False
+Jingjing Qu,4,22,True,False
+Alain Barrat,6,22,True,False
+Yang Chen,3,21,True,False
+Iyad Rahwan,6,21,True,False
+José J. Ramasco,4,21,True,False
+Christopher M. Danforth,8,21,True,False
+Gerardo Íñiguez,5,21,True,False
+Katharine M. Donato,3,21,False,False
+Leo Ferres,8,21,True,False
+Allen Ka Loon Cheung,1,20,True,False
+Luca Maria Aiello,8,20,True,False
+Marta C. González,7,20,True,False
+WooJoong Kim,1,20,True,False
+Junghun Chae,1,20,True,False
+Marcelo Mendoza,3,20,True,False
+Nam Kyu Kang,1,20,True,False
+Peter Sheridan Dodds,7,20,True,False
+Lisa Singh,3,20,False,False
+Manoj Chamlagain,1,20,True,False
+Kwangryul Baek,1,20,True,False
+Woo Jin Jung,1,20,True,False
+Juneil Jang,1,20,True,False
+Giju Jung,1,20,True,False
+André Panisson,5,20,True,False
+Dawoon Jeong,1,20,True,False
+Ye‐Gi Lee,1,20,True,False
+Cheol-Min Ghim,1,20,True,False
+Yong‐Su Jin,1,20,True,False
+Chanwoo Kim,1,20,True,False
+Jonghyeok Shin,1,20,True,False
+Roktaek Lim,1,20,True,False
+Jae Won Lee,1,20,True,False
+Hyun Gi Koh,1,20,True,False
+Pan‐Jun Kim,1,20,True,False
+Sangdo Yook,1,20,True,False
+Nicola Perra,7,19,True,False
+Esteban Moro,5,19,True,False
+Tommaso Venturini,7,19,True,False
+Kimmo K. Kaski,9,19,True,False
+Manuel Cebrián,7,19,True,False
+Morgan R. Frank,3,18,True,False
+Shlomo Havlin,4,18,True,False
+Sune Lehmann,8,18,True,False
+Simone Centellegher,3,18,True,False
+Bruno Gonçalves,5,17,True,False
+Michele Vescovi,3,17,True,False
+Jar‐Der Luo,4,17,True,False
+Daqing Li,3,17,True,False
+Michele Tizzoni,4,17,True,False
+Andrea Baronchelli,5,17,True,False
+Andreas Kaltenbrunner,6,16,True,False
+Javier Borge‐Holthoefer,7,16,True,False
+Xiaoming Fu,5,16,True,False
+Armando Bazzani,3,16,True,False
+Taha Yasseri,8,16,True,False
+Burçin Bozkaya,4,16,True,False
+Heike Felzmann,2,16,False,False
+Kristina Lerman,7,16,True,False
+Michele Vespe,2,16,True,False
+Carlos Gershenson,3,16,True,False
+Amelia Acker,3,16,False,False
+Hui Zou,3,16,True,False
+Yaguang Liu,1,15,False,False
+Fosca Giannotti,6,15,True,False
+Ali Arab,2,15,False,False
+Alessandro Fabbri,2,15,True,False
+Alex David Singleton,2,15,False,False
+Helge Marahrens,2,15,False,False
+Jenny Park,1,15,False,False
+Aldo Vannelli,2,15,True,False
+Massimo Stella,4,15,True,False
+Bernardo Medeiros,1,15,False,False
+Colin Hwang,1,15,False,False
+Xiaowen Dong,4,15,True,False
+Daniela Paolotti,4,15,True,False
+Chiara Mizzi,2,15,True,False
+Eliza Salamon,1,15,False,False
+Christian Katzenbach,5,15,False,False
+Mohamed Ahmed,1,15,False,False
+Andrew J. Reagan,4,15,True,False
+Johannes Müller,2,15,False,False
+Mattea Whitlow,1,15,False,False
+Ameeta Agrawal,1,15,False,False
+Lina Laghzaoui,1,15,False,False
+Munmun De Choudhury,2,15,True,False
+Rich Pihlstrom,1,15,False,False
+Nathan Wycoff,2,15,False,False
+Javier Garcia‐Bernardo,3,15,False,False
+Kate Liggio,1,15,False,False
+Qingyuan Gong,2,15,True,False
+Alina Sîrbu,3,15,True,False
+Mariano G. Beiró,5,15,True,False
+Kazutoshi Sasahara,7,15,True,False
+Riccardo Gallotti,5,14,True,False
+John S. P. Tulloch,1,14,False,False
+Sally Sheard,1,14,False,False
+Albert Ali Salah,3,14,True,False
+Luca Pappalardo,4,14,True,False
+Hendramoorthy Maheswaran,1,14,False,False
+Liubov Tupikina,3,14,True,False
+Mason A. Porter,4,14,True,False
+Chris Kypridemos,1,14,False,False
+Andrew P. Morse,1,14,False,False
+Patrícia Gonçalves da Conceição Rossini,1,14,False,False
+Max Craglia,2,14,True,False
+Elena Musi,1,14,False,False
+Marta Sales‐Pardo,6,14,False,False
+Onur Varol,6,14,True,False
+Roger Guimerà,6,14,False,False
+Marina Micheli,2,14,True,False
+Francisco Rowe,1,14,False,False
+Frances Darlington‐Pollock,1,14,False,False
+Eduard Fosch‐Villaronga,3,14,False,False
+Mark Alan Green,1,14,False,False
+Andrew D. Davies,1,14,False,False
+János Kertész,6,14,True,False
+Luca Luceri,6,14,True,False
+Emily Dearden,1,14,False,False
+Eduardo Graells-Garrido,5,14,True,False
+Roberto Vivancos,1,14,False,False
+Weihua Li,4,14,True,False
+Kiyoshi Izumi,4,14,False,False
+Darren Charles,1,14,False,False
+Yu Liu,3,14,True,False
+Aleksandra Urman,6,13,False,False
+Àlex Arenas,4,13,True,False
+Lolian Shtembari,1,13,False,False
+Christo Wilson,1,13,False,False
+Christoph Wiesinger,1,13,False,False
+Cora Lundgren,1,13,False,False
+Naim Bro,2,13,True,False
+Vance Ricks,1,13,False,False
+Uljana Apel,1,13,False,False
+Niall O’Brolchain,1,13,False,False
+Matthias Neumair,1,13,False,False
+Nicholas Miklaucic,1,13,False,False
+Ryan Baylon,1,13,False,False
+Ronald L. Sandler,1,13,False,False
+Atte Oksanen,2,13,True,False
+Stephan Andrew Meighen-Berger,1,13,False,False
+Su-ming Khoo,1,13,False,False
+Rónán Kennedy,1,13,False,False
+Adam Wisniewski-Jensen,1,13,False,False
+Aisling de Paor,1,13,False,False
+Mark K. Wells,1,13,False,False
+Elisa Resconi,1,13,False,False
+Felix Muzny,1,13,False,False
+Dirk Helbing,4,13,False,False
+Kalina Bontcheva,5,13,False,False
+Licia Capra,6,13,True,False
+Meica Magnani,1,13,False,False
+Joris Mulder,3,13,False,False
+Augustine Okolie,1,13,False,False
+John Basl,1,13,False,False
+Andrea Turcati,1,13,False,False
+Muki Haklay,1,13,False,False
+Julia Pollmann,1,13,False,False
+Michael J. Hogan,1,13,False,False
+John Danaher,1,13,False,False
+Christian Haack,1,13,False,False
+Gerald Owen Schaefer,2,13,False,False
+Stefan Schönert,1,13,False,False
+John Morison,1,13,False,False
+Chris Noone,1,13,False,False
+Salvatore Citraro,4,13,True,False
+Hui Jin Toh,2,13,False,False
+Matthew Kopec,1,13,False,False
+Anthony Behan,1,13,False,False
+Kevin Mills,1,13,False,False
+T. R. Pollmann,1,13,False,False
+Maria Helen Murphy,1,13,False,False
+Marco De Nadai,2,13,True,False
+Roben Torosyan,1,13,False,False
+Kalpana Shankar,1,13,False,False
+Giovanni Zattera,1,13,False,False
+Thomas Louf,3,12,True,False
+Alexander Kotsev,1,12,True,False
+Alessio Tartaro,1,12,True,False
+J. Philipose,1,12,True,False
+Inge Panneels,1,12,False,False
+Ingrid Schneider,1,12,True,False
+Ingi Helgason,1,12,False,False
+Caroline Margaux Gevaert,1,12,True,False
+Mehrab Bin Morshed,1,12,True,False
+Zaffar Sadiq Mohamed-Ghouse,1,12,True,False
+Aurelia Tamò‐Larrieux,4,12,False,False
+Loreto Bravo,4,12,True,False
+Chris Elsden,1,12,False,False
+Hyeokhyen Kwon,1,12,True,False
+Yoshi Fujiwara,3,12,False,False
+Sonia Sargolzaei,1,12,True,False
+Stefano Cresci,4,12,True,False
+Yulai Cui,1,12,True,False
+Chris Speed,1,12,False,False
+Sandro Rambaldi,2,12,True,False
+Steven Drost,1,12,False,False
+Frank W. Takes,4,12,False,False
+Bahador Saket,1,12,True,False
+Nicola Osborne,1,12,False,False
+Mary Carman,1,12,True,False
+Xiao Fan Liu,3,12,False,False
+Rémy Cazabet,2,12,True,False
+Sven Schade,1,12,True,False
+Susan Lechelt,1,12,False,False
+Fabio Pianesi,2,12,True,False
+Stephen R. Coleman,1,12,False,False
+Marco Ortu,3,12,True,False
+Fabrizio Antonelli,2,12,True,False
+Gregory D. Abowd,1,12,True,False
+Devashru Patel,1,12,True,False
+Yukie Sano,3,12,True,False
+Kathy Tran,1,12,True,False
+Rob Procter,2,12,False,False
+Thomas Plötz,1,12,True,False
+Briana Pegado,1,12,False,False
+Lea A. Shanley,1,12,True,False
+Pip Thornton,1,12,False,False
+Lorenzo Candeago,2,12,True,False
+Rania Elsayed Ibrahim,1,12,True,False
+Eaman Jahani,2,12,True,False
+Luke Sloan,2,12,False,False
+Michael Smyth,1,12,False,False
+Claudia Wagner,4,12,True,False
+Vedant Das Swain,1,12,True,False
+Emily Daemen,1,12,True,False
+Jichang Zhao,3,12,True,False
+Michael T. Zimmer,2,12,False,False
+Jari Saramäki,6,12,True,False
+Yexin Tian,1,12,True,False
+Hideaki Aoyama,3,12,False,False
+Melissa M. Terras,1,12,False,False
+Salvatore Miccichè,3,11,False,False
+Fabio Saracco,5,11,True,False
+Yamir Moreno,5,11,True,False
+Marian-Andrei Rizoiu,6,11,False,False
+Hiroyasu Inoue,5,11,False,False
+Şükrü Atsızelti,1,11,False,False
+Shangqian Ma,1,11,False,False
+James E. Bennett,1,11,False,False
+Shuzhen Xiong,1,11,False,False
+Bilgeçağ Aydoğdu,2,11,True,False
+Kathleen M. Carley,9,11,False,False
+Angela Ballantyne,1,11,False,False
+Jialin Wang,1,11,False,False
+Petter Holme,4,11,True,False
+Daniel M. Romero,4,11,True,False
+Ye Wu,2,11,False,False
+Pablo Aragón,2,11,True,False
+Z J Liu,2,11,False,False
+Carlos Sarraute,2,11,True,False
+Serene Ai Kiang Ong,1,11,False,False
+Jan Dimter,1,11,True,False
+Siyu Liu,1,11,False,False
+Sanja Šćepanović,4,11,True,False
+Helen Kennedy,4,11,False,False
+Giancarlo Ruffo,4,11,True,False
+Xianzheng Huang,1,11,False,False
+Emirhan Delen,1,11,False,False
+Murat Koyuncu,1,11,False,False
+Micheli Davide,1,11,True,False
+Hywel T. P. Williams,3,11,True,False
+Erdem Yörük,1,11,False,False
+Jiawang Mo,1,11,False,False
+Yvonne Doyle,1,11,False,False
+Jisun An,4,11,True,False
+Dino Pedreschi,4,11,True,False
+Carlos Rodríguez‐Sickert,3,11,True,False
+Song Yu,1,11,False,False
+Michael D Brauer,1,11,False,False
+Ali Hürriyetoğlu,1,11,False,False
+Ainsley Janelle Newson,1,11,False,False
+Tony A Blakely,1,11,False,False
+Tolga Etgü,1,11,False,False
+Esra Süel,1,11,False,False
+Mohammad‐Reza Feizi‐Derakhshi,2,11,False,False
+Meysam Alizadeh,2,11,True,False
+Buju Long,1,11,False,False
+Yiwen Li,1,11,False,False
+Emily Muller,1,11,False,False
+Hua Zheng,1,11,False,False
+Hernan Valdivieso,1,11,True,False
+Stacy M. Carter,1,11,False,False
+Stefano Sinigardi,1,11,True,False
+Axel Reyes,1,11,True,False
+Xiaochun Hu,1,11,False,False
+Nico Curti,1,11,True,False
+Andrew W.T. Lau,1,11,False,False
+Spyridon Spyratos,2,11,True,False
+Stefano Maria Iacus,2,11,True,False
+Hans Löbel,1,11,True,False
+Yiyi Tao,1,11,False,False
+Vicki Xafis,1,11,False,False
+E Shyong Tai,1,11,False,False
+Ingmar G. Weber,3,11,True,False
+Ziyuan Zhang,1,11,False,False
+Na Huang,1,11,False,False
+Manuel García–Herranz,3,11,True,False
+Dhiraj Murthy,3,11,False,False
+Meeyoung Cha,3,11,True,False
+Michele Starnini,3,11,True,False
+Camila Vera,1,11,True,False
+Joreintje Dingena Mackenbach,1,11,False,False
+John William Lynch,1,11,False,False
+Junjie Wu,2,11,True,False
+Lei Dong,2,11,True,False
+Liang Lu,1,11,False,False
+Francesca Lucchini,1,11,True,False
+Flavio Bertini,1,11,True,False
+Fei Lun,1,11,False,False
+Felipe Gutiérrez,1,11,True,False
+Anja Mizdrak,1,11,False,False
+Ricky Nathvani,1,11,False,False
+Yujian Gan,1,11,False,False
+Guofeng Sun,1,11,False,False
+Guolin Han,1,11,False,False
+Emília Gómez,2,11,True,False
+Rachele Luzi,1,11,True,False
+Kexin Wang,1,11,False,False
+Zhihua Pan,1,11,False,False
+Fırat Duruşan,1,11,False,False
+Gabriel Cuchacovic,1,11,True,False
+Giulia Venturi,1,11,True,False
+Giuliano Muratore,1,11,True,False
+Ariane Middel,1,11,False,False
+David Rushing Dewhurst,3,11,True,False
+Nicolás Alvarado,1,11,True,False
+Annette Braunack‐Mayer,1,11,False,False
+Andrea Passerini,3,11,True,False
+Francesco Pierri,4,11,True,False
+Qi Ke,1,11,False,False
+Tamra Lysaght,1,11,False,False
+Joshua R. Minot,3,11,True,False
+Yi Cai,1,11,False,False
+Cong Liu,1,11,False,False
+Osman Mutlu,1,11,False,False
+Majid Ezzati,1,11,False,False
+Chris Degeling,1,11,False,False
+Sergio Toro,1,11,True,False
+Mehmet Emre Gürsoy,1,11,False,False
+Mehmet Fuat Kina,1,11,False,False
+Melih Can Yardı,1,11,False,False
+Thayer Alshaabi,3,11,True,False
+Hao Chen,3,11,True,False
+Özgen Yıldız,1,11,False,False
+Aleksandar Tomašević,3,10,False,False
+Kunhao Yang,3,10,True,False
+Angelica Maria Maineri,1,10,False,False
+Tetsuya Takiguchi,3,10,False,False
+Brian H. Spitzberg,3,10,False,False
+Yusi Ramadian,1,10,True,False
+Seyit Höcük,1,10,False,False
+Adriënne M. Mendrik,1,10,False,False
+Nobuyasu Ito,5,10,False,False
+Àngel Puyol,1,10,False,False
+Christos Nicolaides,3,10,True,False
+Patrick Kiio Munywoki,1,10,True,False
+Malvina Nissim,1,10,False,False
+Cristian Moyano-Fernández,1,10,False,False
+Takashi Kamihigashi,3,10,False,False
+Ariel Guersenzvaig,1,10,False,False
+Misako Takayasu,3,10,True,False
+Rosario Nunzio Mantegna,2,10,False,False
+David Rodríguez‐Arias,1,10,False,False
+Kasia Karpińska,1,10,False,False
+Dorothy Koech,1,10,True,False
+Ming‐Hsiang Tsou,3,10,False,False
+David Casacuberta,1,10,False,False
+Gert Stulp,1,10,False,False
+Eckehard Olbrich,2,10,False,False
+Tom Emery,1,10,False,False
+Andrea Failla,2,10,True,False
+Michele Caraviello,1,10,True,False
+Jinhui Chen,3,10,False,False
+David James Nokes,1,10,True,False
+Vedran Sekara,3,10,True,False
+Paulina Pankowska,1,10,False,False
+Елизавета Сивак,1,10,False,False
+Chiara Leonardi,1,10,True,False
+Silvia Bartolucci,3,10,True,False
+Gemma Newlands,4,10,False,False
+Jorge P. Rodríguez,2,10,True,False
+Nuria M Oliver,1,10,True,False
+Xun Li,2,10,True,False
+Alexandre Bovet,3,10,True,False
+Weipan Xu,2,10,True,False
+Alessandro Flammini,4,10,True,False
+Yuan Zhang,3,10,True,False
+Alicia de Manuel,1,10,False,False
+Alberto Bracci,2,10,True,False
+Jon Rueda,1,10,False,False
+Weiwei Gu,3,10,True,False
+Feng Liu,2,10,False,False
+Katie L. Harron,2,10,False,False
+Marija Mitrović Dankulov,2,10,False,False
+Ana Vranić,2,10,False,False
+Timothy Kinyanjui,1,10,True,False
+Pier Luigi Sacco,2,10,True,False
+Jo Bates,4,10,False,False
+Luca Cappa,1,10,True,False
+Milosch Meriac,1,10,True,False
+Moses Chapa Kiti,1,10,True,False
+Akira Matsui,4,10,True,False
+Frank Schweitzer,5,10,True,False
+Janet Delgado,1,10,False,False
+Shengmin Guo,2,10,True,False
+Iris Parra Jounou,1,10,False,False
+Haohui Chen,3,10,True,False
+Susan Oman,2,10,False,False
+Txetxu Ausín,1,10,False,False
+John Bryden,4,10,True,False
+Maite Cruz-Piqueras,1,10,False,False
+Claudio Juan Tessone,4,10,True,False
+Cristián Candia,4,10,True,False
+Hideki Takayasu,3,10,True,False
+Diletta Goglia,2,9,True,False
+Lorenzo Lucchini,2,9,True,False
+Emilio Zagheni,2,9,False,False
+Kelly Kiki,1,9,False,False
+Donna M. Rizzo,1,9,False,False
+Christoph Lutz,4,9,False,False
+Aamena Alshamsi,2,9,True,False
+Patrick Gildersleve,3,9,True,False
+Tianyu Wen,1,9,True,False
+Valentina Pansanella,2,9,True,False
+Guido Caldarelli,3,9,True,False
+Yuwei Zhang,1,9,True,False
+Edward Prutzer,1,9,False,False
+Adam Edwards,1,9,False,False
+Michael Szell,2,9,True,False
+Quan Bai,2,9,True,False
+Kunal Bhattacharya,5,9,True,False
+Scott A. Hale,4,9,True,False
+Dori Patay,1,9,False,False
+Darja Cvetković,1,9,False,False
+Mikko Kivelä,3,9,True,False
+Donal Bisanzio,1,9,True,False
+Nicholas Frank,1,9,False,False
+Asim Zia,1,9,False,False
+Bhavna Joshi,1,9,False,False
+T. Alex Perkins,1,9,True,False
+Robert C. Reiner,1,9,True,False
+Takwa Tissaoui,1,9,False,False
+C. A. Piña-García,2,9,True,False
+Erica Cau,2,9,True,False
+Boris Stupovski,1,9,False,False
+Eva Iris Otto,2,9,True,False
+Pavlos Sermpezis,1,9,False,False
+Md Amiruzzaman,3,9,False,False
+Elisa Omodei,3,9,True,False
+Mashenyi Chen,1,9,False,False
+Wei‐Xing Zhou,3,9,False,False
+Rubeena Zakar,1,9,True,False
+Bo LIU,1,9,False,False
+Hantao Zhao,1,9,False,False
+Zhi-Qiang Jiang,3,9,False,False
+Timothy R. Tangherlini,2,9,True,False
+Sara Tonelli,2,9,True,False
+Filitsa Ioanna I. Kouskouveli,1,9,False,False
+Pete Burnap,2,9,False,False
+David E. Clay,1,9,False,False
+William Housley,1,9,False,False
+Tien Dat Hoang,1,9,False,False
+Liwei Chen,1,9,True,False
+Thanasis Troboukis,1,9,False,False
+Fábio da Silva Gomes,1,9,False,False
+Aleksandar Bogojević,1,9,False,False
+Manlio De Domenico,4,9,True,False
+Wolfgang Alschner,1,9,False,False
+Stelios Karamanidis,1,9,False,False
+Athena I. Vakali,1,9,False,False
+Awais Hameed Khan,1,9,False,False
+John T. McMaine,1,9,False,False
+Kath Albury,2,9,False,False
+Haohui Lu,1,9,False,False
+Xing Chen,1,9,False,False
+Wen Xuan Zheng,1,9,True,False
+Dušan Vudragović,1,9,False,False
+Omer F. Rana,1,9,False,False
+Ye Zhao,3,9,False,False
+Xinyue Ye,3,9,False,False
+Clio Andris,3,9,True,False
+David L. Smith,1,9,True,False
+Hui Hui,1,9,True,False
+Antonis Galanopoulos,1,9,False,False
+Jiuxin Cao,1,9,False,False
+Eva Paraschou,1,9,False,False
+Miroslav Andjelković,1,9,False,False
+Zbigniew Smoreda,3,9,True,False
+Matthew L. Williams,2,9,False,False
+Anne Marie Thow,1,9,False,False
+Ali Reza Dadkhah,1,9,False,False
+Fabian Schläfli,1,9,False,False
+Holly L Rippin,1,9,False,False
+Jisu Kim,2,9,True,False
+Sara Major,2,9,False,False
+Slobodan Maletić,1,9,False,False
+Benjamin E.K. Ryan,1,9,False,False
+Olessia Y. Koltsova,2,9,False,False
+Andrés Abeliuk,2,9,True,False
+Anita Greenhill,1,9,False,False
+Moritz U. G. Kraemer,1,9,True,False
+Ingo Scholtes,3,9,True,False
+Mykola Makhortykh,4,9,False,False
+Michael Vincent Arnold,2,9,True,False
+Maaz Gardezi,1,9,False,False
+Hao Guo,2,9,True,False
+Giovanni Petri,4,9,True,False
+Hang-Hyun Jo,4,9,True,False
+Xiaomeng Shi,1,9,False,False
+Shahadat Uddin,1,9,False,False
+Alex Voß,1,9,False,False
+Juyong M. Park,6,9,False,False
+Erez Shmueli,3,9,True,False
+Daniel Monsivais,5,9,True,False
+Paolo Bajardi,2,9,True,False
+Simon Iain Hay,1,9,True,False
+Jared B. Hawkins,1,9,True,False
+Sofia Yfantidou,1,9,False,False
+Hiroshi Iyetomi,2,9,False,False
+Jeffrey Morgan,1,9,False,False
+Tyler Thrash,1,9,False,False
+Clark C. Freifeld,1,9,True,False
+Jane Lydia Adams,2,9,True,False
+Tyler J. Gray,1,9,True,False
+Ilias Dimitriadis,1,9,False,False
+Serguei Saavedra,2,9,False,False
+Christoph Hölscher,1,9,False,False
+Yan Lyu,1,9,False,False
+Tobias Blanke,7,9,True,False
+Siru Ren,1,8,True,False
+Mathieu Jacomy,5,8,True,False
+Jacob Metcalf,2,8,False,False
+Ivano Bison,2,8,True,False
+Carlos Pineda,1,8,True,False
+Siddhartha Nambiar,1,8,False,False
+Clive Unger,1,8,False,False
+Cong Li,1,8,True,False
+Sarah Pink,3,8,False,False
+Giovanni Luca Ciampaglia,3,8,True,False
+Tina Eliassi‐Rad,3,8,True,False
+Jürgen Pfeffer,3,8,False,False
+Yaneer Bar-Yam,1,8,True,False
+Yaofu Huang,1,8,True,False
+Petter Törnberg,5,8,False,False
+Przemyslaw A. Grabowicz,3,8,True,False
+Manfred Füllsack,3,8,False,False
+Naipeng Chao,1,8,False,False
+Sergio Sánchez,1,8,True,False
+Hernán A. Makse,2,8,True,False
+Jean Mark Gawron,2,8,False,False
+Jerónimo Zizumbo,1,8,True,False
+Mattia Mazzoli,1,8,True,False
+Narjes Nikzad-Khasmakhi,1,8,False,False
+Itzelle Medina-Perea,3,8,False,False
+Inho Hong,3,8,True,False
+Adam Poulsen,1,8,False,False
+Xiangyu Meng,1,8,False,False
+Xiangxian Li,1,8,False,False
+Xiang Li,1,8,True,False
+Xiao-Ke Xu,1,8,False,False
+Carmen Vaca,3,8,True,False
+Carolina Scarton,3,8,False,False
+Anne Noel,1,8,False,False
+Bart H. M. Custers,2,8,False,False
+Shangyang Mou,2,8,False,False
+Huarong Deng,1,8,False,False
+Yu‐Ru Lin,4,8,False,False
+Paolo Barucca,4,8,True,False
+Yury Kryvasheyeu,1,8,True,False
+Cecilia Mascolo,3,8,True,False
+David Abella,1,8,True,False
+Charulata Ghosh,1,8,False,False
+Davide Molteni,1,8,True,False
+Yi‐Hui Christine Huang,1,8,False,False
+Heidi M. Zinzow,1,8,False,False
+Sreenath Chalil Madathil,1,8,False,False
+Alex Chunet,1,8,True,False
+Jiaqi Wu,1,8,True,False
+Scarlet Tunney,1,8,False,False
+Wei-Jie Xiao,1,8,False,False
+Anastasios Noulas,3,8,True,False
+Yasuo Ariki,2,8,False,False
+Ollin Langle-Chimal,1,8,True,False
+Orr Levy,1,8,True,False
+Eduard Alonso‐Paulí,1,8,True,False
+Xin Gao,2,8,True,False
+Daniel L. Silver,2,8,True,False
+Majid Ramezani,1,8,False,False
+Virginia Morini,1,8,True,False
+Johann H. Martínez,1,8,True,False
+José S. Andrade,2,8,True,False
+Fausto Giunchiglia,2,8,True,False
+Leen‐Kiat Soh,2,8,False,False
+Sabitha Sudarshan,1,8,False,False
+Jiayi Deng,1,8,True,False
+Giuseppe Destefanis,2,8,True,False
+Zoleikha Jahanbakhsh-Nagadeh,1,8,False,False
+Elia Leoni,1,8,True,False
+Elisabetta Farella,1,8,True,False
+Antoni Mut-Piña,1,8,False,False
+Amy Lynn Murphy,1,8,True,False
+Zhi-Dan Zhao,1,8,False,False
+Zilong Zhao,1,8,True,False
+Hadassah Drukarch,1,8,False,False
+Alfredo J. Morales,1,8,True,False
+José A Morales,1,8,True,False
+Roger Andre Søraa,1,8,False,False
+Ali-Reza Feizi-Derakhshi,1,8,False,False
+Samuel Paul Fraiberger,1,8,True,False
+Zihao Wei,1,8,False,False
+Yu Zhang,4,8,True,False
+Elnaz Zafarani-Moattar,1,8,False,False
+Patrick J. Rosopa,1,8,False,False
+Megan Finn,2,8,False,False
+Amro Khasawneh,1,8,False,False
+Lucio Melito,1,8,True,False
+Mhairi Aitken,2,8,False,False
+Yongju Jia,1,8,False,False
+Ting Li,1,8,False,False
+Matteo Serafino,2,8,True,False
+Qiang Xue,2,8,False,False
+Pratik Shah,1,8,False,False
+Lin Zhao,1,8,False,False
+Amal Ponathil,1,8,False,False
+Guandong Gao,1,8,False,False
+Kapil Chalil Madathil,1,8,False,False
+Jorge Flores,1,8,True,False
+Ping Wang,1,8,False,False
+Chaogui Kang,2,8,True,False
+Felicia Feng Tian,1,8,True,False
+Timofei Istomin,1,8,True,False
+Peter Révay,2,8,True,False
+Melody Sepahpour‐Fard,2,8,True,False
+Zhen-Zhen Wang,1,8,False,False
+Kevin M. Taaffe,1,8,False,False
+Lorenzo Gabrielli,2,8,True,False
+Taymaz Akan,1,8,False,False
+Gian Pietro Picco,1,8,True,False
+Giulia Cencetti,1,8,True,False
+Julien Migozzi,1,8,True,False
+Jung‐Ah Lee,1,8,False,False
+Qi Zhao,1,8,False,False
+Thomas Louail,1,8,True,False
+Bodian Ye,1,8,True,False
+Thibault Le Corre,1,8,True,False
+Tessa Verhoef,1,8,False,False
+Lewen Mi,1,8,False,False
+Gabriele Santin,1,8,True,False
+Dilan Kiley,2,8,True,False
+Vito Latora,2,8,True,False
+Gaurav Nanda,1,8,False,False
+Aleister Montfort,1,8,True,False
+Germinal Cocho,1,8,True,False
+R. F. Rodríguez,1,8,True,False
+Rafel Crespí‐Cladera,1,8,True,False
+Katherine Abramski,1,8,True,False
+Erick Elejalde,4,8,True,False
+Ishank Arora,1,8,False,False
+Selim Saffet Balcisoy,2,8,True,False
+Sergio Joseph Rey,2,8,False,False
+Hygor P. M. Melo,2,8,True,False
+Aline Carneiro Viana,3,8,True,False
+Laura Alessandretti,3,8,True,False
+Mehrdad Ranjbar-Khadivi,1,8,False,False
+Nancy Lozano‐Gracia,1,8,True,False
+Tuba Bircan,3,8,True,False
+Evangelos Pournaras,3,8,False,False
+Georg Jäger,3,8,False,False
+Fabrizio Lillo,3,8,False,False
+Meysam Asgari-Chenaghlu,1,8,False,False
+Jussara Marques Almeida,3,8,True,False
+Takayuki Mizuno,5,7,False,False
+Andy Boyd,1,7,True,False
+Angela Gallo,1,7,True,False
+Damon McCoy,1,7,True,False
+Dan LaManna,1,7,False,False
+Cunshi Wang,1,7,False,False
+Teruyoshi Kobayashi,4,7,True,False
+Riccardo Di Clemente,3,7,True,False
+Maxwell Aliapoulios,1,7,True,False
+Maël Kubli,1,7,True,False
+Alexander Teytelboym,1,7,True,False
+Alessio Palmero Aprosio,1,7,True,False
+Shenja van der Graaf,2,7,False,False
+Shoko Wakamiya,2,7,False,False
+Sofía Morena del Pozo,2,7,True,False
+Shirin Dehghani,1,7,True,False
+Shiying Lu,1,7,False,False
+Ke M. Huang-Isherwood,1,7,False,False
+Alvin Y. Zhou,1,7,False,False
+Roberta Sinatra,2,7,False,False
+Martha Stolze,2,7,False,False
+Martin Tomko,2,7,False,False
+Qingfeng Tong,1,7,True,False
+Brent Daniel Mittelstadt,2,7,False,False
+Yue Wang,1,7,False,False
+Victor M. Eguíluz,2,7,True,False
+Delia Mocanu,2,7,True,False
+Diego Reforgiato Recupero,2,7,False,False
+Laura Skousgaard Jørgensen,1,7,True,False
+Teresa M. Harrison,1,7,False,False
+Thomas W. Y. Burton,1,7,True,False
+Carlo Ratti,2,7,True,False
+Laura Bruschi,1,7,False,False
+Laura Ozella,1,7,True,False
+Mohammadmasiha Zahedivafa,1,7,True,False
+Ivan Smirnov,3,7,False,False
+Fuyong Zhao,1,7,False,False
+Francis Lee,2,7,False,False
+Eszter Bokányi,2,7,False,False
+Eelke M. Heemskerk,2,7,False,False
+Kristoffer Albris,1,7,True,False
+Rebecca Myhre,1,7,True,False
+Kelsey Ichikawa,1,7,False,False
+Laura Pollacci,1,7,True,False
+Qing Xu,1,7,False,False
+Qinglan Wei,2,7,True,False
+Markus Schedl,2,7,False,False
+Feng Chen,1,7,False,False
+Felipe Rodríguez,1,7,True,False
+Woo‐Sung Jung,2,7,True,False
+Fabrizio Gilardi,1,7,True,False
+André Grow,2,7,False,False
+Albert Solé‐Ribalta,2,7,True,False
+Timothy LaRock,2,7,True,False
+S. S. Ravi,1,7,False,False
+Lewis Mitchell,2,7,True,False
+Roberto Lalli,1,7,False,False
+Alessandro Quets,1,7,False,False
+Guillermo Restrepo,1,7,False,False
+Elizaveta Kuznetsova,2,7,False,False
+Enrique Frías-Martínez,2,7,True,False
+Jürgen Jost,1,7,False,False
+Jürgen Renn,1,7,False,False
+Yong‐Yeol Ahn,3,7,True,False
+Maximilian Schich,2,7,False,False
+Monika Frątczak,2,7,False,False
+Aimei Yang,1,7,False,False
+Aimin Zhou,1,7,False,False
+Zheng Xie,2,7,True,False
+Tongyu Zhu,1,7,True,False
+Eugene Lee,1,7,False,False
+Michael Castelle,2,7,False,False
+Peter Florian Stadler,1,7,False,False
+Loni Hagen,1,7,False,False
+Paul Maximilian Magos,1,7,True,False
+Paul Robert Burton,1,7,True,False
+Vahan Babushkin,1,7,True,False
+Emilie Munch Gregersen,1,7,True,False
+Emanuel Moss,1,7,False,False
+Veronica Orsanigo,1,7,True,False
+Miguel Fernández,1,7,True,False
+Zijing Xu,1,7,False,False
+Jinhua Kong,1,7,False,False
+Sandra Wachter,2,7,False,False
+Attila-Péter Tóth,1,7,True,False
+Audrey R. Murchland,1,7,False,False
+Katie Shilton,2,7,False,False
+Juan Diego Bermeo,1,7,True,False
+Francesca Bolla Tripodi,2,7,True,False
+Guilherme Lichand,1,7,True,False
+Susanna Jean,1,7,True,False
+Fabian Stephany,2,7,False,False
+Zilong Xiao,1,7,False,False
+Yin Zhang,2,7,False,False
+Manfred D. Laubichler,1,7,False,False
+Eliana Providel,1,7,True,False
+Elinor M. Jones,1,7,True,False
+Abigail Higgins,1,7,False,False
+Elisa Leonardelli,1,7,True,False
+Elena Pilipets,1,7,False,False
+Edmond Awad,1,7,True,False
+Thiago H. Silva,2,7,True,False
+Jiayin Qi,1,7,False,False
+John C. Phuka,1,7,True,False
+Julie C. Barnett,2,7,False,False
+Júlia Koltai,2,7,False,False
+Stanislav L. Sobolevsky,2,7,True,False
+Steven A. Gray,1,7,True,False
+Jingfang Fan,1,7,True,False
+Jingyi Sun,1,7,False,False
+Panfeng Chen,1,7,False,False
+Pai-Ju Chang,1,7,True,False
+Olivia Norma Jørgensen,1,7,True,False
+Norman Gervais,1,7,False,False
+Onicio Batista Leal-Neto,1,7,True,False
+Michele Coscia,4,7,True,False
+Anders Kristian Munk,5,7,True,False
+Rob Kitchin,5,7,False,False
+Maria Korobeynikova,1,7,True,False
+Yanyan Xu,2,7,True,False
+Daniel Reisinger,2,7,False,False
+Pablo Balenzuela,2,7,True,False
+Ziyu Li,2,7,True,False
+Morten Axel Pedersen,3,7,False,False
+Daryl R. DeFord,3,7,False,False
+Noam Benkler,1,7,True,False
+Dong Zhou,1,7,True,False
+Warren Pearce,1,7,False,False
+Dirk Wintergrün,1,7,False,False
+Deli Kong,1,7,False,False
+Demetris Avraam,1,7,True,False
+Wenlin Liu,1,7,False,False
+Jean‐Philippe Cointet,2,7,True,False
+Scott Friedman,1,7,True,False
+Sarah S. Richardson,1,7,False,False
+Sarah Gilbert,2,7,False,False
+Jessica Vitak,2,7,False,False
+Kai-Cheng Yang,2,7,True,False
+Jieun Shin,1,7,False,False
+Jifeng Liu,1,7,False,False
+Takashi Shimada,2,7,False,False
+Alex Baroncini,1,7,True,False
+Tao Zhou,2,7,False,False
+Marina DiMarco,1,7,False,False
+Marion Boulicault,1,7,False,False
+Oliver W. Butters,1,7,True,False
+Massimiliano Luca,3,7,True,False
+Anders Blok,3,7,False,False
+Phillip Brooker,3,7,False,False
+Weifeng Lv,1,7,True,False
+Davide Micheli,1,7,True,False
+Daniele Dell'Orto,1,7,False,False
+Maryam Almehrezi,1,7,True,False
+Nicolás Espina,1,7,True,False
+Zakariyah Shoroye,1,7,True,False
+James E. Gentile,1,7,True,False
+Ben Maldonado,1,7,False,False
+Min Soo Jeon,1,7,True,False
+Alexander V. Mantzaris,4,7,False,False
+Sofie Læbo Astrupgaard,1,7,True,False
+Hui Li,1,7,False,False
+Sonja Schmer-Galunder,1,7,True,False
+Giulia Bertagnolli,2,7,True,False
+Ate Poorthuis,2,7,False,False
+Zoltán Kmetty,2,7,False,False
+Matthew Hanchard,1,7,False,False
+Matthew J. Bietz,1,7,False,False
+Carmen Criminisi,1,7,True,False
+Naoki Masuda,3,7,True,False
+Nathan G. Brugnone,1,7,True,False
+Matthieu Nadini,1,7,True,False
+Maud Borie,1,7,False,False
+Yuyang Li,1,7,False,False
+Jaideep Srivastava,2,7,False,False
+Zeynab Samei,1,7,True,False
+Simon Haenni,1,7,True,False
+Ian W. Gray,1,7,True,False
+Alex Thinius,1,7,False,False
+Sebastiano Bontorin,1,7,True,False
+Becca Wilson,1,7,True,False
+Mitsuo Yoshida,3,7,True,False
+Andrés Carvallo,1,7,True,False
+Clara Rosa Sandbye,1,7,True,False
+Christopher Kotfila,1,7,False,False
+Asim Ghosh,3,7,True,False
+Tian-Fang Zhao,3,7,False,False
+Catherine L. Dumas,1,7,False,False
+Chuqing Dong,1,7,False,False
+Signe Hellung Schønning,1,7,True,False
+Casey L. Fiesler,1,7,False,False
+Sándor Juhász,1,6,False,False
+Tobias Bornakke Jørgensen,2,6,False,False
+Fabiana Zollo,2,6,False,False
+Susan D. Pedrazzani,1,6,False,False
+Nicolas Pröllochs,3,6,False,False
+Nanna Bonde Thylstrup,3,6,False,False
+Min Song,1,6,False,False
+Christopher Torres-Lugo,1,6,True,False
+Enys Mones,2,6,True,False
+Vsevolod Salnikov,2,6,True,False
+Stuart E. Middleton,1,6,False,False
+Yang Xu,1,6,True,False
+Christopher Allen,1,6,False,False
+Hailiang Wang,1,6,False,False
+Hannah Ditchfield,1,6,False,False
+Subhi Güneş,1,6,True,False
+Floriana Gargiulo,2,6,True,False
+Flora Dilys Salim,2,6,False,False
+Tapan Chowdhury,1,6,False,False
+Gianluca Nogara,1,6,True,False
+Yukiko Uchida,1,6,False,False
+Yukihisa Minoura,1,6,False,False
+Stefano Teso,1,6,True,False
+Michael E. Papka,1,6,False,False
+Cody Buntain,1,6,False,False
+Clément Sire,1,6,False,False
+Xunquan Chen,1,6,False,False
+Steve Gomori,1,6,False,False
+Harvey Goldstein,1,6,False,False
+Stephanie Sy,1,6,True,False
+Borbála Ungvári,1,6,False,False
+Georgii I. Kontsevik,1,6,True,False
+Tomaso Aste,2,6,True,False
+Dusan Cotorás,2,6,False,False
+Aleix Bassolas,2,6,True,False
+Tao Wang,2,6,True,False
+Gavin Wood,1,6,False,False
+Xuechen Wang,1,6,True,False
+Xuanjie Chen,1,6,False,False
+Klaus Hoeyer,3,6,False,False
+Talayeh Aledavood,3,6,True,False
+Takaaki Ohnishi,3,6,False,False
+Giovanni Quattrone,3,6,True,False
+Alberto Aleta,3,6,True,False
+Heta Tarkkala,3,6,False,False
+Gavin Smith,1,6,False,False
+Gergő Pintér,1,6,False,False
+Gergely Mónus,1,6,False,False
+Bishawjit Mallick,1,6,False,False
+Stacey Wedlake,1,6,False,False
+Sridevi Sattaluri,1,6,False,False
+Spandan Basu,1,6,False,False
+Helga Westerlind,1,6,False,False
+Hiba Baroud,1,6,False,False
+Natasha Ferrari,1,6,False,False
+Natalie Djohari,1,6,False,False
+Alejandro Martínez,1,6,True,False
+Sofía Gil‐Clavel,1,6,False,False
+Hua Sun,1,6,True,False
+Howard C. Nusbaum,1,6,False,False
+Alan Perotti,1,6,True,False
+Giuseppe Veltri,2,6,True,False
+Suphanut Jamonnak,2,6,False,False
+Bendegúz Váradi,1,6,False,False
+Hongjun Choi,1,6,False,False
+Hyunglae Lee,1,6,False,False
+Alex Hanna,2,6,False,False
+Haewoon Kwak,2,6,True,False
+Benedetta Tessa,2,6,True,False
+Max Boholm,1,6,False,False
+Maurício Lima Barreto,1,6,False,False
+Mauro Gallegati,1,6,False,False
+Mauricio A. Valle,1,6,False,False
+Tsutomu Watanabe,3,6,False,False
+Fabio Caccioli,3,6,True,False
+Rik Wehrens,3,6,False,False
+Didier Sornette,2,6,False,False
+Frank Mierzwa,1,6,False,False
+Franco Zambonelli,1,6,True,False
+Ikhlasul Amal,1,6,False,False
+Ihab Sbeity,1,6,True,False
+Silvia Giordano,1,6,True,False
+Silke Roth,1,6,False,False
+Sigifredo M. Laengle,1,6,False,False
+Francesco Rampazzo,1,6,False,False
+Thomas Bassanetti,1,6,False,False
+Vlada Druta,2,6,False,False
+Diego Caro,3,6,True,False
+Nicola Ferrier,1,6,False,False
+Matthew Arnold,1,6,True,False
+Adrià Barja,1,6,True,False
+Adrien Blanchet,1,6,False,False
+Xin Wang,1,6,True,False
+Daniel Gática-Pérez,1,6,False,False
+Maxime Delacroix,1,6,False,False
+Shyam Diwakar,1,6,False,False
+Shuo Xu,1,6,False,False
+Isabelle Tingzon,1,6,True,False
+Alethia Hume,1,6,False,False
+Hugo Contreras,2,6,True,False
+Francesca Pancotto,1,6,True,False
+Thomas Magnus Lennie,1,6,True,False
+Shaun W. Lawson,1,6,False,False
+Masoomali Fatehkia,1,6,True,False
+Masashi Komori,1,6,False,False
+Nikita Zakharenko,1,6,True,False
+Ankita Shukla,1,6,False,False
+Anjali Mazumder,1,6,False,False
+Xiaojian Chen,1,6,True,False
+Matthew Paul Buman,1,6,False,False
+Mohammad Hossein Jarrahi,3,6,False,False
+Timo Koski,1,6,False,False
+James H. Boyd,1,6,False,False
+James Goulding,1,6,False,False
+Janaki Srinivasan,1,6,False,False
+Sergey A. Mityagin,1,6,True,False
+Semiha Nur Yağcıklı,1,6,True,False
+Semen Budennyy,1,6,True,False
+Ayandip Roy,1,6,False,False
+Alexia Loggarakis,1,6,False,False
+Fernando Crespo,1,6,False,False
+Mark Taylor,1,6,False,False
+Niels B. Peek,1,6,False,False
+Chris J L Dibben,1,6,False,False
+Xiaozhen Qin,1,6,True,False
+Ádám J. Kovács,1,6,False,False
+Zsófia Rakovics,1,6,False,False
+Aaron J. Schwartz,1,6,True,False
+Jeffrey D. Zhu,1,6,True,False
+Zhanyi Ding,1,6,False,False
+Satish V. Ukkusuri,2,6,False,False
+Fatima Ezzeddine,1,6,True,False
+Ceren Budak,2,6,False,False
+Zhenkun Zhou,2,6,True,False
+Xiaofang Yao,2,6,False,False
+Anna Rotkirch,1,6,True,False
+Aaron J. Clauset,3,6,False,False
+Caroline Griffith,1,6,False,False
+Jean-Gabriel Young,2,6,True,False
+Sarah Atwood,1,6,False,False
+Jonas L. Juul,2,6,True,False
+Sarah Seraj,1,6,False,False
+Jiayun Zhang,1,6,True,False
+Augusto A Vargas Schüler,1,6,False,False
+Balázs Lengyel,1,6,False,False
+Yuan Wang,1,6,False,False
+Johan Bollen,2,6,True,False
+Sarah Hian May Chan,2,6,False,False
+Sara Heydari,2,6,True,False
+Alice Battiston,1,6,True,False
+Fabian Veider,1,6,False,False
+Fabian Tschofenig,1,6,False,False
+Jinglong Duan,1,6,True,False
+Pamela Ugwudike,2,6,False,False
+Yanmei Zhang,2,6,True,False
+Marco Mamei,1,6,True,False
+Omran Ayoub,1,6,True,False
+Daniela Perrotta,1,6,False,False
+David Axelrod,1,6,True,False
+Olof Molander,1,6,False,False
+Marie Lisa Kogler,1,6,False,False
+Yang Hu,3,6,True,False
+Jiue‐An Yang,1,6,False,False
+John Brandt,1,6,False,False
+Salvador Ruíz-Correa,1,6,False,False
+Estefanía Cano,1,6,True,False
+Tom Feltwell,1,6,False,False
+Pablo Fleurquin,1,6,True,False
+Anita Lavorgna,2,6,False,False
+Andreas Bjerre-Nielsen,2,6,True,False
+Marc G. Berman,1,6,False,False
+William B. L. Wong,1,6,True,False
+Anne Keller,1,6,False,False
+Aya Seike,1,6,False,False
+John E. Harvey,1,6,False,False
+Tsutomu Harada,1,6,False,False
+Eun Som Jeon,1,6,False,False
+Jun-Chao Ma,2,6,False,False
+Julia Stoyanovich,2,6,False,False
+Salvatore Rinzivillo,2,6,True,False
+Sam Andersson,1,6,False,False
+Brooke A. Ackerly,1,6,False,False
+Bünyamin Gündüz,1,6,True,False
+John-Rob Pool,1,6,False,False
+John Vines,1,6,False,False
+Ryan J. Gallagher,1,6,True,False
+Sabine N van der Veer,1,6,False,False
+Sabin Ray,1,6,False,False
+Mai Ngyuen,1,6,False,False
+Mahmoud Azimaee,1,6,False,False
+Manashi De,1,6,False,False
+Malcolm Oswald,1,6,False,False
+Pan Hui,1,6,True,False
+Will Anderson,1,6,False,False
+"Widi Widayat, S.Kom., M.Eng.",1,6,False,False
+Chin‐Te Jung,1,6,False,False
+Onur Önes,1,6,True,False
+Pavan K. Turaga,1,6,False,False
+Zijing Wei,1,6,False,False
+Peter Gerbrands,2,6,False,False
+Pelle Tracey,2,6,False,False
+László Lőrincz,1,6,False,False
+Yining Wang,1,6,True,False
+Madeleine Ellis,1,6,False,False
+Jonathan Magnolia Gilligan,1,6,False,False
+Jorge Cimentada,1,6,False,False
+Jordi Nin,1,6,True,False
+Tuomas Eerola,1,6,True,False
+Endre Márk Borza,1,6,False,False
+Endang Wahyu Pamungkas,1,6,False,False
+Ryoichi Takashima,1,6,False,False
+Ryan L. Boyd,1,6,False,False
+Ákos Huszár,1,6,False,False
+Asad B. Sayeed,1,6,False,False
+Ryan Ellis,1,6,False,False
+Paula Helm,1,6,False,False
+Pete Beckman,1,6,False,False
+Max Pellert,2,6,True,False
+Perfecto Herrera,1,6,True,False
+Per Carlbring,1,6,False,False
+Ludovico Napoli,1,6,True,False
+Atsuhiko Uchida,1,6,False,False
+Juan Sebastián Gómez-Cañón,1,6,True,False
+Rosa Ellen Lavelle-Hill,1,6,False,False
+Julia Stier,1,6,False,False
+Roman Bashirov,1,6,True,False
+Amanda R. Carrico,1,6,False,False
+Lara Fontanella,2,6,False,False
+Emanuele Del Fava,1,6,False,False
+Lin Qiu,2,6,False,False
+Rubén Rodríguez-Casañ,2,6,True,False
+Ronaldo Menezes,2,6,True,False
+Amalia DE GÖTZEN,1,6,False,False
+Wen Hong Lam,1,6,True,False
+Carlos Arcila Calderón,1,6,True,False
+Anders Hjern,1,6,False,False
+Pei Zhou,1,6,True,False
+Arpan Mandal,1,6,False,False
+Robin Cooper,1,6,False,False
+Ellen Breitholtz,1,6,False,False
+Rino Iida,1,6,False,False
+Yixiang Li,1,6,False,False
+Youngrim Kim,1,6,False,False
+Elina Lindgren,1,6,False,False
+Kata Számel,1,6,False,False
+Marc Santolini,2,6,True,False
+Marco Fiore,2,6,True,False
+Louise Laverty,1,6,False,False
+Yizhou Sun,1,6,True,False
+Chengling Tang,1,6,True,False
+Luca Marotta,1,6,False,False
+Luca Cernuzzi,1,6,False,False
+Anthony McCosker,2,6,False,False
+Rodrigo Troncoso,2,6,True,False
+Kathleen Carmel Buckingham,1,6,False,False
+Kaushik Mondal,1,6,False,False
+Keenan Lyon,1,6,False,False
+Elisa Jones,1,6,False,False
+Elena Tomás,1,6,True,False
+Ekarsi Lodh,1,6,False,False
+Verica Rupar,1,6,True,False
+Venla Berg,1,6,True,False
+Kelsea B. Best,1,6,False,False
+Raven Adam,1,6,False,False
+Matteo Bruno,2,6,True,False
+Markus Strohmaier,2,6,True,False
+Anna Monreale,2,6,True,False
+Kelefa Mwantimwa,1,6,False,False
+Arida Ferti Syafiandini,1,6,False,False
+Vibek Sarkar,1,6,False,False
+Zhiping Xiao,1,6,True,False
+Rhianne Jones,2,6,False,False
+Amira Ghenai,2,6,False,False
+Louise Amoore,2,6,False,False
+Ramón Escobedo,1,6,False,False
+Rebecca Frederick,1,6,True,False
+Charlie Catlett,1,6,False,False
+Charles E. Knott,1,6,False,False
+Yihan Ma,1,6,True,False
+Kim Chantala,1,6,False,False
+Kiel S. Long,1,6,False,False
+Pilar Navarro R.,1,6,False,False
+Pik-Mai Hui,1,6,True,False
+Didem Danış,1,6,True,False
+Dian Purworini,1,6,False,False
+Dmitrii Fedorov,1,6,True,False
+Ardie Orden,1,6,True,False
+Philip Lindner,1,6,False,False
+Vivian P. Ta,1,6,False,False
+Cemil Yıldızcan,1,6,True,False
+Rajesh Sankaran,1,6,False,False
+Kosuke null Takemura,1,6,False,False
+Kyle Bozentko,1,6,False,False
+Quanhua Dong,1,6,True,False
+Lael Medema,1,6,False,False
+Wanyi Zhang,1,6,True,False
+Víctor Hugo Masías,1,6,False,False
+Luís M. A. Bettencourt,2,6,True,False
+Qiang Shen,1,6,True,False
+Anna Bertani,2,6,True,False
+Divi Galih Prasetyo Putri,1,6,False,False
+Özge Bilgili,1,6,True,False
+Björn Rönnerstrand,1,6,False,False
+Guy Théraulaz,1,6,False,False
+Su-Yeon Han,1,6,False,False
+Stéphane Cezera,1,6,False,False
+Chao Peter Yang,1,6,False,False
+Morena Tartari,1,6,False,False
+Claudia Aradau,4,6,True,False
+Vanessa Frías-Martínez,4,6,True,False
+Bernhard Rieder,4,6,False,False
+Jason Jeffrey Jones,4,6,False,False
+Marios Constantinides,4,6,True,False
+David Gray Widder,4,6,False,False
+Guan Wang,1,6,True,False
+Gregor Rettenegger,1,6,False,False
+Bidisha Chaudhuri,1,6,False,False
+Yan-Li Lee,1,5,False,False
+Éric Fleury,1,5,True,False
+A. Carbone,1,5,False,False
+Aaron Yi Ding,1,5,False,False
+Moayadeldin Tamer,1,5,False,False
+Glen Worthey,1,5,False,False
+Alessandro Pluchino,1,5,False,False
+Andrew Gruen,1,5,False,False
+Linnet Taylor,5,5,False,False
+Jaber Valinejad,3,5,False,False
+Fred Morstatter,2,5,False,False
+Michael Schnabel,1,5,False,False
+Michele Marchesi,1,5,True,False
+Mike K. P. So,1,5,False,False
+Yan Ruth Xia,1,5,True,False
+Yaohui Jin,1,5,True,False
+Claes-Fredrik Helgesson,1,5,False,False
+Cindy L. Bethel,1,5,False,False
+Cian McGrath,1,5,False,False
+Carsten Schwemmer,1,5,False,False
+Kean Birch,4,5,False,False
+Andrew J. Curtis,1,5,False,False
+Haishan Wu,1,5,True,False
+Stephen S. Y. Chang,1,5,False,False
+Hao Peng,1,5,True,False
+Hansi Wu,1,5,True,False
+Gil Scheitlin,1,5,False,False
+Kovila P. L. Coopamootoo,1,5,False,False
+Kornraphop Kawintiranon,1,5,False,False
+Konstantin Pogorelov,1,5,False,False
+Krystallia K. Kalimeri,1,5,True,False
+Kyle D. Wilson,1,5,False,False
+R. Maria del Rio-Chanona,1,5,True,False
+Lamiae Azizi,1,5,False,False
+Dominik Kowald,1,5,False,False
+Lukas Engelmann,2,5,False,False
+Luis E. C. Rocha,2,5,True,False
+Antonios Garas,2,5,True,False
+Rajesh Sharma,2,5,False,False
+Rachel Conrad Bracken,1,5,False,False
+Anushree Karve,1,5,False,False
+Anubhab Das,1,5,True,False
+Ariel Noyman,1,5,True,False
+Poonam Goyal,1,5,False,False
+Linus Bengtsson,1,5,True,False
+Piotr Sapieżyński,1,5,True,False
+Adele Ravagnani,1,5,False,False
+Ahmet Börütecene,1,5,False,False
+Walid E. Gomaa,1,5,False,False
+Djamel Khadraoui,1,5,False,False
+Ling Xing,1,5,False,False
+Rasmus Mølgaard Hansen,1,5,False,False
+Kirsty Park,1,5,False,False
+Kirsten Ostherr,1,5,False,False
+Vladimir Uspenskiy,1,5,False,False
+Viviane Mieko Ito,1,5,True,False
+Dongwook Kim,1,5,False,False
+Dongwon Lee,1,5,False,False
+Aad van Moorsel,1,5,False,False
+Viacheslav Panasovets,1,5,False,False
+Viswadeep Lebakula,1,5,False,False
+Vinciane Zabban,1,5,True,False
+Lluc Font-Pomarol,2,5,False,False
+Regina Werum,1,5,False,False
+Raúl Castro-Ortega,1,5,False,False
+Cedric Deslandes Whitney,1,5,False,False
+Charles Lotterman,1,5,False,False
+Yidan Xing,1,5,True,False
+Donghee Yvette Wohn,1,5,True,False
+Dumitru Roman,1,5,False,False
+Arunesh Mathur,1,5,False,False
+Arttu Malkamäki,1,5,True,False
+Arthur G. Cosby,1,5,False,False
+Kentaro Kikuchi,1,5,False,False
+Prasun K. Ray,1,5,False,False
+Phil Tinn,1,5,False,False
+Petteri Nurmi,1,5,False,False
+Petra Filkuková,1,5,False,False
+Piero Mazzarisi,1,5,False,False
+Denis Tarasov,1,5,False,False
+Deirdre Barrett,1,5,True,False
+Deepti Joshi,1,5,False,False
+Deepshikha Bhati,1,5,False,False
+Masahiro Suzuki,2,5,False,False
+Anna Samoilenko,2,5,True,False
+Liqiu Meng,1,5,False,False
+Long Ye,1,5,True,False
+Ljubica Nedelkoska,1,5,True,False
+Arianna Sala,1,5,True,False
+Zhiyuan Liu,1,5,False,False
+Zhiwen Hu,1,5,True,False
+Vidal Anguiano,1,5,False,False
+Victoria Vziatysheva,1,5,False,False
+Ehsan Toreini,1,5,False,False
+Zoe Genevieve LeBlanc,1,5,False,False
+Eemil Lagerspetz,1,5,False,False
+Eduardo Robles Belmont,1,5,True,False
+Eduardo G. Altmann,1,5,False,False
+Eileen Culloty,1,5,False,False
+Veronica Kostenko,1,5,False,False
+Remington Mallett,1,5,True,False
+Kazuyuki Aihara,1,5,False,False
+Kenji Tei,1,5,False,False
+Ravinder Singh,1,5,False,False
+Rasmus Ringdahl,1,5,False,False
+Rense Corten,1,5,False,False
+Renato Moretti,1,5,False,False
+Rehana Harasgama,1,5,False,False
+Yong Li,1,5,True,False
+Charles C. Hyland,1,5,False,False
+Charles Alba,1,5,False,False
+Chenyu Zuo,1,5,False,False
+Chenyu Wang,1,5,False,False
+Cheng Hong Yang,1,5,False,False
+Wei Bai,1,5,False,False
+Wenlu Fan,1,5,True,False
+Peter Müllner,1,5,False,False
+Lotte Groth Jensen,1,5,False,False
+Loring Liu,1,5,True,False
+Ronaldo Parente de Menezes,2,5,True,False
+Rohit Sahasrabuddhe,2,5,True,False
+Renáta Topinková,1,5,True,False
+Katherine Harrison,1,5,False,False
+Ashley M. A. Fehr,1,5,True,False
+Kaikai Deng,1,5,False,False
+Eliscia Kinder,1,5,False,False
+Elisabeth Lex,1,5,False,False
+Vangelis Angelakis,1,5,False,False
+Valentin Kassarnig,1,5,True,False
+Rita Latikka,1,5,True,False
+Roberto Avogadro,1,5,False,False
+Karina Acosta,1,5,False,False
+Kari De Pryck,1,5,True,False
+Karen Elliott,1,5,False,False
+Richard N. McGrath,1,5,False,False
+Yoshihiko Suhara,1,5,True,False
+Eliot Storer,1,5,False,False
+Calla Glavin Beauregard,1,5,True,False
+Kathryn Backholer,1,5,False,False
+Peter Carmichael,1,5,False,False
+Wen Chen,1,5,True,False
+Will Sutherland,1,5,False,False
+Weiwei Guo,1,5,True,False
+Andrea Armstrong,1,5,False,False
+Andre Sihombing,1,5,False,False
+Peng Luo,1,5,False,False
+Lucio Garcia,1,5,True,False
+Luciano G. Marin,1,5,True,False
+Lucia Mesquita,1,5,False,False
+Lucas Henrique C. Lima,1,5,True,False
+Robin Williams,1,5,False,False
+Roberto Tonelli,1,5,True,False
+Armando Delgadillo-Jimenez,1,5,False,False
+Asim Bhatti,1,5,False,False
+Ashok K. Samal,1,5,False,False
+Julia Witte Zimmerman,1,5,True,False
+Julia Koschinsky,1,5,False,False
+Emma Nicol,1,5,False,False
+Abdelrahman Ashraf,1,5,False,False
+Rosa Maria Garcia-Teruel,1,5,False,False
+Julio Amador,1,5,True,False
+Jörg Ott,1,5,False,False
+Amanda M. Y. Chu,1,5,False,False
+Elsa Andres,1,5,True,False
+Agnes Tiwari,1,5,False,False
+Akash Madhusudan,1,5,False,False
+Umar Ali Bukar,1,5,False,False
+Zeve Sanderson,1,5,False,False
+Roberto Larcher,1,5,True,False
+Jyrki Piilo,1,5,False,False
+Luc Anselin,1,5,False,False
+Emily K. Vraga,1,5,False,False
+Luka Blagojević,1,5,True,False
+Luis José Gilarranz,1,5,False,False
+Mirza Omer Beg,2,5,False,False
+Massimo Riccaboni,2,5,False,False
+Antti Karlsson,1,5,False,False
+Antti Gronow,1,5,True,False
+Antonio Russo,1,5,False,False
+David Okech,1,5,False,False
+Wendy Moncur,1,5,False,False
+Lusi Wu,1,5,False,False
+Ruopeng An,1,5,False,False
+Arvind Narayanan,1,5,False,False
+Rui Chen,1,5,True,False
+Rudolf Philippe Rohr,1,5,False,False
+Rozi Nor Haizan Nor,1,5,False,False
+Agustin Orozco,1,5,True,False
+Trent D. Buskirk,1,5,False,False
+Jose C. Yong,1,5,False,False
+Joscha Krause,1,5,False,False
+José Antonio Muñoz Reyes,1,5,True,False
+Rumyana Neykova,1,5,True,False
+Ruiqi Xue,1,5,True,False
+Alfonso Padilla Vivanco,1,5,False,False
+Zhengwei Wu,1,5,True,False
+Sagar Prakash Joglekar,2,5,True,False
+Ryuji Hashimoto,2,5,False,False
+Jovan Nikolić,1,5,False,False
+Juggapong Natwichai,1,5,True,False
+Ashani Amarasinghe,1,5,False,False
+Chiara Boldrini,2,5,False,False
+Nitesh V. Chawla,2,5,False,False
+Chiara Zappalà,1,5,False,False
+Pablo Velásquez,1,5,False,False
+Manon Berriche,1,5,False,False
+Lupe S. H. Chan,1,5,False,False
+Luning Sun,1,5,True,False
+Lukas Malik,1,5,True,False
+Amy Stevens,2,5,False,False
+Michael Walton Macy,2,5,True,False
+Yerka Freire-Vidal,1,5,True,False
+David M. Anderson,1,5,False,False
+Paride Crisafulli,1,5,False,False
+Paul Lukowicz,1,5,False,False
+Jordi Bascompte,1,5,False,False
+Tuomas Ylä‐Anttila,1,5,True,False
+Umberto Minora,1,5,True,False
+Agustí Canals,1,5,True,False
+John Stephen Downie,1,5,False,False
+Aurélie Nardy,1,5,True,False
+Laëtitia Gauvin,2,5,True,False
+Lee McGuigan,2,5,False,False
+Juliette Davret,2,5,False,False
+Jonas Löwgren,1,5,False,False
+Bárbara Barbosa Neves,1,5,False,False
+Erdem Kaya,1,5,True,False
+Tomás A. Arias,1,5,False,False
+Jon Roozenbeek,1,5,False,False
+Sabrina Aufiero,1,5,True,False
+Sakari Taipale,1,5,False,False
+Paolo Bosetti,1,5,True,False
+Paola Deriu,1,5,False,False
+Maia Hamin,1,5,False,False
+David Dreyer Lassen,1,5,True,False
+Ali Ünlü,2,5,False,False
+Min Kyung Lee,2,5,False,False
+Manelik Ramirez,1,5,False,False
+Maosong Sun,1,5,False,False
+David Hammond,1,5,False,False
+Wim P.M. Vanhaverbeke,1,5,False,False
+Wilson Ceron,1,5,False,False
+William P. McClanahan,1,5,False,False
+Xi Wang,1,5,False,False
+Maoran Sun,1,5,True,False
+Andrea Rapisarda,1,5,False,False
+Jordi Duch,2,5,False,False
+Karoliina Snell,2,5,False,False
+Samson S. Yu,1,5,False,False
+Johannes Langguth,1,5,False,False
+Johannes Bjelland,1,5,True,False
+Minghua Xu,2,5,False,False
+Marcello Trovati,1,5,False,False
+Marcos Gonçalves Quiles,1,5,False,False
+Wooyong Jung,1,5,False,False
+Mariko I. Ito,1,5,False,False
+Oh-Hyun Kwon,1,5,True,False
+Jo Briggs,1,5,False,False
+Jinyu Cai,1,5,False,False
+Joe J. Gladstone,1,5,True,False
+Jody Clay‐Warner,1,5,False,False
+Sandra C. Matz,1,5,True,False
+Sander van der Linden,1,5,False,False
+Sandeep Chowdhary,1,5,True,False
+Salfarina Abdullah,1,5,False,False
+Esteve Almirall,1,5,False,False
+Samuel Mutter,2,5,False,False
+Dah Ming Chiu,2,5,False,False
+Tobias Galla,1,5,False,False
+Tobias Alexander Franke,1,5,False,False
+Sandro Sousa,1,5,False,False
+Sara Grubanov-Bošković,1,5,True,False
+Jiazhen Liu,1,5,True,False
+Alexandra Sanders,1,5,False,False
+Sara Green,2,5,False,False
+Jingyi Liao,1,5,False,False
+Evelyn Gay,1,5,False,False
+Eve Mitleton‐Kelly,1,5,False,False
+Eva Zangerle,1,5,False,False
+Fabio Ciulla,1,5,True,False
+Youzhi Yu,1,5,False,False
+Joachim Mathiesen,1,5,True,False
+Oriana Figueroa,1,5,True,False
+Jens P. Linge,1,5,True,False
+Jess Bier,1,5,False,False
+Titipat Sukhvibul,1,5,True,False
+Tomio Kamada,1,5,False,False
+Alberto Borbolla,1,5,False,False
+Brandon M Stewart,1,5,False,False
+Jesper Phillips,1,5,False,False
+Jesper Herup Dammeyer,1,5,True,False
+Jianbin Jin,1,5,False,False
+Jialong Li,1,5,False,False
+Jiacheng Li,1,5,False,False
+Sascha Nanlohy,1,5,False,False
+Yves-Alexandre de Montjoye,1,5,True,False
+Jesús Mario Siqueiros-Garcia,1,5,True,False
+Santi Phithakkitnukoon,1,5,True,False
+Jianxun Chu,1,5,True,False
+Jana Diesner,2,5,False,False
+Jana Lasser,2,5,False,False
+James Muldoon,2,5,False,False
+Clémence Pinel,3,5,False,False
+Xu Han,2,5,False,False
+Xindi Wang,2,5,True,False
+Claudio A. Cioffi‐Revilla,2,5,True,False
+Aaro Tupasela,2,5,False,False
+AJ Alvero,3,5,False,False
+Daniel Thilo Schroeder,1,5,False,False
+Daniel Roggen,1,5,False,False
+Nina Savela,1,5,True,False
+Nikolas Haimerl,1,5,True,False
+Markus Nordberg,1,5,True,False
+Yuyi Yang,1,5,False,False
+Jeasurk Yang,1,5,True,False
+Martin Gerlach,1,5,False,False
+Marzanah A. Jabar,1,5,False,False
+Maryna Sydorova,1,5,False,False
+Yashdeep Singh Dahiya,1,5,False,False
+Maryam Tabar,1,5,False,False
+Zongyuan Huang,1,5,True,False
+Wentao Xu,3,5,True,False
+Martin Wirz,1,5,False,False
+Segun Taofeek Aroyehun,1,5,True,False
+Sebastián Pinto,1,5,True,False
+Jeffrey Christensen,1,5,False,False
+Alexander C. Nwala,2,5,True,False
+Fatimah Sidi,1,5,False,False
+Fatih Uenal,1,5,False,False
+Timur Naushirvanov,1,5,True,False
+David Sánchez,2,5,True,False
+James Saxon,1,5,False,False
+Jane Farmer,1,5,False,False
+Yutian Wang,1,5,True,False
+Yusei Ishimizu,1,5,False,False
+Irene V. Pasquetto,2,5,False,False
+Shanshan Jiang,1,5,False,False
+Javier Murillo,1,5,False,False
+Alexia Maddox,1,5,False,False
+Wander Jager,2,5,False,False
+Tiago P. Peixoto,1,5,False,False
+Alexey Bessudnov,1,5,False,False
+Jean‐Pierre Chevrot,1,5,True,False
+Jenna Bergdahl,1,5,True,False
+Sasu Tarkoma,1,5,False,False
+SeifAldin Khaled,1,5,False,False
+Nicolò Alessandro Girardini,1,5,True,False
+Jami Anderson,1,5,False,False
+Nicola Uras,1,5,True,False
+Nicola Pedreschi,1,5,True,False
+Nik Bessis,1,5,False,False
+María Lorena,1,5,False,False
+Daniel Paul Carey,1,5,False,False
+Nicolas Baya-Laffite,1,5,True,False
+María J. Palazzi,1,5,True,False
+Mathias‐Felipe de‐Lima‐Santos,1,5,False,False
+James Zhang,1,5,False,False
+Shekhar Rana,1,5,False,False
+Shazia’Ayn Babul,1,5,True,False
+Shawn Ratcliff,1,5,False,False
+Tiago Cunha,1,5,False,False
+Feng Yu,1,5,False,False
+Felix Viroli,1,5,False,False
+Brian Uzzi,1,5,False,False
+Brian P. Blakely,1,5,False,False
+Francesco Sermi,1,5,True,False
+Francesco Sacco,1,5,True,False
+Shiyu Li,1,5,False,False
+Iskandar Ishak,1,5,False,False
+Iñaki Oyarzún-Merino,1,5,False,False
+Sergio Nasarre Aznar,2,5,False,False
+Sergio Cobo-López,2,5,False,False
+Hugo Barbosa,2,5,True,False
+Shi Kai Chong,1,5,True,False
+Francesca Romana Medda,1,5,False,False
+Thomas Morgan,1,5,False,False
+Tianyu Su,1,5,True,False
+Barbara Keller,1,5,True,False
+Ben Porter,1,5,False,False
+Sicong Chen,1,5,True,False
+Minna Ruckenstein,3,5,False,False
+Zhuangyuan Fan,1,5,True,False
+Ulrike Felt,3,5,False,False
+Dawn Nafus,3,5,False,False
+Matthew Hall,1,5,False,False
+Adriana Manna,1,5,True,False
+Dalton J Hazelwood,1,5,False,False
+Maxim Konovalikhin,1,5,False,False
+Sicheng Dai,1,5,True,False
+Ingo Zettler,1,5,True,False
+Isabella de Sousa Gonçalves,1,5,False,False
+Itsuki Noda,1,5,False,False
+Itai Cohen,1,5,False,False
+Shengyuan Xu,1,5,True,False
+Tianshu Qu,1,5,False,False
+Ian Gray,1,5,True,False
+Hélène Bouchet,1,5,True,False
+Ilias Suleimanov,1,5,False,False
+Ilaria Vitulano,1,5,False,False
+David Laniado,2,5,True,False
+Dong Liu,2,5,False,False
+Bang Wang,2,5,False,False
+Francesco Bailo,1,5,False,False
+Yudai Honma,1,5,False,False
+Yuchao Chen,1,5,False,False
+Yuanming Tao,1,5,False,False
+Ivan I. Garibay,2,5,False,False
+Hawoong Jeong,2,5,True,False
+Hao Wang,2,5,False,False
+Snorre Ralund,2,5,False,False
+Ilya Nagovitcyn,1,5,False,False
+Hannes Rosenbusch,2,5,False,False
+Hjalmar Bang Carlsen,2,5,False,False
+Hilary Oliva Faxon,2,5,False,False
+Navneet Goyal,1,5,False,False
+Natkamon Tovanich,1,5,True,False
+Timothy Graham,3,5,False,False
+Christine T. Wolf,1,5,False,False
+Christine Bauer,1,5,False,False
+Adam Eck,1,5,False,False
+Albert-Ĺaszló Barabási,3,5,True,False
+Alison B. Powell,3,5,False,False
+Burcu Yücesoy,3,5,True,False
+Yunus A. Kinkhabwala,1,5,False,False
+Sofia Medina,1,5,True,False
+Huimin Chen,1,5,False,False
+Ian Márquez,1,5,False,False
+Vicenç Gómez,2,5,True,False
+Yuejun Guo,1,5,False,False
+Yue Li,1,5,False,False
+Gabriela Fajardo,1,5,True,False
+Gabriel Grill,1,5,False,False
+Gabe Maldoff,1,5,False,False
+Gauri Sankar Datta,1,5,False,False
+Yuliia Kazmina,1,5,False,False
+Sondre Sørbø,1,5,False,False
+Hongjiang Xiao,1,5,True,False
+Honghai Wu,1,5,False,False
+Hui Yi,1,5,False,False
+Huan Yan,1,5,True,False
+Hasan Mujtaba,2,5,False,False
+Frederick Hassan Konteh,1,5,False,False
+Desirée Enlund,2,5,False,False
+Aleksei Riabykh,1,5,False,False
+Heng Wan,1,5,False,False
+Hiroyuki Hasada,1,5,False,False
+Hiromitsu Hattori,1,5,False,False
+Solomon Messing,1,5,False,False
+Sola Kim,1,5,False,False
+Alejandro Vigna-Gómez,1,5,False,False
+Alejandro Hermida Carrillo,1,5,True,False
+Taylor Ray,1,5,False,False
+Geoffrey Mead,1,5,False,False
+Sopho KHARAZI,1,5,True,False
+Huahong Ma,1,5,False,False
+Yunsheng Cheng,1,5,True,False
+Yuming Lin,1,5,True,False
+Denis Parra,2,5,True,False
+Vincenzo Perri,2,5,True,False
+Helina Yuk,1,5,False,False
+Hideki Mizuta,1,5,False,False
+Angelina Wang,1,5,False,False
+Anna Di Natale,1,5,True,False
+Anna Beers,1,5,True,False
+Narmadha Meenu Mohankumar,1,5,False,False
+Mehdi Montakhabi,1,5,False,False
+Megha Arora,1,5,True,False
+Megan Stubbs-Richardson,1,5,False,False
+Megan A. Brown,1,5,False,False
+Colton Padden,1,5,False,False
+Xinran Wu,1,5,True,False
+Geoffrey C. Bowker,3,5,False,False
+Melisa Basol,1,5,False,False
+Mei Xie,1,5,False,False
+Menghan Wang,1,5,True,False
+Guangye He,2,5,False,False
+Guodong Ju,2,5,False,False
+Heidrun Åm,1,5,False,False
+Melissa Alvarez-Garcia,1,5,False,False
+Xuanming Zhang,1,5,False,False
+Carlos L. Bento,1,5,True,False
+Cathrine Aeckerle-Willems,1,5,False,False
+Kelly Bronson,3,5,False,False
+Saad Mohammad Abrar,3,5,True,False
+Ali Akbar Septiandri,3,5,True,False
+Haibo Hu,3,5,False,False
+Gerhard Tröster,1,5,False,False
+Teresa Correa,1,5,False,False
+Teppo Kröger,1,5,False,False
+Tom Dobber,2,5,False,False
+Stefan Brenner,1,5,False,False
+Bin Ke,1,5,False,False
+Bonka Kotseva,1,5,True,False
+Giacomo Ibba,1,5,True,False
+Gerrit Bostelmann,1,5,True,False
+Takuma Tanaka,1,5,False,False
+Takayuki Yamaguchi,1,5,False,False
+Tiziana Di Matteo,2,5,True,False
+Uku Kangur,2,5,False,False
+Bárbara Poblete,2,5,True,False
+Britt S. Paris,2,5,False,False
+Alan R Petersen,1,5,False,False
+Brandon Bernard Williams,1,5,False,False
+Boris Barron,1,5,False,False
+Thomas Poell,2,5,False,False
+Alejandro Jaimes,2,5,True,False
+Ted Underwood,2,5,False,False
+Giacomo Livan,2,5,True,False
+Mette My Madsen,1,5,False,False
+Merkebe Getachew Demissie,1,5,True,False
+Mengyi Wei,1,5,False,False
+Nacéra Bennacer Seghouani,1,5,True,False
+Andrey Bogomolov,1,5,True,False
+Chao Li,1,5,True,False
+Claudio Bosco,1,5,True,False
+Claudia López,1,5,False,False
+Colin Doyle,1,5,False,False
+Naman Awasthi,3,5,True,False
+Jonathan Bright,3,5,True,False
+Mustafa Mustafa,1,5,False,False
+Hannah Metzler,1,5,True,False
+Stephanie Ng,1,5,False,False
+Bin Wang,1,5,True,False
+Genevieve Gorrell,2,5,False,False
+Yuerong Hu,1,5,False,False
+Суржко Денис Андреевич,1,5,False,False
+Abdallah Yahia,1,5,False,False
+Nicolò Gozzi,3,5,True,False
+Munan Li,1,5,False,False
+Mihai Gheorghe,1,5,False,False
+Mohsen Bahrami,1,5,True,False
+Milan Jain,1,5,False,False
+Mingyue Zhang,1,5,False,False
+Chuan Chen,1,5,False,False
+Mohamed A. Khamis,1,5,False,False
+Sunil Yadav,1,5,False,False
+Ani Baghumyan,1,5,False,False
+Mónica Humeres,1,5,False,False
+Márton Menyhért,1,5,False,False
+Qi Zhang,1,5,False,False
+Pål Roe Sundsøy,1,5,True,False
+Lauren Marietta Chambers,1,5,False,False
+Leticia Bode,1,5,False,False
+Leonardo Tonetto,1,5,False,False
+Angelo Piga,2,5,False,False
+C. P. Lim,1,5,False,False
+Carina Toxqui‐Quitl,1,5,False,False
+Philipp Trein,2,5,False,False
+Prawaal Sharma,1,5,False,False
+Leonardo Di Gaetano,1,5,True,False
+Sumitrra Ganguli,1,5,False,False
+Svetlana Borodina,1,5,False,False
+Aldo Aguilar-Vallejo,1,5,False,False
+Gustavo Carreón Vázquez,1,5,True,False
+Stéphane Cortina,1,5,False,False
+Yasuo Takatsuki,1,4,False,False
+A. Rivera-Lara,1,4,True,False
+Ye Xu,1,4,False,False
+Miloš Broćić,1,4,True,False
+Mohammod Sazid Zaman Khan,1,4,False,False
+Alberto Luque,1,4,False,False
+Yuki Tanigaki,1,4,False,False
+Giovanni Dolif,1,4,False,False
+Chu,1,4,True,False
+Christos Perentis,1,4,True,False
+Milena Tsvetkova,1,4,False,False
+Milad Malekzadeh,1,4,False,False
+Miklós Sebők,1,4,False,False
+Mikihito Tanaka,1,4,True,False
+Ming‐Xia Li,1,4,False,False
+Mingzhen Lu,1,4,False,False
+Mingjie Guo,1,4,True,False
+Chunhu Luo,1,4,False,False
+Moreno Bonaventura,1,4,True,False
+Yao Lu,1,4,False,False
+Sydney Paltra,1,4,False,False
+Swan Ye Htut,1,4,False,False
+Yufan Dong,1,4,True,False
+Yuri Santos,1,4,False,False
+Grzegorz Siudem,1,4,True,False
+Griffin Laszlo,1,4,False,False
+Claartje L. ter Hoeven,1,4,False,False
+Chao Wu,1,4,False,False
+Munik Shrestha,1,4,True,False
+Alexander Michael Petersen,3,4,False,False
+Munehiko Itoh,1,4,False,False
+Mike A. Merrill,1,4,False,False
+Mike A Thelwall,1,4,False,False
+Anirban Mitra,1,4,False,False
+Michael T. Gastner,1,4,True,False
+Guangyu Mu,1,4,False,False
+Günnur Karakurt,1,4,False,False
+Gülay Demir,1,4,False,False
+Haiyi Zhu,1,4,False,False
+Gabriele Colombo,2,4,False,False
+Funda Ustek‐Spilda,2,4,False,False
+Sébastien Rey Coyrehourcq,1,4,False,False
+Szabolcs Annus,1,4,False,False
+Muheng Yan,1,4,False,False
+Mónica Villavicencio,1,4,True,False
+Márk György Kis,1,4,False,False
+Mike Zajko,1,4,False,False
+Mike Steffen Schäfer,1,4,False,False
+Mike Fortun,1,4,False,False
+Andrew Smart,1,4,False,False
+Giovanni Mauro,1,4,True,False
+Stiene Praet,1,4,False,False
+Susan A. M. Vermeer,1,4,False,False
+Supraja Gurajala,1,4,False,False
+Haiquan Zhao,1,4,False,False
+Alessandra Urbinati,1,4,True,False
+Blake Hallinan,1,4,False,False
+Guanwen Zeng,1,4,True,False
+Christian Schulz,1,4,False,False
+Yannic Bracke,1,4,False,False
+Clémentine Cottineau,1,4,False,False
+Mário Henrique da Mata Martins,1,4,False,False
+Naoya Fujiwara,3,4,False,False
+Benjamin N. Jacobsen,3,4,False,False
+Behnam Bahrak,3,4,False,False
+Glen Berman,3,4,False,False
+Juliane Jarke,3,4,False,False
+Sudeepa Roy Dey,1,4,False,False
+Subrata Paul,1,4,False,False
+Hanna Suominen,1,4,False,False
+Halil Bişğin,1,4,False,False
+Haley Colgate,1,4,False,False
+Stephan Van der Veeken,1,4,False,False
+Flávio L. Pinheiro,2,4,True,False
+Tariq Shahzad,1,4,False,False
+Emily Chen,2,4,True,False
+Taichi Murayama,1,4,True,False
+Miao Li,1,4,True,False
+Menno Mostert,1,4,False,False
+Nadjib Achir,1,4,True,False
+Nadia Metoui,1,4,False,False
+Michele Ciavotta,1,4,True,False
+Mengting Zhang,1,4,False,False
+Giulia Contu,1,4,True,False
+Eun Woo Lee,2,4,False,False
+Federica Lucivero,2,4,False,False
+George H. L. Fletcher,2,4,False,False
+Habib Hamam,1,4,False,False
+H.J. van den Herik,1,4,False,False
+Xueyu Meng,1,4,False,False
+Xuan P. A. Gao,1,4,True,False
+Yang Liu,1,4,False,False
+Carlos Ortiz Marrero,1,4,False,False
+Cato van Schyndel,1,4,False,False
+Cathy Zimmerman,1,4,False,False
+Rubén Cuevas,3,4,False,False
+Kristian Bondo Hansen,3,4,False,False
+Mehmet Koyutürk,1,4,False,False
+Mehmet Emin Bakir,1,4,False,False
+Nathalie Lambrechts,1,4,False,False
+Nataša Djurdjevac Conrad,1,4,False,False
+Cor J. Veenman,1,4,False,False
+Xiu‐Xiu Zhan,1,4,True,False
+Stefanie Winkelmann,1,4,False,False
+Stefanie Amiruzzaman,1,4,False,False
+Bent Sortkær,1,4,False,False
+Haoxiang Chen,1,4,False,False
+Haode Du,1,4,True,False
+Gianni Barlacchi,1,4,True,False
+Xiuying Ma,1,4,False,False
+Xinyi Zhang,1,4,False,False
+Yi Lü,1,4,True,False
+Md. Rashedul Islam,1,4,False,False
+Md. Mahmudur Rahman,1,4,False,False
+Md. Khaliluzzaman,1,4,False,False
+Md Ashraful Alam,1,4,False,False
+Maxime Lenormand,1,4,True,False
+Takuma Yamaguchi,1,4,True,False
+Takayuki Uchiba,1,4,True,False
+Tehseen Mazhar,1,4,False,False
+Binshu Jia,1,4,False,False
+Bingxu Zhao,1,4,False,False
+Brahim Zarouali,1,4,False,False
+Stefano Nicotri,1,4,False,False
+Natalie Fischer,1,4,True,False
+Neele Charlotte Kinkel,1,4,False,False
+Meghan C. Halley,1,4,False,False
+Megha Ram,1,4,False,False
+Cliff Joslyn,1,4,False,False
+Clement Guitton,1,4,False,False
+Chris Callaghan,1,4,False,False
+Christof Schütte,1,4,False,False
+Hendrik Rob Taal,1,4,False,False
+Stefan Oehmcke,1,4,False,False
+Ge Zhang,1,4,False,False
+Gaël Poux-Médard,1,4,False,False
+Taner Giray Sonmez,1,4,True,False
+Tendai Gwanzura,1,4,False,False
+Georgios Paltoglou,1,4,False,False
+Georgina Cosma,1,4,False,False
+Gerrit Jan de Bruin,1,4,False,False
+D. J. Adams,1,4,False,False
+Lindsay Poirier,3,4,False,False
+Angelo Antonio Salatino,1,4,False,False
+Max Sklar,1,4,True,False
+Nathaniel Tkacz,1,4,False,False
+Alex Jie Yang,1,4,False,False
+Alex Dodge,1,4,False,False
+Sophie Truong,1,4,False,False
+Sophie Oldfield,1,4,False,False
+Sophie Arnaud‐Haond,1,4,True,False
+Hiroyasu Matsushima,1,4,False,False
+Hao Xu,1,4,False,False
+Heather A. Harrington,1,4,True,False
+Nathan P. Jones,1,4,False,False
+Neslihan Bisgin,1,4,False,False
+Nervo Xavier Verdezoto,1,4,True,False
+Maurizio Tesconi,1,4,True,False
+Md Akram Mumtaz,1,4,False,False
+Adriana Iamnitchi,1,4,False,False
+Daniel Hummel,1,4,False,False
+Daniel Edler,1,4,True,False
+Matteo Delfino,1,4,True,False
+Matthew Zook,1,4,False,False
+Mathew Garvin,1,4,False,False
+Matheus Araújo,1,4,False,False
+Massimiliano Fadda,1,4,False,False
+Nengjun Zhu,1,4,False,False
+Hillel Rapoport,1,4,True,False
+Hilary Nicole,1,4,False,False
+Hikaru Yamamoto,1,4,True,False
+Hongbo He,1,4,False,False
+Hong Qi,1,4,False,False
+Hong Hanh Nguyen,1,4,False,False
+Holliday Sims,1,4,False,False
+Stefano Menini,1,4,True,False
+Stefano Fiorini,1,4,True,False
+Hikaru Kashida,1,4,True,False
+Tarlis Tortelli Portela,1,4,False,False
+Soubhik Ghosh,1,4,False,False
+Soroush Zamani Alavijeh,1,4,False,False
+Hiroki Sakaji,1,4,False,False
+Hiroaki Tanaka,1,4,False,False
+Hiran Haridas Lathabai,1,4,False,False
+Neil F. Johnson,1,4,False,False
+Neetu Verma,1,4,False,False
+Philip Waggoner,3,4,False,False
+Zhuosen Liao,1,4,True,False
+Lynnette Hui Xian Ng,3,4,False,False
+Nicola Amoroso,1,4,False,False
+Xinjiang Lu,1,4,False,False
+Xingzhou Liang,1,4,True,False
+Xingwei Yang,1,4,False,False
+Adam S. Miner,1,4,False,False
+Xianglong Li,1,4,True,False
+Masanao Ochi,1,4,True,False
+Masaki Onishi,1,4,False,False
+Yulin Yu,1,4,True,False
+Dhivya Karmegam,2,4,False,False
+Yuehua Zhao,1,4,False,False
+Gautier Krings,1,4,True,False
+Takanobu Mizuta,2,4,False,False
+Ghislaine J. M. W. van Thiel,2,4,False,False
+Stefania Rubrichi,2,4,True,False
+Alejandro Moreo,1,4,True,False
+Andrea Jiménez,1,4,False,False
+Anna Vancsó,1,4,False,False
+Nicole M. Gatto,1,4,False,False
+Xiaochen Zhou,1,4,True,False
+Chris Russell,1,4,False,False
+Hugo Rojas,1,4,False,False
+Sirajam Munira,1,4,False,False
+Sinan G. Aksoy,1,4,False,False
+Simone Mulargia,1,4,False,False
+Thais Lobo,1,4,True,False
+Smitha Muthya Sudheendra,1,4,False,False
+Yasaman Asgari,1,4,True,False
+Xiaoxuan Wang,1,4,False,False
+Xiaowei Wang,1,4,False,False
+Xiaowei Chen,1,4,False,False
+Xiaojun Duan,1,4,True,False
+Ágnes Dinnyés,1,4,False,False
+Martin J. Tomasik,1,4,True,False
+Andrew Greatorex,1,4,True,False
+Andrew Curtis,1,4,False,False
+Andres Karjus,1,4,False,False
+Martin G. Leever,1,4,False,False
+Martin Balázs Bánóczy,1,4,False,False
+Marta Tuninetti,1,4,True,False
+Daniel Zaldívar,1,4,False,False
+Daniel Weisz Argomedo,1,4,False,False
+Daniel Schien,1,4,True,False
+Carles Muntaner,1,4,False,False
+Frederick Mubang,1,4,False,False
+Gabriele Di Bona,1,4,True,False
+Gabriela Ferraro,1,4,False,False
+Diego Pennacchioli,2,4,True,False
+Yuri Murayama,1,4,False,False
+Yunya Song,1,4,False,False
+Hussein Khraibani,1,4,False,False
+Benedict W. Wheeler,1,4,True,False
+Beth Malmskog,1,4,False,False
+Ichiro Sakata,1,4,True,False
+Ian Roberts,1,4,False,False
+Silvio Tunis,1,4,True,False
+Ilanthenral Kandasamy,1,4,False,False
+Carlo Campajola,2,4,True,False
+Fukun Chen,1,4,False,False
+Carla Massidda,1,4,True,False
+Ning Zhang,1,4,False,False
+Nina Sugiyama,1,4,True,False
+Nina Otter,1,4,True,False
+Niloy Paul,1,4,False,False
+Ola Söderström,1,4,False,False
+√Ångel Cuevas,3,4,False,False
+Anna Kawakami,1,4,False,False
+Anne Marie Weggelaar‐Jansen,1,4,False,False
+Maria Skeppstedt,1,4,False,False
+Mario Miguel Ojeda,1,4,True,False
+Thomas Soehl,1,4,False,False
+Ida Gran Andersen,1,4,False,False
+Ben Dennes,1,4,True,False
+Huijuan Wang,1,4,True,False
+Mark Sanderson,1,4,False,False
+Mark Greenwood,1,4,False,False
+Mark Dekker,1,4,True,False
+Noel Jacob Abraham,1,4,False,False
+Nitin Sawhney,1,4,False,False
+Marie C. Clay,1,4,False,False
+Nur Imroatus Sholikhah,1,4,False,False
+Nur Aji Wibowo,1,4,False,False
+Yang Wang,2,4,False,False
+Oliver Watteler,1,4,False,False
+Mariarosaria Taddeo,1,4,False,False
+Marian Necula,1,4,False,False
+Xiao-bo SHAN,1,4,False,False
+Francesco Osborne,1,4,False,False
+Francesco Molà,1,4,True,False
+Francesco Carli,1,4,True,False
+Wataru Souma,2,4,False,False
+Darius Plikynas,2,4,False,False
+Doheum Park,2,4,False,False
+Thibaut Chataing,1,4,False,False
+Daniela Mahl,1,4,False,False
+Daniela Johnson,1,4,False,False
+Darwin Sanhueza,1,4,False,False
+Oluwafemi Samson Olagbami,1,4,False,False
+Olof Nilsson,1,4,False,False
+Margaret O’Brien,1,4,False,False
+Olle Järv,1,4,False,False
+Orsolya Ring,1,4,False,False
+Marcus Torres,1,4,False,False
+Marcos André Gonçalves,1,4,False,False
+Oleksandr Karasov,1,4,False,False
+Onur TAYDAŞ,1,4,False,False
+Xavier Jayaraj Siddarth Ashok,1,4,False,False
+Ananya Singh,1,4,False,False
+Ananya Raju,1,4,False,False
+Benjamín Garzón,1,4,True,False
+Shusuke Shigenaka,1,4,False,False
+Shunki Takami,1,4,False,False
+Shuhei Watanabe,1,4,False,False
+Silvia Paldino,1,4,True,False
+Hui Chen,2,4,True,False
+Andrea Martani,1,4,False,False
+Manuel Mendoza-Hurtado,1,4,False,False
+Marco Bronzini,1,4,True,False
+Marco Avvenuti,1,4,True,False
+Daragh Murray,1,4,False,False
+Isaiah Oke Idisi,1,4,False,False
+Isabelle Thomas,1,4,False,False
+Iris Wallenburg,1,4,False,False
+Iva Bojić,1,4,True,False
+Sheng Zou,1,4,False,False
+Tianyi Wang,1,4,True,False
+Tianyi Li,1,4,True,False
+Simon Mayer,1,4,False,False
+Belinda L. Needham,1,4,False,False
+Xian Yang,1,4,False,False
+David Fotheringhame,1,4,False,False
+Anne Josiane Kouam,1,4,True,False
+Manuel Sacasa,1,4,True,False
+Mikkel Flyverbom,2,4,False,False
+Brian F. Tivnan,1,4,True,False
+Flávio Eduardo Aoki Horita,1,4,False,False
+Francisca Grommé,1,4,False,False
+Shiqing Wu,1,4,True,False
+Ishari Amarasinghe,1,4,True,False
+J.M. Gilsbach,1,4,False,False
+Irina Lut,1,4,False,False
+Mikaela Irene Fudolig,2,4,True,False
+Andreas Flache,2,4,False,False
+Zhichao Zhang,1,4,False,False
+Otto Saki,1,4,False,False
+Oscar Contreras Velasco,1,4,False,False
+Manfred Stede,1,4,False,False
+Mar Canet Solà,1,4,False,False
+David Martin-Borregon,1,4,True,False
+David Martens,1,4,False,False
+Wesley R. Moy,1,4,False,False
+Seo Young Kim,2,4,False,False
+Alexander Campolo,2,4,False,False
+Ieva Rizgelienė,2,4,False,False
+Ian Kloo,2,4,False,False
+Alexander Krauß,1,4,False,False
+Sheridan A. Stewart,1,4,False,False
+Bogdan Marian OANCEA,1,4,False,False
+Brian R Voter,1,4,False,False
+Brian Hudson,1,4,False,False
+Wen‐Ting Chung,1,4,False,False
+Chloë Brown,1,4,True,False
+Chisenga Muyoya,1,4,False,False
+Palakorn Achananuparp,1,4,False,False
+Paramveer S. Dhillon,1,4,True,False
+Paolo Rosso,1,4,False,False
+Fernando Vega,1,4,False,False
+Francesca Pratesi,1,4,True,False
+Francesca Comunello,1,4,False,False
+Francesca Belotti,1,4,False,False
+Thomas Schillemans,1,4,False,False
+Thomas Maillart,1,4,False,False
+Tianyu Wang,1,4,False,False
+Jacopo Staiano,1,4,True,False
+Jacopo Amidei,1,4,True,False
+J. Manuel Pérez-Verdejo,1,4,True,False
+Paola Gallo,1,4,True,False
+Mai Van Tran,1,4,False,False
+Mandana Saebi,1,4,False,False
+Pan Zhang,1,4,False,False
+Pan Tan,1,4,False,False
+David Cienfuegos Salgado,1,4,False,False
+Yingchun Wang,1,4,False,False
+Shichang Ding,1,4,True,False
+Jakob Rehmann,1,4,False,False
+Jake Ryland Williams,1,4,True,False
+Flavia Sancier‐Barbosa,1,4,False,False
+Filipe Nunes Ribeiro,1,4,False,False
+Wolfgang Zenk-Möltgen,1,4,False,False
+David J. T. Sumpter,1,4,False,False
+Luzie Helfmann,1,4,False,False
+Patrick F. A. van Erkel,1,4,False,False
+Patrick Allo,1,4,False,False
+Paul R. Brenner,1,4,False,False
+Pedro D. Manrique,1,4,False,False
+Paweł Sobkowicz,1,4,False,False
+Pavan Holur,1,4,True,False
+Tim Weninger,1,4,False,False
+Feng Mao,1,4,False,False
+Femke Mulder,1,4,False,False
+Felixander Kery,1,4,False,False
+James Tripp,1,4,False,False
+Ben Light,1,4,False,False
+Ziyou Gao,1,4,True,False
+M. Shamim Kaiser,1,4,False,False
+M. Gayathri Lakshmi,1,4,False,False
+Lígia Kiss,1,4,False,False
+Chiara Poletti,1,4,False,False
+David Meyer,1,4,False,False
+Wenhe Li,1,4,False,False
+Wen-Jie Xie,1,4,False,False
+Wen Xiong,1,4,False,False
+Lucy T. Greenberg,1,4,True,False
+Luka Borec,1,4,False,False
+Anthony D'Arienzo,1,4,True,False
+Anthony Brinkman,1,4,False,False
+Orion Penner,2,4,False,False
+Shadi Shahsavari,1,4,True,False
+Seto Herwandito,1,4,False,False
+Zaib-un-Nisa,1,4,False,False
+Isao Yagi,2,4,False,False
+Ingrid Metzler,2,4,False,False
+Matúš Medo,2,4,False,False
+Peng Wang,1,4,False,False
+Antònia Tugores,1,4,True,False
+Antonio Longa,1,4,True,False
+David Reimer,1,4,False,False
+David R. Keller,1,4,False,False
+Pete Fussey,1,4,False,False
+Peijie Jin,1,4,False,False
+Jamil As-ad,1,4,False,False
+Janusz A. Hołyst,1,4,False,False
+Pei Deng,1,4,False,False
+Luciano Floridi,1,4,False,False
+Lucia Gomez Teijeiro,1,4,False,False
+Lucas G. S. Félix,1,4,True,False
+Luiza Sayfullina,1,4,True,False
+Luisa Golland,1,4,False,False
+Luis Sanguiao Sande,1,4,False,False
+Peter Groenewegen,1,4,False,False
+Peter Grindrod,1,4,True,False
+Weiyu Zhang,1,4,True,False
+Carlos Caminha,1,4,True,False
+Carlo Nicolini,1,4,True,False
+Renee Marie Shelby,2,4,False,False
+Maximilian Heimstädt,2,4,False,False
+Lora E. Fleming,1,4,True,False
+Long Tuan Nguyen,1,4,False,False
+Semen Sorokin,1,4,False,False
+Shagun Mittal,1,4,False,False
+Beatrice Gobbo,1,4,False,False
+Alexey N. Medvedev,1,4,True,False
+Jan Schwalbach,1,4,False,False
+Jan Rombouts,1,4,True,False
+Lluís Danús,1,4,False,False
+Lovisa Sumpter,1,4,False,False
+Charles Bickham,1,4,True,False
+Chenting Jiang,1,4,True,False
+Peter Van Aelst,1,4,False,False
+Lisette Espín-Noboa,1,4,True,False
+Wenkang Jiang,1,4,False,False
+David Rideout,1,4,False,False
+Fei Yan,1,4,False,False
+Alexandre Reis Graeml,1,4,True,False
+Sebastian E. Ahnert,1,4,False,False
+Sebastian Alexander Müller,1,4,False,False
+Serena Tardelli,1,4,True,False
+Dhritiman Mukherjee,1,4,False,False
+Dewi Kartika Sari,1,4,False,False
+Desislava Hristova,1,4,True,False
+Derek A. Ruths,1,4,False,False
+Marthe Stevens,2,4,False,False
+Antoni Sobkowicz,1,4,False,False
+Arash Sioofy Khoojine,1,4,True,False
+Philecia Martin,1,4,False,False
+Phan Trinh Ha,1,4,False,False
+Phan Quoc Hung Mai,1,4,False,False
+Pierre Borgnat,1,4,True,False
+Pia Hardelid,1,4,False,False
+Phuong Giang Duong,1,4,False,False
+Liu Xi,1,4,True,False
+Lisi Qarkaxhija,1,4,True,False
+Pilli Sai Nishanth,1,4,False,False
+Ahana Bhattacharya,1,4,False,False
+Jean Burgess,1,4,False,False
+Jennifer Barella,1,4,False,False
+Sefer Darıcı,1,4,False,False
+Alexander Amini,1,4,True,False
+Jeffrey Heer,1,4,False,False
+Jeffrey D. Horbar,1,4,True,False
+Jeffrey Chan,1,4,False,False
+Adejimi Adesola Adeniji,1,4,False,False
+Ade Prastyani,1,4,False,False
+Federica Calanca,1,4,True,False
+Fattane Zarrinkalam,1,4,False,False
+Tim Althoff,1,4,False,False
+Tillmann Ohm,1,4,False,False
+Jens Christian Bjerring,2,4,False,False
+Javier Ureña-Carrión,2,4,True,False
+Jenny Woodman,1,4,False,False
+Sebastian Bernhardsson,1,4,True,False
+Jean‐Charles Delvenne,1,4,False,False
+Jeanne N. Clelland,1,4,False,False
+Jeanna Neefe Matthews,1,4,False,False
+Wanfeng Yan,1,4,False,False
+Wallace Chipidza,1,4,False,False
+Domingo Mery,1,4,False,False
+Pijush Kanti Kumar,1,4,False,False
+Pietro Panzarasa,1,4,True,False
+Antonia Fonck Larraín,1,4,False,False
+Limiao Zhang,1,4,True,False
+Lilla Vicsek,1,4,False,False
+Pietro Foini,1,4,True,False
+Ahmet Furkan Un,1,4,True,False
+Brenda Praggastis,1,4,False,False
+Brandon Costelloe‐Kuehn,1,4,False,False
+Bruno Ribeiro,1,4,False,False
+Bruno Campanelli,1,4,True,False
+Jeroen Wolbers,1,4,False,False
+Fabrício Benevenuto,1,4,False,False
+Fabrizio Sebastiani,1,4,True,False
+Fabrizio Natale,1,4,True,False
+Pradhyumna Joshi,1,4,False,False
+Pollyanna Gonçalves,1,4,False,False
+Liesbeth Zack,1,4,False,False
+Lionel Robert,1,4,False,False
+Lingdan Sun,1,4,False,False
+Antonia Godoy‐Lorite,1,4,False,False
+Pratham Manja,1,4,False,False
+Leonardo Nizzoli,1,4,True,False
+Sara Venturini,1,4,True,False
+Sara Vannini,1,4,False,False
+Saskia Greyling,1,4,False,False
+Jonathan Roberge,2,4,False,False
+Johannes J. M. van Delden,2,4,False,False
+Zaher Khraibani,1,4,False,False
+Yérali Gandica,1,4,False,False
+Jesús López,1,4,False,False
+Jessica T. Davis,1,4,True,False
+Tiziano Fagni,1,4,True,False
+Lida Anestidou,1,4,False,False
+Libby Bishop,1,4,False,False
+Polina Panicheva,1,4,False,False
+Prema Nedungadi,1,4,False,False
+Li Wang,1,4,False,False
+Li An,1,4,False,False
+Lin Xiao,1,4,True,False
+Cang Wu,1,4,False,False
+Camilla Öhman,1,4,False,False
+Sara Beery,1,4,False,False
+Santo Fortunato,1,4,True,False
+Sanne Kruikemeier,1,4,False,False
+Sarah Fox,1,4,False,False
+Crystal Soderman,2,4,False,False
+Jian Xu,1,4,False,False
+Jian Cao,1,4,False,False
+Jiahui Wu,1,4,True,False
+Jianping Li,1,4,True,False
+Sanhong Deng,1,4,False,False
+Jiaxue Li,1,4,False,False
+Jiaxiu Dai,1,4,False,False
+Dimitris Kotzinos,1,4,True,False
+Vivian Joseph,1,4,False,False
+Vittorio Loreto,1,4,True,False
+Wataru Yamada,1,4,False,False
+Wasim Ahmad,1,4,False,False
+Waseem Ahmad,1,4,False,False
+Qian Zhang,2,4,True,False
+Marinella Petrocchi,2,4,True,False
+Mario Haim,2,4,False,False
+Anja Bechmann,2,4,False,False
+Masanori Takano,2,4,True,False
+Lei Lin,1,4,False,False
+Lawrence O'Higgins Hall,1,4,False,False
+Lawal A. Suleiman,1,4,False,False
+Lavinia Rossi Mori,1,4,True,False
+Qingsong Sun,2,4,False,False
+Caio Ponte,1,4,True,False
+CJ Reynolds,1,4,False,False
+Carl Colglazier,1,4,False,False
+António Pereira Barata,1,4,False,False
+Alexandra Middleton,1,4,False,False
+Jinhyuk Yun,2,4,True,False
+Ali Naim,1,4,False,False
+Ali Mert Ertugrul,1,4,False,False
+Yongli Ren,1,4,False,False
+Fariba Karimi,1,4,True,False
+Qiang Fu,1,4,False,False
+Pushan Kumar Dutta,1,4,False,False
+Qirui Tang,1,4,False,False
+Qing Li,1,4,True,False
+Noortje Marres,2,4,False,False
+Jing Zeng,1,4,False,False
+Joachim Meyer,1,4,True,False
+Jo Miller,1,4,False,False
+Jisu Huh,1,4,False,False
+Johann Moritz Laux,1,4,False,False
+Joelle Mak,1,4,False,False
+Jianming Guo,1,4,False,False
+Jiankun Liu,1,4,False,False
+Qianru Chen,1,4,False,False
+L. Méndez-Morales,1,4,True,False
+Laura K. Nelson,1,4,False,False
+Laura Hernández,1,4,True,False
+Anurag Dutta,1,4,False,False
+Anuradha Mitra,1,4,False,False
+Antoinette de Bont,2,4,False,False
+Adeline Decuyper,1,4,False,False
+Jocelyn Dunstan,1,4,False,False
+Johannes Zonker,1,4,False,False
+Salvatore Vilella,2,4,True,False
+Sam H A Muller,2,4,False,False
+Eufrásio de Andrade Lima Neto,1,4,False,False
+Eufemia Tinelli,1,4,False,False
+Ettore Recchi,1,4,True,False
+Ethan Chen,1,4,False,False
+Eva Dziadula,1,4,False,False
+Fabrice Lécuyer,1,4,True,False
+Domingo Ortíz-Boyer,1,4,False,False
+Vincent D. Blondel,1,4,True,False
+Vwani Roychowdhury,1,4,True,False
+Rafael Grohmann,2,4,False,False
+Kunihiro Miyazaki,1,4,True,False
+Quang Hung Nguyen,1,4,False,False
+Raghav Chugh,1,4,False,False
+Toni Anwar,1,4,False,False
+Sam Hames,2,4,False,False
+Karin Florentien van Es,2,4,False,False
+Sandra Barragán,1,4,False,False
+Larisa V. Mararitsa,1,4,False,False
+Lara Minkus,1,4,True,False
+Lanqin Yuan,1,4,False,False
+Lance M. Kaplan,1,4,False,False
+Qinyi Zhou,1,4,True,False
+Qintao Huang,1,4,False,False
+Rakhi Mohan,1,4,False,False
+Kuda Hove,1,4,False,False
+Krzysztof Suchecki,1,4,False,False
+Krittika D’Silva,1,4,True,False
+Kristina Radivojevic,1,4,False,False
+Kwame Porter Robinson,1,4,False,False
+Kin Wai Ng,1,4,False,False
+John O’Hare,1,4,False,False
+Athilingam Ramamoorthy,1,4,False,False
+Axel Finke,1,4,False,False
+Said Hussein,1,4,False,False
+Saffron J. O’Neill,1,4,True,False
+Tsung Heng Wu,1,4,False,False
+Ester Á. Serrão,1,4,True,False
+Estelle Hary,1,4,False,False
+Dongwoo Lim,1,4,True,False
+Dongjin Song,1,4,False,False
+Yongzheng Tian,1,4,False,False
+Chakresh Kumar Singh,1,4,True,False
+Krishna P. Gummadi,1,4,True,False
+Kenneth A Joseph,1,4,False,False
+Kimitaka Asatani,1,4,True,False
+Kim Fortun,1,4,False,False
+Erlina Erlina,1,4,False,False
+Erinma Ochu,1,4,False,False
+Erika M. Edwards,1,4,True,False
+Erik Laes,1,4,False,False
+Erik Cuevas,1,4,False,False
+Samuel C. Woolley,2,4,False,False
+Johanna Kostenzer,1,4,False,False
+John V. Skvoretz,1,4,False,False
+John P. Sullivan,1,4,False,False
+Keyan Ghazi-Zahedi,1,4,True,False
+Rajat Verma,1,4,False,False
+Raghu Raman,1,4,False,False
+Rasha A. Abdulla,1,4,False,False
+Ranvijay,1,4,False,False
+Ramniwas Lodhi,1,4,False,False
+Rebecca Scharlach,1,4,False,False
+Rebecca Lovell,1,4,True,False
+Tuukka Tammi,1,4,False,False
+Eric Malmi,1,4,True,False
+Tomás Mussi Reyero,1,4,True,False
+Jon Crowcroft,1,4,True,False
+Tristan J. B. Cann,1,4,True,False
+Charlotte De Clerck,1,4,False,False
+Dyah Pitaloka,1,4,False,False
+Duy Dang-Pham,1,4,False,False
+Dragan Stevan Pamucar,1,4,False,False
+Edoardo Sebastiano De Duro,1,4,True,False
+Kenneth Holstein,1,4,False,False
+Jonas Sivelä,1,4,False,False
+Jordan Taylor,1,4,False,False
+Jordan K. Kobellarz,1,4,True,False
+Joshua Garland,1,4,True,False
+Salwa Mansour,1,4,False,False
+Salvatore Romano,1,4,True,False
+Jonas Recker,1,4,False,False
+Jon Zelner,1,4,False,False
+Victor Brabant,1,4,True,False
+Veysel Bozan,1,4,False,False
+Vincenzo Nicosia,1,4,True,False
+Edith Haim,1,4,True,False
+Ege Demirci,1,4,True,False
+Zhiqiang Cai,1,4,False,False
+Amin Mazloumian,1,4,False,False
+Ke Xie,1,4,True,False
+Enrico Motta,1,4,False,False
+Emre Sarigöl,1,4,True,False
+Emmanuel M. Vincent,1,4,True,False
+Travis Coan,1,4,True,False
+Ryo Hamawaki,1,4,False,False
+Saba Rebecca Brause,1,4,False,False
+Jonathan Cardoso‐Silva,1,4,False,False
+Jonathan Bailiss,1,4,False,False
+Kendra Kintzi,1,4,False,False
+Razvan Amironesei,1,4,False,False
+Alyssa Hasegawa Smith,1,4,False,False
+Alys McAlpine,1,4,False,False
+Kevin S. Kung,1,4,True,False
+Kevan A Buckley,1,4,False,False
+Vasco Furtado,1,4,True,False
+Joshua S. White,1,4,False,False
+João Porto de Albuquerque,1,4,False,False
+Zhenzheng Ouyang,1,4,True,False
+Alli Morgan,1,4,False,False
+Eiji Aramaki,1,4,False,False
+Abhishek Gaur,1,4,False,False
+Abhinav Mehrotra,1,4,True,False
+Efe Tuzun,1,4,True,False
+Ee-Peng Lim,1,4,False,False
+Eduardo Cruz,1,4,True,False
+Elena Garuccio,1,4,False,False
+Katharina E. Kinder-Kurlanda,1,4,False,False
+Kazeem Babatunde Akande,1,4,False,False
+Kay Zak Wine,1,4,False,False
+Katrin Weller,1,4,False,False
+Keiichi Ochiai,1,4,False,False
+Kees Boersma,1,4,False,False
+Alvianto Wahyudi Utomo,1,4,False,False
+Vasilisa Kuznetsova,1,4,False,False
+Ricardo Ewert,1,4,False,False
+Ricardo A. Baeza-Yates,1,4,True,False
+Karsten Donnay,2,4,False,False
+Judit Takács,1,4,False,False
+A. S. Anandhukrishna,1,4,False,False
+José Ignacio Alvarez-Hamelin,1,4,True,False
+Manuel Pratelli,2,4,True,False
+Rocco De Nicola,2,4,True,False
+Lina Dencik,2,4,False,False
+Robin I. M. Dunbar,2,4,True,False
+Rhea D’Silva,1,4,False,False
+Rex W. Douglass,1,4,False,False
+René Pfitzner,1,4,True,False
+Riccardo Improta,1,4,True,False
+Yixu Wang,1,4,False,False
+Emma Franchino,1,4,True,False
+Emily Denton,1,4,False,False
+Rowan Wilken,1,4,False,False
+Ruth Ann Althaus,1,4,False,False
+Runtong Li,1,4,False,False
+Runqiang Wang,1,4,False,False
+Aryn C. Karpinski,1,4,False,False
+Audrey Bennett,1,4,False,False
+Sabina Leonelli,2,4,True,False
+Yiwei Tong,1,4,True,False
+Caitrin Armstrong,1,4,False,False
+Riccardo Guidotti,1,4,True,False
+Robbert A. F. L. Woltering,1,4,False,False
+Eleni Linos,1,4,False,False
+Julian Sienkiewicz,1,4,False,False
+Julian Jang‐Jaccard,1,4,False,False
+Emilio Hernández-García,1,4,True,False
+Aadesh Salecha,1,4,False,False
+Valerio Ciotti,1,4,True,False
+Kacper T. Gradoń,1,4,False,False
+Karin Hannes,1,4,False,False
+Zeinab Noorian,1,4,False,False
+János Török,1,4,True,False
+Kane Race,1,4,False,False
+Kai Nagel,1,4,False,False
+Caitlin Bentley,1,4,False,False
+King‐Wa Fu,2,4,False,False
+Antonio A. Casilli,2,4,False,False
+Emanuel Deutschmann,1,4,True,False
+Elvira María Restrepo,1,4,False,False
+Elmira Akbaripourdibazar,1,4,False,False
+Alain Mermoud,1,4,False,False
+Ulrike Tillmann,1,4,True,False
+Zengxiang Lei,1,4,False,False
+Zekiye Tamer Gencer,1,4,False,False
+Julien Perret,1,4,False,False
+Julie Vallée,1,4,False,False
+Julie Ferguson,1,4,False,False
+Emma Mc Cluskey,1,4,True,False
+Yu-Hsuan Hsu,1,4,False,False
+Abdul Rohman,1,4,False,False
+Roberto Bellotti,1,4,False,False
+Romain Reuillon,1,4,False,False
+Ron Eglash,1,4,False,False
+Justien Dingelstad,1,4,False,False
+Junichiro Mori,1,4,True,False
+Jônata Tyska Carvalho,1,4,False,False
+Jérôme Kunegis,1,4,True,False
+Emilie Purvine,1,4,False,False
+Emil L. Smith,1,4,False,False
+Christophe Cloquet,1,4,False,False
+Mirta Galešić,1,4,True,False
+Deborah A. Lupton,4,4,False,False
+Angela Bonifati,1,4,True,False
+Ang Li,1,4,False,False
+Mireia Fernández-Ardèvol,1,4,False,False
+Ghazal Kalhor,4,4,False,False
+Miyuki Matsumoto,1,4,False,False
+Christopher P. Kempes,1,4,False,False
+Christopher N. Krewson,1,4,False,False
+Yan-Hong Yang,1,4,False,False
+Yan Teng,1,4,False,False
+Yanjing Li,1,4,False,False
+A. Paolo Masucci,1,4,True,False
+Yaxuan Liu,1,3,False,False
+Grant Latina,1,3,False,False
+Guoliang Yang,1,3,False,False
+Gunhild Tøndel,1,3,False,False
+Bhuvaneswari Swaminathan,1,3,False,False
+Alessandro Galeazzi,1,3,False,False
+Yuichi Kichikawa,1,3,False,False
+Giovanna Miritello,1,3,True,False
+Golshid Ranjbaran,1,3,False,False
+Giuseppe Pappalardo,1,3,True,False
+Chung-hong Chan,1,3,True,False
+Chun Tong,1,3,False,False
+Morteza Shahrezaye,1,3,False,False
+Morten Goodwin,1,3,False,False
+Mikko Mattila,1,3,False,False
+Chung‐hong Chan,1,3,False,False
+Yafei Li,1,3,True,False
+Rosa María Ortega-Mendoza,1,3,False,False
+Junda He,1,3,True,False
+Juan Miguel Rodríguez López,1,3,False,False
+Ros Williams,1,3,False,False
+Romualdo Pastor‐Satorras,1,3,True,False
+Junming Huang,1,3,True,False
+Junior Yuner Zhu,1,3,False,False
+Jürgen Scheffran,1,3,False,False
+Alicia Myles Sheares,1,3,False,False
+Reuben Binns,2,3,False,False
+Kunwoo Park,2,3,True,False
+Konstantinos Charmanas,2,3,False,False
+Konstantinos Pelechrinis,2,3,True,False
+Emilie Vrain,1,3,False,False
+Emiliano del Gobbo,1,3,False,False
+Christoph Raetzsch,1,3,False,False
+Alisdair O. G. Wallis,1,3,True,False
+Armin Pournaki,1,3,False,False
+Caitlin Robinson,1,3,False,False
+Kenji Yokotani,2,3,True,False
+Val Mitchell,1,3,False,False
+Veronika Kalouguina,1,3,False,False
+Emese Domahidi,1,3,False,False
+Agnieszka Czaplicka,1,3,True,False
+Ajaykumar Manivannan,1,3,True,False
+Uma Rani,1,3,False,False
+Juliana Emanuella Gonçalves,1,3,False,False
+Yu Tian,1,3,True,False
+Abdullah Alhadlaq,1,3,True,False
+Abdelmalik Taleb Ahmed,1,3,False,False
+Roland Bouffanais,1,3,True,False
+Rosalind M. Eggo,1,3,True,False
+Vanessa Peña-Araya,1,3,True,False
+Vanessa A. Massaro,1,3,False,False
+Valerio Gemmetto,1,3,False,False
+Roberta Rocca,1,3,False,False
+Robert Y. Shapiro,1,3,False,False
+Robert Willim,1,3,False,False
+Robert Weibel,1,3,False,False
+Karolin Eva Kappler,1,3,True,False
+Zamilur Rahman,1,3,False,False
+Roberto Montecino,1,3,False,False
+Juuso Karikoski,1,3,True,False
+Kaitlyn Simms,1,3,False,False
+Arram Bae,1,3,False,False
+Arnim Bleier,1,3,True,False
+Robin van den Akker,1,3,False,False
+Robin Steedman,1,3,False,False
+Elida Izani Ibrahim,1,3,False,False
+Elizabeth Shepherd,1,3,False,False
+Elizabeth Munch,1,3,False,False
+Ruben L. Bach,1,3,False,False
+Roxanne Connelly,1,3,False,False
+Juan Intan Kanggrawan,1,3,False,False
+Juan Gómez‐Romero,1,3,False,False
+Julia Nee,1,3,False,False
+Roberto Centeno,1,3,False,False
+Ulrike Klinger,1,3,False,False
+Emily Creamer,1,3,False,False
+Emily Ashton,1,3,False,False
+Omar A. Guerrero,2,3,False,False
+A. P. Baêta Scarpelli,1,3,False,False
+Emma Fraxanet,1,3,True,False
+Elisabeth Höldrich,1,3,False,False
+Ziyun Yuan,1,3,True,False
+Emma Demirel,1,3,False,False
+Emily Sofi Ohman,1,3,False,False
+Emily Gray,1,3,False,False
+Audrey Yue,1,3,False,False
+Zhengqiu Zhu,1,3,False,False
+Zhengfeng Huang,1,3,False,False
+Zheng Yang,1,3,False,False
+Young‐Rok Kim,1,3,False,False
+Youdinghuan Chen,1,3,False,False
+Elijah Knaap,1,3,False,False
+Bu‐Sung Lee,1,3,False,False
+Callum Cant,1,3,False,False
+Caleb M. Koch,1,3,False,False
+Kate Weiner,1,3,False,False
+Kate M. Miltner,1,3,False,False
+José-Antonio Ontalba-Ruipérez,1,3,False,False
+José Ángel Gonzalez,1,3,False,False
+José de Jesús Titla-Tlatelpa,1,3,False,False
+Juha Koljonen,1,3,False,False
+Jufang Zhang,1,3,True,False
+Özlem Durmaz İncel,1,3,True,False
+Abdoul Razac Sané,1,3,False,False
+José Lobo,1,3,True,False
+José González-Cabañas,1,3,False,False
+Ruiqi Li,1,3,True,False
+Rianne Dekker,1,3,False,False
+Roger Th. A. J. Leenders,2,3,False,False
+René van der Wal,1,3,False,False
+Renáta Németh,1,3,False,False
+Renyi He,1,3,False,False
+Richard Milton,1,3,False,False
+Abhay Singh,1,3,False,False
+Elena Candellone,1,3,False,False
+Veronica Mesina,1,3,True,False
+Vernon Gayle,1,3,False,False
+Katharina Lawall,1,3,False,False
+Kaveh Kadkhoda Mohammadmosaferi,1,3,True,False
+Katsumasa Hamaguchi,1,3,True,False
+Katie Ryan,1,3,False,False
+Kei‐ichi Tainaka,1,3,False,False
+Kees Zoethout,1,3,False,False
+Amirarsalan Rajabi,1,3,False,False
+Vasyl Palchykov,1,3,False,False
+Karthik Ram,1,3,False,False
+Ricardo Solís,1,3,False,False
+Sabine Niederer,2,3,False,False
+Liam Magee,2,3,False,False
+Vasiliki Voukelatou,1,3,True,False
+Vikrant Kaulgud,1,3,False,False
+Eiji Motohashi,1,3,True,False
+S. Plaszczynski,1,3,False,False
+Alfred Krzywicki,1,3,False,False
+Alfonso Semeraro,1,3,True,False
+Juan Carlos Medina Serrano,1,3,False,False
+Juan Carlos Fernandez Toledano,1,3,True,False
+Joël Wagner,1,3,False,False
+João Pinheiro Neto,1,3,False,False
+João A. Leite,1,3,False,False
+Zhenyu Yang,1,3,False,False
+Allbens P. F. Atman,1,3,False,False
+Ryota Kobayashi,1,3,True,False
+Enzo Tagliazucchi,1,3,True,False
+Abhijit Chakraborty,1,3,False,False
+Renan Xavier Cortes,1,3,False,False
+Rena Bakhshi,1,3,False,False
+V. Subramaniyaswamy,1,3,False,False
+V. S. Subrahmanian,1,3,False,False
+Bruno Botas,1,3,False,False
+Joseph Andria,1,3,False,False
+Josep Perelló,1,3,True,False
+Josep Ferrer,1,3,True,False
+Jorge Ángel González Ordiano,1,3,False,False
+Sabrina Gaito,1,3,False,False
+Kenji Terada,1,3,False,False
+Raven O’Rourke,1,3,False,False
+Renaud Jardri,1,3,False,False
+Kelley Cotter,1,3,False,False
+Ranjana Das,1,3,False,False
+Zhe Peng,1,3,False,False
+Edoardo Fadda,1,3,True,False
+Victoria Koh,1,3,True,False
+Jorge Serrano-Cobos,1,3,False,False
+Jordan T. Kemp,1,3,True,False
+Joras Ferwerda,1,3,False,False
+Josh Harrison,1,3,False,False
+Alexis Saltzman,1,3,False,False
+Alvaro Chacon,1,3,False,False
+Alpana,1,3,False,False
+Allison C. Morgan,1,3,False,False
+Vicente López-López,1,3,False,False
+Veselka Boeva,1,3,False,False
+Vito D. P. Servedio,1,3,True,False
+Edgar E. Kausel,1,3,False,False
+Ed Manley,1,3,False,False
+Zhihuai Lin,1,3,False,False
+Byunghwee Lee,1,3,False,False
+Erianne A. Weight,1,3,False,False
+Eraldo Ribeiro,1,3,True,False
+Tomás H. Reyes,1,3,False,False
+Tomás Cicchini,1,3,True,False
+Trivik Verma,1,3,False,False
+Esteban Andrés Ríssola,1,3,False,False
+Ernesto de León,1,3,False,False
+Raúl Barba-Rojas,1,3,False,False
+Yimei Zhu,1,3,False,False
+Duy Quang Vu,1,3,False,False
+Duccio Gamannossi degl’Innocenti,1,3,False,False
+Arturo Canales,1,3,True,False
+Keumsook Lee,1,3,False,False
+Zhiren Huang,1,3,False,False
+Zhiqiang Mei,1,3,False,False
+Erik D. Mueller,1,3,False,False
+Saeed Ur Rehman,1,3,False,False
+Lefteris Angelis,2,3,False,False
+Julian Posada,2,3,False,False
+Samantha K. Murphy,1,3,False,False
+Kheir Eddine Daouadi,1,3,False,False
+Khanh Bao Huynh,1,3,False,False
+Rasmus Hoffmann Birk,1,3,False,False
+Raquel Rodríguez-García,1,3,False,False
+Raquel Alvarez,1,3,True,False
+Raphael Heiko Heiberger,1,3,False,False
+Klairi Filippou,1,3,False,False
+Ramya Natarajan,1,3,False,False
+Torben Elgaard Jensen,1,3,True,False
+Brigitte Unger,1,3,False,False
+C. Fanelli,1,3,True,False
+Sairaj M. Patki,1,3,False,False
+Sai M. Harsha Kota,1,3,False,False
+Saeid Pashazadeh,1,3,False,False
+Trong-Hop Do,1,3,False,False
+Fabian Baumann,1,3,True,False
+Tom Theile,1,3,False,False
+Dorian Quelle,1,3,True,False
+Dongwoo Kim,1,3,False,False
+Dongna Wang,1,3,False,False
+Мириам Реди,1,3,True,False
+Chaitanya Suryawanshi,1,3,False,False
+Koya Sato,1,3,True,False
+Rafael Prieto-Curiel,1,3,False,False
+Khushi Kumari,1,3,False,False
+Erjian Liu,1,3,False,False
+Erin Martin,1,3,False,False
+Laia Castro,1,3,True,False
+Rafael A. Barrio,1,3,True,False
+Rachid Belaroussi,1,3,False,False
+Rachel Maunganui Wolfgramm,1,3,False,False
+Rajiv N. Rimal,1,3,False,False
+Koushik Ganesan,1,3,False,False
+Koray Saglam,1,3,False,False
+Kuldip Singh Atwal,1,3,False,False
+Kuan-Hung Kuo,1,3,False,False
+Kyle A. Nash,1,3,False,False
+Kuo‐Yu Tsai,1,3,False,False
+Kjerstin Thorson,1,3,False,False
+Kirill Solovev,1,3,False,False
+Krishna Saketh Kamadana,1,3,False,False
+Axel Meunier,1,3,True,False
+Austin Horng‐En Wang,1,3,False,False
+Toko Kiyonari,1,3,False,False
+Todd K. Hartman,1,3,False,False
+Tobias R. Keller,1,3,False,False
+Jooyoung Lee,2,3,False,False
+Kate Williams,2,3,False,False
+Samuel Frederick,1,3,False,False
+Samuel F. Way,1,3,False,False
+Samin Aref,1,3,False,False
+Sam Wai-yeung Ho,1,3,False,False
+Sander Klous,1,3,False,False
+Alexandre G. Evsukoff,1,3,True,False
+Kun Guo,1,3,False,False
+Kumar Yogeeswaran,1,3,False,False
+Kumar Utkarsh,1,3,False,False
+Lanjun Luo,1,3,False,False
+Lama Alqazlan,1,3,False,False
+Joanna Strycharz,1,3,False,False
+Joan Somers,1,3,False,False
+Joan L. Walker,1,3,True,False
+Salomé Leclercq,1,3,False,False
+Fabio G. Rojas,1,3,True,False
+Fabio A. Crestani,1,3,False,False
+Domonkos Sík,1,3,False,False
+Dominique Geissler,1,3,False,False
+Dominic James DiFranzo,1,3,False,False
+Vincent Bouttier,1,3,False,False
+Vili Lehdonvirta,1,3,False,False
+Víctor Roberto Morales Oñate,1,3,False,False
+Víctor Manuel Yeste Moreno,1,3,False,False
+Zheng Lin,1,3,True,False
+Qishan Zhang,1,3,False,False
+Tom F. A. Watts,1,3,False,False
+Qijian Zheng,1,3,False,False
+Youwei Yuan,1,3,False,False
+Nobuhito Abe,2,3,True,False
+Nikolaos Mittas,2,3,False,False
+Nikki Stevens,2,3,False,False
+Samantha Clark,1,3,False,False
+Jinchang Liu,1,3,False,False
+Jihye Lee,1,3,False,False
+Rachel Dinh,1,3,True,False
+LI Yong-ning,1,3,False,False
+Laura Radaelli,1,3,True,False
+Laura Liebig,1,3,False,False
+Laura Cram,1,3,False,False
+Anwesha Sengupta,1,3,False,False
+Aditya Kumar,1,3,False,False
+Adeyinka Oluwabusayo Abiodun,1,3,False,False
+Alexandra Eveleigh,1,3,False,False
+Jingyuan Yu,1,3,False,False
+Jingyi Hu,1,3,False,False
+Yuan Yan Tang,1,3,True,False
+Yu-tzung Chang,1,3,False,False
+Lasse S. Vestergaard,1,3,False,False
+Lars Sköld,1,3,False,False
+Lars Lundberg,1,3,False,False
+Qianen He,1,3,False,False
+Qian Wang,1,3,True,False
+Puma Shen,1,3,False,False
+Laurens Vandercruysse,1,3,False,False
+Lauren Scorer,1,3,False,False
+Lauren M. McLaren,1,3,False,False
+Zheng Liang,1,3,False,False
+Zheng Fang,1,3,False,False
+Lauren Charles,1,3,False,False
+Laura van Geene,1,3,False,False
+Laura Weiss Roberts,1,3,False,False
+Lei Xia,1,3,False,False
+Levi John Wolf,1,3,False,False
+Amaury Trujillo,1,3,True,False
+Ana Valdivia,1,3,True,False
+Ana Maria Jaramillo,1,3,True,False
+Antônio A. F. Loureiro,1,3,True,False
+Ariel Salgado,1,3,True,False
+Laura C. Carpi,1,3,False,False
+Jinlong Fei,1,3,False,False
+Jyoti Prakash Singh,2,3,False,False
+John Bollenbacher,2,3,True,False
+Jin-Hee Cho,2,3,False,False
+Jenny L. Davis,2,3,False,False
+Bahrul Ilmi Nasution,1,3,False,False
+Ngai Keung Chan,2,3,False,False
+Jiang Zhang,1,3,True,False
+Farhan Khan,1,3,False,False
+Farane Jalali Farahani,1,3,False,False
+Fan Zhang,1,3,False,False
+Brendan T Lawson,1,3,False,False
+Tiziano Squartini,1,3,True,False
+Tiziano Piccardi,1,3,True,False
+Sanjay Podder,1,3,False,False
+Sandro Meloni,1,3,True,False
+Sandra Martínez-Cabezas,1,3,False,False
+Sara Hanke,1,3,False,False
+Auguste Caen,1,3,True,False
+Sara Ghilardi,1,3,False,False
+Anna Sapienza,2,3,True,False
+Zachary Steinert-Threlkeld,1,3,True,False
+Jessica Gabriele Walter,1,3,False,False
+Jessica Bagnall,1,3,False,False
+Aike Alexander Steentoft,1,3,False,False
+Lena Maier,1,3,False,False
+Licinia Güttel,1,3,False,False
+Pu Wang,1,3,False,False
+Li-Ming Ma,1,3,False,False
+León Danon,1,3,True,False
+Carl Boettiger,1,3,False,False
+Carin Graminius,1,3,False,False
+Sara Fontanella,1,3,False,False
+Sarah Cunningham‐Burley,1,3,False,False
+Sarah C. Perret,1,3,True,False
+August Bourgeus,1,3,False,False
+Audun D. Myers,1,3,False,False
+Albert L. Refiti,1,3,False,False
+Alben Rome Bagabaldo,1,3,True,False
+Bruno Latour,1,3,True,False
+Bruno Damásio,1,3,True,False
+Sarah Myers West,1,3,False,False
+Fabrizio Germano,1,3,True,False
+Prasanta Kumar Panigrahi,1,3,False,False
+Ponnurangam Kumaraguru,1,3,True,False
+Lingling Xia,1,3,False,False
+Antonio Lima,1,3,True,False
+Antonio Giuffrida,1,3,True,False
+Antonio Desiderio,1,3,True,False
+An Jacobs,1,3,False,False
+Preksha Pareek,1,3,False,False
+B. Rushi Kumar,2,3,False,False
+Zahra Zsuzsanna Stardust,1,3,False,False
+Sebastián Lehuedé,2,3,False,False
+Abdul Karim Obeid,1,3,False,False
+Addison Waller,1,3,False,False
+Felix Gaisbauer,1,3,False,False
+Clément Le Ludec,2,3,False,False
+Jeongin Park,1,3,False,False
+Jenny Alexandra Cifuentes,1,3,False,False
+Jennifer Pierre,1,3,False,False
+Waldo Fajardo,1,3,False,False
+Diana Zavala‐Rojas,1,3,False,False
+Dohyung Kim,1,3,True,False
+Pijush Kanti Dutta Pramanik,1,3,False,False
+Pietro Gravino,1,3,True,False
+Pietro Giardina,1,3,False,False
+Pierre‐Olivier Vandanjon,1,3,False,False
+Aihua Jiang,1,3,True,False
+Diego Garlaschelli,1,3,False,False
+Diego F. M. Oliveira,1,3,True,False
+Didem Gündoğdu,1,3,True,False
+Phoey Lee Teh,2,3,False,False
+Arcot Sowmya,1,3,False,False
+Aran Bhambra,1,3,False,False
+Aparajita Bhandari,1,3,False,False
+Ling Wu,1,3,False,False
+Philip J. B. Jackson,1,3,False,False
+Pierre Hankach,1,3,False,False
+Ahmed Aziz,1,3,False,False
+Ahmed Abouzeid,1,3,False,False
+Jayaraman Krishnamoorthy Valadi,1,3,False,False
+Segun Goh,1,3,False,False
+Alexander Bernier,1,3,False,False
+Jeffrey R. Stevens,1,3,False,False
+Peter M. A. Sloot,1,3,False,False
+Lirika Sola,1,3,False,False
+Yu Cheung Wong,1,3,False,False
+Timotéo Carletti,1,3,True,False
+Fei Gao,1,3,True,False
+Federico Zamberlán,1,3,False,False
+Federico Cinus,1,3,True,False
+Fernando Díez,1,3,False,False
+Tianchen Luo,1,3,True,False
+Alexey Boyarsky,1,3,False,False
+Sebastian Lautz,1,3,True,False
+Sergio Contreras-Espinoza,1,3,False,False
+Sergio Consoli,1,3,False,False
+Dharil Patel,1,3,False,False
+Dennis Beng Kiat Kwek,1,3,False,False
+Dimitrios J. Economou,1,3,False,False
+Aymen Khan,1,3,False,False
+Ayako Morishita,1,3,False,False
+Basil Grammaticos,1,3,False,False
+Bartha Maria Knoppers,1,3,False,False
+Jason Chilvers,1,3,False,False
+Alex S. Taylor,1,3,False,False
+Alex S. O. Toledo,1,3,False,False
+Weili Wu,2,3,False,False
+Shanti Sumartojo,1,3,False,False
+Shangrui Wang,1,3,False,False
+Yong Tan,1,3,True,False
+Yong Bo Zhao,1,3,False,False
+Wei-Yang Chang,1,3,False,False
+Wei Quin Yow,1,3,True,False
+Peter Sandøe,1,3,False,False
+Peter Ranacher,1,3,False,False
+Luckya Kabir,1,3,False,False
+Lucia Del Prete,1,3,True,False
+Luis Villaseñor-Pineda,1,3,False,False
+Luis N. Zúñiga-Morales,1,3,False,False
+Luis I. Reyes-Galindo,1,3,False,False
+Philip Rutten,1,3,False,False
+Luca Scherrer,1,3,False,False
+Peter Dabrock,1,3,False,False
+Willi Mueller,1,3,True,False
+Will Jennings,1,3,False,False
+Calvin Yixiang Cheng,1,3,True,False
+Carlos Franzreb,1,3,False,False
+David Sweeney,1,3,False,False
+David Schoch,1,3,True,False
+Weibing Deng,1,3,False,False
+Yicong Li,1,3,False,False
+Amod Kant Agrawal,1,3,True,False
+Andra Lutu,1,3,True,False
+Jan Peter Ohst,1,3,True,False
+Jan K. Kazak,1,3,False,False
+Jan Eskil Snellman,1,3,True,False
+Jamie Lewis,1,3,False,False
+Janet B. L. Chan,1,3,False,False
+Jane Paik Kim,1,3,False,False
+Javier Cantón-Correa,1,3,False,False
+Jasser Jasser,1,3,False,False
+Aytalina Kulichkina,1,3,False,False
+Ayodeji Olusegun Ibitoye,1,3,False,False
+James Stewart,1,3,False,False
+James H. Fowler,1,3,True,False
+James Giroux,1,3,True,False
+Janardan Misra,1,3,False,False
+Zakariya Ghalmane,1,3,False,False
+Isabelle van der Vegt,2,3,False,False
+Ine Van Hoyweghen,2,3,False,False
+Ing-Ray Chen,2,3,False,False
+Bennett Kleinberg,2,3,False,False
+Soroush Vosoughi,2,3,False,False
+Jakab Máté Buda,1,3,False,False
+Shaiyini Ravindran,1,3,False,False
+Shahar Somin,1,3,True,False
+Thyge Ryom Enggaard,1,3,False,False
+Morgan E. Currie,2,3,False,False
+Maxime Cornet,2,3,False,False
+Pengjun Zheng,1,3,False,False
+David R. Hunter,1,3,False,False
+David Peterson,1,3,False,False
+David Myles,1,3,False,False
+M. J. Korpi,1,3,True,False
+Lyria Bennett Moses,1,3,False,False
+Chiara Patricia Drolsbach,1,3,False,False
+Yen Nee Wong,1,3,False,False
+David Muñoz,1,3,False,False
+David Muchlinski,1,3,False,False
+David Moreno,1,3,True,False
+David McCune,1,3,False,False
+Davide Zaccagnini,1,3,False,False
+Ludovico Rella,1,3,False,False
+Lun Zhang,1,3,False,False
+M.B. Schuilenburg,1,3,False,False
+Paul Balluff,1,3,False,False
+Pau Muñoz,1,3,False,False
+Paul Samula,1,3,False,False
+Seunghwan Kim,1,3,False,False
+Luyao Kou,1,3,False,False
+Mahdi Shafiee Kamalabad,1,3,False,False
+Patrik Hummel,1,3,False,False
+Tim W. Regan,1,3,False,False
+Tim Gollub,1,3,False,False
+Fernando Buarque de Lima Neto,1,3,True,False
+Felix Sai Kit Ng,1,3,False,False
+Felix Lennert,1,3,False,False
+Florence Millerand,1,3,False,False
+Flis Henwood,1,3,False,False
+Bart De Clerck,1,3,True,False
+Ben-Wei Zhang,1,3,False,False
+Jack Tacchi,1,3,False,False
+Zixuan Huang,1,3,True,False
+Zimin Wan,1,3,False,False
+M. Y. Choi,1,3,False,False
+Yingxin Gao,1,3,True,False
+Shaul A. Duke,1,3,False,False
+Shashankaditya Upadhyay,1,3,False,False
+Shashank Khandelwal,1,3,False,False
+Shapan Chandra Majumder,1,3,False,False
+Shaoni Wang,1,3,False,False
+Shinya Obayashi,1,3,False,False
+Shintaro Sakai,1,3,True,False
+Shilpa Surendran,1,3,False,False
+James A. Cheshire,1,3,True,False
+Firas A. Khasawneh,1,3,False,False
+Filip Van Utterbeeck,1,3,True,False
+Wenya Dai,1,3,False,False
+Wenting Xue,1,3,True,False
+Wonjae Lee,1,3,False,False
+David Ribes,1,3,False,False
+Mads Dahl Gjefsen,1,3,False,False
+Madhav Gupta,1,3,False,False
+Jaehyuk Park,1,3,True,False
+Jaebeom You,1,3,False,False
+Jacob S. Hunter,1,3,True,False
+J. S. Onésimo Sandoval,1,3,False,False
+J. Emilio Quiróz-Ibarra,1,3,False,False
+Shi-Yu Ma,1,3,False,False
+Paolo Frasca,1,3,True,False
+Paola Pascual‐Ferrá,1,3,False,False
+Patrick T. Parham,1,3,False,False
+Maili C. Raven-Adams,1,3,False,False
+Mahiro Hoshino,1,3,False,False
+Panayiota Tsatsou,1,3,False,False
+Yelena Mejova,1,3,True,False
+Yitao Yang,1,3,False,False
+David Martín-Corral,1,3,True,False
+Alexander Wenz,1,3,False,False
+Alexander Straub,1,3,False,False
+Sheryl Wei Ting Ng,1,3,False,False
+Izabela Moise,1,3,False,False
+Iwona Kaczmarek,1,3,False,False
+Ivanna Rodriguez,1,3,True,False
+Boen Li,1,3,False,False
+Wesley Cota,1,3,True,False
+Chris Blex,1,3,True,False
+Chonlawit Sirikupt,1,3,False,False
+Makoto Mizuno,1,3,True,False
+Majsa Storbeck,1,3,False,False
+Majd Ibrahim,1,3,False,False
+Mansi Goel,1,3,True,False
+Paul Koot,1,3,False,False
+P. Gupta,1,3,False,False
+Oussama Guehairia,1,3,False,False
+Floris Bex,1,3,False,False
+Francisco Caravaca,1,3,False,False
+Shiyi Zhang,1,3,False,False
+Shiping Chen,1,3,True,False
+Israa Khalaf Salman Al-Tameemi,1,3,False,False
+Ishita Rustagi,1,3,False,False
+Irene Tafani,1,3,False,False
+Ioanna Miliou,1,3,True,False
+Inés Caridi,1,3,True,False
+Michelle Yik,2,3,False,False
+Neeti Pokhriyal,2,3,False,False
+Pertti Ahonen,2,3,False,False
+Zhihao Zheng,1,3,False,False
+Otto Kässi,1,3,False,False
+Ingvild Bode,1,3,False,False
+Ingrid A. van de Leemput,1,3,True,False
+Irman Hermadi,1,3,False,False
+Ivan Serrano,1,3,True,False
+Shuai Xu,1,3,False,False
+Shuang Chang,2,3,False,False
+Stefan Feuerriegel,2,3,False,False
+Win-Bin Huang,1,3,False,False
+Xi Liu,1,3,True,False
+Xesús Pablo González,1,3,False,False
+David E. Losada,1,3,False,False
+Annalina Sarra,1,3,False,False
+Anthony M. Evans,1,3,False,False
+Manuella van der Put,1,3,False,False
+Manuel Montes-y-Gómez,1,3,False,False
+Manos Tsakiris,1,3,False,False
+Shubhankar Sengupta,1,3,False,False
+Irina Shklovski,1,3,False,False
+Ben Collier,1,3,False,False
+Sihang Qiu,1,3,False,False
+Siew Ann Cheong,1,3,False,False
+Andrea Miranda-González,1,3,False,False
+Andrea Martini,1,3,True,False
+Paul Gill,2,3,False,False
+Paul N. Edwards,2,3,False,False
+Paolo Ciuccarelli,2,3,False,False
+Orestis Papakyriakopoulos,1,3,False,False
+Marco Conti,1,3,False,False
+Marcella Tambuscio,1,3,True,False
+Darakhshan J. Mir,1,3,False,False
+David Ifeoluwa Adelani,1,3,True,False
+David Hogan,1,3,False,False
+Maria Elena Pinglo,1,3,True,False
+Marcel Zeelenberg,1,3,False,False
+Marcel Salathé,1,3,False,False
+Mareike Fenja Bauer,1,3,False,False
+Marcos Oliveira,1,3,True,False
+Marco Mancastroppa,1,3,True,False
+Maria Schuld,1,3,True,False
+Ole‐Christoffer Granmo,1,3,False,False
+Olesya Razuvayevskaya,1,3,False,False
+Anastasia Menshikova,1,3,False,False
+Andrea Passarella,1,3,False,False
+Benno Stein,1,3,False,False
+Indranil Mukherjee,1,3,False,False
+Indah Yuliasih,1,3,False,False
+Si-Hao Liu,1,3,False,False
+Shuo Yu,1,3,False,False
+Daniel Rhoads,1,3,True,False
+Thomas A.M. Skelly,1,3,False,False
+Thomas A. House,1,3,True,False
+Yudhistira Nugraha,1,3,False,False
+Yubing Tian,1,3,False,False
+Yuanmeng Zhang,1,3,False,False
+Itishree Panda,2,3,False,False
+Helen Susannah Moat,2,3,False,False
+Skyler Wang,2,3,False,False
+Dominik Bär,2,3,False,False
+Daniel R. Thomas,1,3,False,False
+Danielly Sorato,1,3,False,False
+Danielle Hynes,1,3,False,False
+Daniele Rama,1,3,True,False
+Daniele Cirulli,1,3,True,False
+Oluwaseyi F. Afe,1,3,False,False
+Marina Charquero‐Ballester,1,3,False,False
+Mark Graham,1,3,False,False
+Nitin Narayan,1,3,False,False
+Nisat Akter Suci,1,3,False,False
+Nipun Arora,1,3,True,False
+Maria Castaldo,1,3,True,False
+Marie Ozanne,1,3,False,False
+Marie Lisa Kapeller,1,3,False,False
+Odd Morten Mjøen,1,3,False,False
+Daniel Smolyak,2,3,True,False
+Norihiro Maruyama,1,3,False,False
+Oliver Schlumberger,1,3,False,False
+Oliver Duke‐Williams,1,3,False,False
+Marianna Joy Coulentianos,1,3,False,False
+Xabier Irigoien,1,3,True,False
+Woon Peng Goh,1,3,False,False
+Mario Gutiérrez-Roig,1,3,True,False
+Mario Franco,1,3,True,False
+Thibaud Deruelle,1,3,False,False
+Thomas Struett,1,3,False,False
+Franziska Martini,1,3,False,False
+Frank Esser,1,3,True,False
+Francisco Rangel,1,3,False,False
+Ignacio Siles,1,3,False,False
+Ido Sivan‐Sevilla,1,3,False,False
+Ida A Nissen,1,3,False,False
+Ingmar Weber,1,3,True,False
+Huiyu Min,1,3,False,False
+Huisheng Zhang,1,3,False,False
+Huina Mao,1,3,True,False
+Mario Ezra Aragón,1,3,False,False
+Marina Klanjčić,1,3,True,False
+Carme Colominas Ventura,1,3,False,False
+Daniel S. Katz,1,3,False,False
+Marisa Ponti,1,3,True,False
+Nils O. Markusson,1,3,True,False
+Ola Lundin,1,3,False,False
+Zhen Yang Guo,2,3,False,False
+Christos Ellinas,2,3,True,False
+Ola Ali,1,3,False,False
+Oh‐Hyun Kwon,1,3,True,False
+Anna Nadibaidze,1,3,False,False
+Anna Jobin,1,3,False,False
+Annika Isfeldt,1,3,False,False
+Annie Waldherr,1,3,False,False
+Daniel Kim,1,3,True,False
+Daniel J. Barnett,1,3,False,False
+Daniel J. Angus,1,3,False,False
+Hany Farid,2,3,False,False
+Sonja Schimmler,1,3,False,False
+Berta Chulvi,1,3,False,False
+Simon Hegelich,1,3,False,False
+Simon De Deyne,1,3,True,False
+Simon Burall,1,3,False,False
+Silvio C. Ferreira,1,3,True,False
+Sivanand Sivaram,1,3,False,False
+Iacopo Iacopini,1,3,True,False
+I Gusti Made Teddy Pradana,1,3,False,False
+Tetsushi Ohdaira,1,3,False,False
+Tetsuro Kobayashi,1,3,True,False
+Thomas Eisermann,1,3,True,False
+Carla Maria Kayanan,1,3,False,False
+Carol Porteous,1,3,False,False
+Carmelo J. A. Bastos-Filho,1,3,True,False
+Xiaojuan Zhang,1,3,False,False
+Xiaojing Guo,1,3,False,False
+Zongya Li,1,3,False,False
+Nikolas Gerolimnis,1,3,False,False
+Marlène Sapin,1,3,False,False
+Markus Schläpfer,1,3,False,False
+Mark van Embden Andres,1,3,False,False
+Andrew Bartlett,1,3,False,False
+Andreia Sofia Teixeira,1,3,True,False
+Martin Brynskov,1,3,False,False
+Marthe Smedinga,1,3,False,False
+María Gálvis Malagón,1,3,False,False
+Fredrik Liljeros,1,3,True,False
+Frederic Gerdon,1,3,False,False
+Frauke Kreuter,1,3,False,False
+Gabriele Jacobs,1,3,False,False
+María Espinosa Ruiz,1,3,False,False
+Chi Kwok,1,3,False,False
+Christian Caamaño‐Carrillo,1,3,False,False
+Bernardo Monechi,1,3,True,False
+Hongkan Chen,1,3,False,False
+Hui Zhang,1,3,False,False
+Huanhuan Ren,1,3,False,False
+Hyuk-Yoon Kwon,1,3,False,False
+Sofiane Abbar,1,3,False,False
+Tharun Reddy Kathullaa,1,3,False,False
+Benjamin E. Goldsmith,1,3,False,False
+Siân E. Lindley,1,3,False,False
+Yun-Tae Jin,1,3,False,False
+Chris Playford,1,3,False,False
+Yi Zhu,1,3,False,False
+Xian-Jian Jiang,1,3,False,False
+Gabriel Pereira,1,3,False,False
+Gautam Kishore Shahi,1,3,True,False
+Alan McKee,1,3,False,False
+Yu‐Sung Su,1,3,False,False
+Siyu Sun,1,3,False,False
+Sohrab Rahimi,1,3,True,False
+Alan F. Blackwell,1,3,False,False
+Alejandro Bellogín,1,3,False,False
+Nicola Righetti,1,3,False,False
+Niels Griffioen,1,3,False,False
+Andrea Drocco,1,3,False,False
+Anna Turner,1,3,False,False
+Anna Sexton,1,3,False,False
+María J. Pazos-García,1,3,False,False
+Nicolas Stefanovitch,1,3,True,False
+Xiaoguang Wang,1,3,False,False
+Zhuo Ma,1,3,False,False
+Niclas Frederic Sturm,1,3,True,False
+Adrià Plazas,1,3,False,False
+Xinlu Tian,1,3,True,False
+Daniel Burkhardt Cerigo,1,3,True,False
+Danaja Maldeniya,1,3,True,False
+Daniel Matter,1,3,False,False
+Daniel Marcus Greene,1,3,False,False
+Yina Liu,1,3,False,False
+Yiming Xiao,1,3,False,False
+Matt J. Keeling,1,3,True,False
+Matilde Ficozzi,1,3,True,False
+Mathilde Badoual,1,3,False,False
+Mathias Angermaier,1,3,False,False
+Aaron L. Panofsky,1,3,False,False
+Martin Lundsteen,1,3,False,False
+Son Thanh Luu,1,3,False,False
+Solange Chavel,1,3,False,False
+Helen Pallett,1,3,False,False
+Taufik Djatna,1,3,False,False
+Gao Gao,1,3,False,False
+Gangani Ariyarathne,1,3,True,False
+Gang Sun,1,3,False,False
+Gabrielle Natalie Samuel,1,3,False,False
+Genevieve Macfarlane Smith,1,3,False,False
+Gemma Flynn,1,3,False,False
+Sounman Hong,1,3,False,False
+Hiroyuki Tsurumi,1,3,True,False
+Hiroki Yokoi,1,3,False,False
+Nelson Fernández,1,3,True,False
+Neil Stephens,1,3,False,False
+Neil M. Alperstein,1,3,False,False
+Maya Aghaei,1,3,False,False
+Chris Chao Su,1,3,False,False
+Adiyana Sharag-Eldin,1,3,False,False
+Xin Yu Jin,1,3,True,False
+Xin Shuai,1,3,True,False
+Dan Komosný,1,3,False,False
+Daisuke Moriwaki,1,3,True,False
+Daichi Saito,1,3,False,False
+Matteo Zignani,1,3,False,False
+Matteo Chinazzi,1,3,True,False
+Maud Reveilhac,1,3,False,False
+Mattia Mattei,1,3,True,False
+Matthias Braun,1,3,False,False
+Hong Huang,1,3,False,False
+Holly Blackmore,1,3,False,False
+Hocine Cherifi,1,3,False,False
+Anna Claire Lavis,1,3,False,False
+Max Tretter,1,3,False,False
+Max Kasun,1,3,False,False
+Hien D. Nguyen,1,3,False,False
+Aleksandra Alorić,1,3,False,False
+Alex Chartrand,1,3,False,False
+Sophie Denève,1,3,False,False
+Soomin Lee,1,3,False,False
+Henry Navarro,1,3,True,False
+Gayadhar Pradhan,2,3,False,False
+He Ma,1,3,False,False
+Nathan Oken Hodas,1,3,True,False
+Nathan C. Ryan,1,3,False,False
+Nathan Beard,1,3,False,False
+Nevena Ranković,1,3,False,False
+Mauricio Quezada,1,3,True,False
+Christian Webersik,1,3,False,False
+Hazem Krichene,1,3,False,False
+Hendrik Huelss,1,3,False,False
+Gerardo L. Febres,1,3,True,False
+Björn Ekström,1,3,False,False
+Teresa Gil‐López,1,3,False,False
+Srikanth P. Mudigonda,1,3,False,False
+Giacomo di Tollo,1,3,False,False
+Catalina González-Uribe,1,3,False,False
+Daan Kolkman,1,3,False,False
+César Villanueva Rivas,1,3,False,False
+Curtis Jessop,1,3,False,False
+Cuong Nhat Vo,1,3,False,False
+Dan Sholler,1,3,False,False
+Adam Iwaniak,1,3,False,False
+Luke Munn,3,3,False,False
+Gilberto Medeiros Nakamura,1,3,False,False
+Takeshi Sakaki,1,3,True,False
+Takehiro Takayanagi,1,3,False,False
+Akrati Saxena,2,3,False,False
+Alasdair J. G. Gray,1,3,False,False
+Boxi Wú,1,3,False,False
+Steve Scheinert,1,3,False,False
+Hassan Obeid,1,3,True,False
+Bernard Koch,1,3,False,False
+Natalya N. Bazarova,1,3,False,False
+Natalie Karavarsamis,1,3,False,False
+Natalia Niño,1,3,False,False
+Neeraj Varshney,1,3,False,False
+Meenakshi Gupta,1,3,False,False
+Cristian Zarate,1,3,False,False
+Christine Heyes LaBond,1,3,False,False
+Stephen C. Slota,1,3,False,False
+Bin Jia,1,3,False,False
+Bin Chen,1,3,False,False
+Billie Lythberg,1,3,False,False
+Bilal Naeem,1,3,False,False
+Tarek Al Baghal,1,3,False,False
+Tanner Rasmussen,1,3,False,False
+Tanja Plasil,1,3,False,False
+Xiuying Xu,1,3,False,False
+Xiu-mei Feng,1,3,False,False
+Xinyi Liu,1,3,False,False
+Yi Bu,1,3,False,False
+Md. Hasanur Rahman,1,3,False,False
+Anna Berti Suman,1,3,True,False
+Ann-Marie Wohlfarth,1,3,False,False
+Maximilian Mozes,1,3,False,False
+Carlos Manuel Duarte,1,3,True,False
+Catherine Price,1,3,False,False
+Mel Medeiros,1,3,False,False
+Meike Schickhoff,1,3,False,False
+Mei-Chun Lee,1,3,False,False
+Mei Na Song,1,3,False,False
+Nariyuki Nakagiri,1,3,False,False
+Narges Azizifard,1,3,True,False
+Narendranath Sukhavasi,1,3,False,False
+Naoki Yoshioka,1,3,False,False
+Naofumi Otomo,1,3,True,False
+Nanouk Verhulst,1,3,False,False
+Courtney D. Corley,1,3,False,False
+Dafne E. van Kuppevelt,1,3,False,False
+Stefanie Duguay,1,3,False,False
+Stephen Chun Chung Cheng,1,3,False,False
+Meng-Jie Wang,1,3,False,False
+Melisa Duque,1,3,False,False
+Gianmarco De Francisci Morales,1,3,True,False
+Gianfranco Lombardo,1,3,False,False
+Gian Paolo Rossi,1,3,False,False
+Takashi Ikegami,1,3,False,False
+Takashi Iino,1,3,False,False
+Fenwick Robert McKelvey,2,3,False,False
+Giacomo Vaccario,2,3,True,False
+Steffen Staab,1,3,False,False
+Hai Jin,1,3,False,False
+Stephen J. Young,1,3,True,False
+Michael Batty,1,3,False,False
+Joshua Uyheng,3,3,False,False
+Xueyan Wang,1,3,False,False
+Xue Lin,1,3,False,False
+Catherine M. Will,1,3,False,False
+Takaaki Aoki,3,3,False,False
+Stephen D. Farrall,1,3,False,False
+Hammad Majeed,1,3,False,False
+Hamish P. Gibbs,1,3,True,False
+Takashi Teramoto,1,3,True,False
+Emily Booth,2,3,False,False
+Tai‐Quan Peng,1,3,False,False
+Michael Quayle,1,3,True,False
+Michael Harold Lees,1,3,False,False
+Michael Getzner,1,3,False,False
+Michael Elliott,1,3,False,False
+Michael Conover,1,3,True,False
+Michel Cukier,1,3,False,False
+Andrew T. Jones,1,3,False,False
+Mengdi Zhang,1,3,False,False
+Chantal Bonner Cherifi,1,3,False,False
+Chankyung Pak,1,3,False,False
+Changle Tang,1,3,False,False
+Tahar Zanouda,1,3,False,False
+Tamara Clegg,1,3,False,False
+Talia Kaufmann,1,3,True,False
+Gitit Kadar-Satat,1,3,False,False
+Stoyan Tanev,1,3,False,False
+Sunil Kumar Singh,1,3,False,False
+Haijun Wang,1,3,True,False
+Guannan Liu,1,3,True,False
+Christian Quadri,1,3,False,False
+Yanqin Ruan,1,3,False,False
+Colin Hay,1,3,False,False
+Andrew S. Hoffman,1,3,False,False
+John Levi Martin,3,3,False,False
+André de Palma,1,3,False,False
+André Felipe Zanella,1,3,True,False
+Guangshuo Chen,1,3,True,False
+Sune Hannibal Holm,1,3,False,False
+Sun Hyoung Kim,1,3,False,False
+Sven Banisch,1,3,False,False
+Suzanna J. Opree,1,3,False,False
+Emőke-Ágnes Horvát,2,3,True,False
+Taberez Ahmed Neyazi,1,3,False,False
+Syed Usman Ali Shah,1,3,False,False
+Muhammad Sohaib Ayub,1,3,False,False
+Muhammad Saeed Javed,1,3,False,False
+Muhammad Erza Aminanto,1,3,False,False
+Mónica Sancho,1,3,False,False
+Márton Rakovics,1,3,False,False
+Miguel Molina-Solana,1,3,False,False
+Yaakoub Boualleg,1,3,False,False
+Swarup Dhar,1,3,False,False
+Svitlana Volkova,1,3,False,False
+Giulio Cimini,1,3,True,False
+Guangchen Ruan,1,3,True,False
+Yufan Hou,1,3,False,False
+Yuet Yung Lung,1,3,False,False
+Yury Andrea Jiménez,1,3,False,False
+Tobias Preis,2,3,False,False
+Guadalupe Vila Vázquez,1,3,False,False
+Grzegorz J. Chrobak,1,3,False,False
+Yanzhong Dang,1,3,False,False
+Ciro Pinto-Coelho,1,3,False,False
+Cassius Siu-lun Chow,1,3,False,False
+Carrie B. Sanders,1,3,False,False
+Bagavandas Mappillairaju,3,3,False,False
+Abdelkader Baggag,1,3,False,False
+Žilvinas Švedkauskas,1,3,False,False
+Yasuhiro Sudo,1,3,False,False
+Yasuhiro Hashimoto,1,3,False,False
+Monisha Punith,1,3,False,False
+Min Xia,1,3,False,False
+Mitali Balki,1,3,False,False
+Misato Inaba,1,3,False,False
+Min‐Hsuan Wu,1,3,False,False
+Minsu Park,1,3,True,False
+Ģirts Dimdiņš,1,3,False,False
+Ángeles Calduch-Losa,1,3,False,False
+Álvaro Rodrigo,1,3,False,False
+Ş. İlker Birbil,1,3,False,False
+Mikael Stenhem,1,3,True,False
+Mohammed El Hassouni,1,3,False,False
+Christoph Bareither,1,3,False,False
+Christoph A. Kern,1,3,False,False
+Miriam Hurtado Bodell,1,3,False,False
+Anees Baqir,1,3,False,False
+Andrés Segura-Castillo,1,3,False,False
+Mizuki Oka,1,3,True,False
+Mitchell John Hobbs,1,3,False,False
+Claire Monique Segijn,1,3,False,False
+Yana Volkovich,1,3,True,False
+Yan Song,1,3,False,False
+Ming-Hung Wang,1,3,False,False
+Ming Gong,1,3,False,False
+Mohammad Asadpour,1,3,False,False
+Mohammad Amir Anwar,1,3,False,False
+Mohamed Amine Bouzaghrane,1,3,True,False
+Yaniv Altshuler,1,3,True,False
+Òscar Coromina,1,2,True,False
+Élise Berlinski,1,2,False,False
+Şahin Gökçearslan,1,2,False,False
+Álvaro Jiménez-Molina,1,2,False,False
+Álvaro José Corral,1,2,False,False
+Carl Lagoze,2,2,False,False
+Pascal D. König,2,2,False,False
+Miguel G. Folgado,2,2,False,False
+Zhiheng Yang,1,2,False,False
+Zhuowen Li,1,2,False,False
+Mette Nordahl Svendsen,2,2,False,False
+Martin D. Sykora,2,2,False,False
+Mousami V. Munot,1,2,False,False
+Mila Shatilo,1,2,False,False
+Minje Choi,1,2,True,False
+Ming‐sum Tsui,1,2,False,False
+Monika Hartmann,1,2,False,False
+Mark Coté,2,2,True,False
+Ralph Schroeder,2,2,False,False
+Anne Helmond,2,2,False,False
+Raghul Gandhi Venkatesan,2,2,False,False
+Zhe Li,1,2,False,False
+Zhiya Zuo,1,2,True,False
+Amir Mehrjoo,2,2,False,False
+Muqtafi Akhmad,1,2,False,False
+Mikaela Hellstrand,1,2,False,False
+Mihovil Bartulović,1,2,False,False
+Mihaela Popescu,1,2,False,False
+Mihaela Popa‐Wyatt,1,2,False,False
+Milán Janosov,1,2,False,False
+Milton V. Mendieta,1,2,True,False
+Milo Z. Trujillo,1,2,True,False
+Alice Patania,2,2,True,False
+Robert West,2,2,False,False
+Richard Milne,2,2,False,False
+Kiran V. Garimella,2,2,False,False
+Kirill Martynov,2,2,False,False
+Kerry McInerney,2,2,False,False
+Arthur Charpentier,2,2,False,False
+Ronald L. Breiger,2,2,False,False
+Zelly Martin,1,2,False,False
+Zejuan Gu,1,2,True,False
+Zejian Lyu,1,2,False,False
+Muhammad Amir Mehmood,1,2,False,False
+Andreas W. Kempa-Liehr,1,2,False,False
+Michelle A. Morris,1,2,False,False
+Michele Mauri,1,2,False,False
+Moritz Büchi,1,2,False,False
+Morgan Klaus Scheuerman,1,2,False,False
+Monsuru Adepeju,1,2,False,False
+Monja Sauvagerd,1,2,False,False
+Zhengze Li,1,2,True,False
+Katharina Soemer,2,2,False,False
+Salomé Viljoen,2,2,False,False
+Jennifer Gabrys,2,2,False,False
+Jennifer Pybus,2,2,True,False
+Jean‐Christophe Plantin,2,2,False,False
+Alessia Costa,2,2,False,False
+Shiloh L. Deitz,2,2,False,False
+Zahra Pakdaman,1,2,False,False
+Andrew Renninger,1,2,False,False
+Mykola Pechenizkiy,1,2,False,False
+Andrés Aldana,1,2,False,False
+Andry Alamsyah,1,2,False,False
+Anikó Hannák,1,2,False,False
+Angus Redlarski Williams,1,2,True,False
+Zachariah L. Dick,1,2,False,False
+Zhaochen He,1,2,False,False
+Alexei Tsinovoi,2,2,True,False
+Jenna Imad Harb,2,2,False,False
+Yuya Bando,1,2,False,False
+Yuwei Lin,1,2,False,False
+Yutaro Usui,1,2,True,False
+Zak Hussain,1,2,False,False
+Isabel Laura Ebert,2,2,False,False
+Nafiseh Sadat Sajadi,1,2,False,False
+Nada Akrouh,1,2,False,False
+Michael Haugh,1,2,False,False
+Michael Gamer,1,2,False,False
+Michael Bowen,1,2,True,False
+Michael W. Yang,1,2,False,False
+Andreas Breiter,1,2,False,False
+Helene Ratner,2,2,False,False
+Heather Ford,2,2,False,False
+Suzanne Elayan,2,2,False,False
+Sung-Yueh Perng,2,2,False,False
+Simon Egbert,2,2,False,False
+Simon Lindgren,2,2,False,False
+Yunsong Chen,1,2,False,False
+Yunchang Zhang,1,2,False,False
+Mengxue Ou,1,2,False,False
+Mengqiao Xu,1,2,True,False
+Meng Sun,1,2,False,False
+Melissa Mazmanian,1,2,False,False
+Michael A. Katell,1,2,False,False
+Michael Robert Haupt,1,2,False,False
+Michael Mackert,1,2,False,False
+Michael Latzer,1,2,False,False
+Yuzi He,1,2,True,False
+Tala Talaei Khoei,2,2,False,False
+Günther Jikeli,2,2,False,False
+Gian Maria Campedelli,2,2,False,False
+Bingqing Xia,2,2,False,False
+Yuli Hassine,1,2,False,False
+Yukihisa Fujita,1,2,True,False
+Yuji Fujita,1,2,False,False
+Evelyn S. Ruppert,2,2,False,False
+Francesco Vaccarino,2,2,True,False
+Ned Cooper,1,2,False,False
+Neave O’Clery,1,2,False,False
+Megan Ma,1,2,False,False
+Meg Young,1,2,False,False
+Meherun Nesa,1,2,False,False
+Mengyao Xu,1,2,False,False
+Narayan Sethi,1,2,False,False
+Naomi Muggleton,1,2,False,False
+Nandini Iyer,1,2,True,False
+Nath Keshav,1,2,False,False
+Mayank Lovanshi,1,2,False,False
+Angelo Furno,1,2,False,False
+Maximilian Sadilek,1,2,False,False
+Maximilian Mayer,1,2,False,False
+Natassia F. Brenman,1,2,False,False
+Natalia Kusek,1,2,True,False
+Emmanuel Frimpong Boamah,2,2,False,False
+Tuukka Lehtiniemi,2,2,False,False
+Tongyu Wu,2,2,False,False
+Afra Mashhadi,2,2,False,False
+Edgar Gómez Cruz,2,2,False,False
+Erik Borra,2,2,False,False
+Verónica Sanz,2,2,False,False
+Yue Zhang,1,2,True,False
+Yue Lu,1,2,False,False
+Yuanyuan Gao,1,2,False,False
+Yuanyi Zhen,1,2,True,False
+Nick Ruest,1,2,False,False
+Matthew Joel Sharpe,1,2,True,False
+Maurice Bokanga,1,2,False,False
+Mattie Landman,1,2,False,False
+Mattia Gatti,1,2,False,False
+Matti Pohjonen,1,2,False,False
+Maxime Crépel,1,2,False,False
+Naufal Rizky Radea,1,2,False,False
+Aditi Singh,2,2,False,False
+Wayne Wobcke,2,2,False,False
+David Moats,2,2,False,False
+Catherine D’Ignazio,2,2,False,False
+Charalampos Chelmis,2,2,False,False
+Yunhan Du,2,2,False,False
+Christian Pentzold,2,2,False,False
+Adekunle Toyin Oladiji,1,2,False,False
+Adarsh Anand,1,2,False,False
+Nicholas P. Lovrich,1,2,False,False
+Nicole Eikmeier,1,2,True,False
+Nicole B. Ellison,1,2,False,False
+Nicolas Jullien,1,2,False,False
+Matthew P. Dube,1,2,False,False
+Nello Cristianini,1,2,True,False
+Niclas Lovsjö,1,2,False,False
+Yu Sun,1,2,False,False
+Yu He,1,2,False,False
+Yu Chen,1,2,True,False
+Niva Elkin-Koren,2,2,False,False
+Niccolò Comini,2,2,True,False
+Damon M. Centola,2,2,False,False
+Craig M. Dalton,2,2,False,False
+Yuan Jiang Liao,1,2,False,False
+Yu-Chen Yang,1,2,False,False
+Nikandros Ioannidis,1,2,False,False
+Nik Lomax,1,2,False,False
+Andrea Falcón-Cortés,1,2,False,False
+Andrea Cuttone,1,2,True,False
+Anita Shervington,1,2,False,False
+Anna-Katharina Jung,1,2,False,False
+Masahiro Takamura,1,2,True,False
+Masahiko Shibamoto,1,2,False,False
+María Menéndez-Blanco,1,2,False,False
+Nicholas W. Landry,1,2,True,False
+Christian Borch,2,2,False,False
+Adam Davies,1,2,True,False
+Abibat Rahman-Davies,1,2,False,False
+Zoltán Néda,1,2,False,False
+Zoltán Lábszki,1,2,False,False
+Zo Ahmed,1,2,True,False
+Young‐Chul Song,1,2,False,False
+Nicole Starosielski,1,2,False,False
+Marta Lorimer,1,2,False,False
+María Eugenia Gil-Pallares,1,2,False,False
+Maryam Shakeri,1,2,False,False
+Mary Luz Mouronte-López,1,2,False,False
+Martina Mattioli,1,2,False,False
+Martin Schweinberger,1,2,False,False
+Masoud Foroutan Shad,1,2,False,False
+Mason Youngblood,1,2,False,False
+Nicola Pestalozzi,1,2,False,False
+Nikhil Garg,1,2,False,False
+Young Yoon,1,2,False,False
+Yoshinori Hijikata,1,2,False,False
+Yoshifumi Seki,1,2,True,False
+Yong‐Bin Kang,1,2,False,False
+Yongsung Kim,1,2,True,False
+Charles Rahal,1,2,False,False
+Yongbing Gao,1,2,False,False
+Yong Liu,1,2,False,False
+Yi‐Cheng Zhang,1,2,False,False
+Yiyu Wang,1,2,False,False
+Nikolay Yakovets,1,2,False,False
+Niklas Loynes,1,2,True,False
+Noemi Festic,1,2,False,False
+Marta Ewa Lech,1,2,True,False
+Markus Β. Siewert,1,2,False,False
+Markus Reischl,1,2,False,False
+Markus Luczak–Roesch,1,2,False,False
+Marko Jusup,1,2,True,False
+Martin Johannes Riedl,1,2,False,False
+Andrea Campagner,1,2,False,False
+Ola Michalec,1,2,False,False
+Okyu Kwon,1,2,False,False
+Ohad Somech,1,2,False,False
+Annika Bergviken Rensfeldt,1,2,False,False
+Anne-Sophie Libert,1,2,True,False
+Anne Pasek,1,2,False,False
+Marius Senneville,1,2,False,False
+Ning Wang,1,2,True,False
+Nimrod Serok,1,2,True,False
+Charles Arnal,1,2,False,False
+Charalampos Ntompras,1,2,False,False
+Cheryl Cooky,1,2,False,False
+ChengXiang Zhai,1,2,True,False
+Cheng Zhao,1,2,False,False
+Cheng Ren,1,2,False,False
+Chen Zhou,1,2,False,False
+Chen Zhao,1,2,False,False
+Ching Hsu,1,2,False,False
+Chifumi Nishioka,1,2,False,False
+Yen-Sheng Chiang,1,2,False,False
+Oliver Melbourne Allen,1,2,True,False
+Maria‐Louise Clausen,1,2,False,False
+Mariano Beguerisse-Díaz,1,2,False,False
+Marion Coville,1,2,False,False
+Mario Vincenzo Tomasello,1,2,True,False
+Mario E. Archila-Meléndez,1,2,False,False
+Marilou Vlaanderen,1,2,False,False
+Mark Schutera,1,2,False,False
+Anna Pichelstorfer,1,2,False,False
+Yisu Zhou,1,2,False,False
+Yishu Mao,1,2,False,False
+Chi Ho Yeung,1,2,False,False
+Christelle Khalaf,1,2,False,False
+Yara Acaf,1,2,False,False
+Yichen Tang,1,2,False,False
+Yiang Li,1,2,False,False
+Olena Hołubowska,1,2,False,False
+Oleg Sobchuk,1,2,False,False
+Oleg Kitov,1,2,True,False
+Marguerite Barry,1,2,False,False
+Margeret Hall,1,2,False,False
+Margarita Baltakienė,1,2,False,False
+Margaret R. Eby,1,2,False,False
+Nuri Kim,1,2,False,False
+Olivia Guest,1,2,False,False
+Yessica Herrera-Guzmán,1,2,False,False
+Christof Weinhardt,1,2,False,False
+Christo Jacob,1,2,False,False
+Chandreyee Roy,1,2,True,False
+Chandan Kumar,1,2,False,False
+Yanni Yang,1,2,True,False
+Yang Yi,1,2,False,False
+Yazhen Jiang,1,2,False,False
+Christian Pieter Hoffmann,1,2,False,False
+Orly Barzilai,1,2,False,False
+Orlando Woods,1,2,False,False
+Orlando Jähde,1,2,False,False
+Marco Pérez Hernández,1,2,False,False
+Christoph Trattner,1,2,False,False
+Christoph Stadtfeld,1,2,False,False
+Christos J. Christodoulou,1,2,False,False
+Christopher Starke,1,2,False,False
+Yanyan Li,1,2,False,False
+Ciro Beneduce,1,2,True,False
+Andrea Lo Sasso,1,2,True,False
+Marco Bastos,1,2,False,False
+Marcel Broersma,1,2,False,False
+Marc Serra-Peralta,1,2,False,False
+Olli Sotamaa,1,2,False,False
+Olivier Morin,1,2,False,False
+Clemens Binder,1,2,False,False
+Clemens Apprich,1,2,False,False
+Claudio Maria Radaelli,1,2,False,False
+Colin Sokol Kuka,1,2,False,False
+Coleen M. Carrigan,1,2,False,False
+Xupin Zhang,1,2,False,False
+Xukuo Gao,1,2,False,False
+Xudong Zhang,1,2,False,False
+Caterina Froio,1,2,True,False
+Cláudio D. G. Linhares,1,2,True,False
+Constantinos Djouvas,1,2,False,False
+Cong Xu,1,2,False,False
+Xin Chen,1,2,False,False
+Xibao Li,1,2,False,False
+Maneet Singh,1,2,False,False
+Marc Keuschnigg,1,2,False,False
+Mao Nishiguchi,1,2,True,False
+Antonella De Angeli,1,2,False,False
+Antoine Marie,1,2,False,False
+Manuel Sebastian Mariani,1,2,False,False
+Manuel Naviglio,1,2,False,False
+Xiu Cao,1,2,False,False
+Xinyi Hong,1,2,False,False
+Xinyi Cheng,1,2,False,False
+Daan van der Weijden,1,2,False,False
+DT Cochrane,1,2,False,False
+Cécile Bothorel,1,2,False,False
+Cristóbal Garibay-Petersen,1,2,False,False
+Pablo Jensen,1,2,True,False
+Makoto Yano,1,2,False,False
+Manuel Cargnino,1,2,False,False
+Mansi Shah,1,2,False,False
+Orazio Angelini,1,2,True,False
+P. Purnima Nikitha Sai,1,2,False,False
+Adriana L. Ruiz‐Rizzo,1,2,False,False
+Dan Liu,1,2,False,False
+Damian Trilling,1,2,False,False
+Daniel Ernesto Acuna,1,2,False,False
+Xingzuo Zhou,1,2,False,False
+Xinguang Wang,1,2,False,False
+Adam Moe Fejerskov,1,2,False,False
+Paola Tubaro,1,2,False,False
+Patrick Schwabl,1,2,False,False
+Patrick L. Warren,1,2,False,False
+Mahmoud Mesbah,1,2,False,False
+Mahima Habil,1,2,False,False
+Mahdie Asl Javadian,1,2,False,False
+Pablo Piedrahita,1,2,True,False
+Daniel B. Larremore,1,2,False,False
+Daniel Ansia,1,2,False,False
+Dane Hudson Smith,1,2,False,False
+Xiangyuan He,1,2,False,False
+Xianghui Kong,1,2,False,False
+Xiaojing Zhang,1,2,False,False
+Daniel L. Oberski,1,2,False,False
+Daniel John Lawson,1,2,False,False
+Daniela Grunow,1,2,False,False
+Daniel Straulino,1,2,False,False
+Carl Ehrett,1,2,False,False
+Carolin Gerlitz,1,2,False,False
+Daniel S. Schiff,1,2,False,False
+Daniel Röchert,1,2,False,False
+Woo‐Sik Son,1,2,False,False
+Xiaochen Hu,1,2,False,False
+Xiao-Kun Wu,1,2,False,False
+Magda Baniukiewicz,1,2,False,False
+Madison W Green,1,2,False,False
+Madeleine Pape,1,2,False,False
+Mackenzie Lemieux,1,2,True,False
+Xiao Wang,1,2,False,False
+Xiao Han,1,2,False,False
+Danielle Zimmerman,1,2,False,False
+Danielle J. Corple,1,2,False,False
+Dariusz Jemielniak,1,2,False,False
+Darcy Bird,1,2,False,False
+David Hanny,1,2,False,False
+Winter A. Mason,1,2,False,False
+Maayan Perel,1,2,False,False
+Paul Blanchard,1,2,False,False
+Pauline Gourlet,1,2,False,False
+Paulan Korenhof,1,2,False,False
+Mahdi Jafari Siavoshani,1,2,False,False
+Mahad Wasuge,1,2,False,False
+Patrice Wangen,1,2,False,False
+William Anandes Duti,1,2,False,False
+Xi Chen,1,2,False,False
+David H. Wolpert,1,2,False,False
+David Elsweiler,1,2,False,False
+David Claudio,1,2,False,False
+David M. Liu,1,2,True,False
+Wilfred Yang Wang,1,2,False,False
+Anshul Verma,1,2,True,False
+Ansgar Scherp,1,2,False,False
+Antonis Maronikolakis,1,2,False,False
+Luwei Xiang,1,2,True,False
+Luke S. Zettlemoyer,1,2,False,False
+Luka V. Petrović,1,2,True,False
+Wojtek Przepiorka,1,2,False,False
+Witold Rohm,1,2,False,False
+David K. Chan,1,2,False,False
+David Jurgens,1,2,True,False
+David Johnstone,1,2,False,False
+Davide Vega,1,2,True,False
+Wenhong Chen,1,2,False,False
+Weizheng Feng,1,2,False,False
+William Albert,1,2,False,False
+Lu Hong,1,2,False,False
+Lucy A. Suchman,1,2,False,False
+Luciano Stucchi,1,2,False,False
+Luis Felipe R. Murillo,1,2,False,False
+Paula Goodale,1,2,False,False
+Pengfei Shen,1,2,True,False
+Callum Ward,1,2,False,False
+Carlo Piccardi,1,2,True,False
+Carlo De Gaetano,1,2,False,False
+Carlo Abrate,1,2,True,False
+Weiyi Gu,1,2,True,False
+Weijun He,1,2,False,False
+Deniz Ersan,1,2,False,False
+Deepti Aggrawal,1,2,False,False
+Dawn C. Robertson,1,2,False,False
+Dennis Nguyen,1,2,False,False
+Ahmed F. AlEroud,1,2,False,False
+Ahmad S. Haider,1,2,False,False
+Ahmad R. Pratama,1,2,False,False
+Wan Ni,1,2,False,False
+Walter M. P. Daelemans,1,2,False,False
+Peter G. Fennell,1,2,True,False
+Peter West,1,2,False,False
+Amy K. Lobben,1,2,False,False
+Pedro Ramaciotti Morales,1,2,True,False
+Cairo Gustavo,1,2,False,False
+Cailean Osborne,1,2,False,False
+Caglar Koylu,1,2,True,False
+Can E. Mutlu,1,2,False,False
+Dirk U. Wulff,1,2,False,False
+Dimitris Vrakas,1,2,False,False
+Vivek Tiwari,1,2,False,False
+Vivek Kumar Singh,1,2,False,False
+Wataru Takahashi,1,2,False,False
+Peter M. Krafft,1,2,False,False
+Peter Klimek,1,2,False,False
+Peter J. Lamberson,1,2,False,False
+Philipp Mayr,1,2,False,False
+Louis Abraham,1,2,False,False
+Lori McCay‐Peet,1,2,False,False
+Luca Rossi,1,2,True,False
+Luca Rettenberger,1,2,False,False
+Luca Mungo,1,2,True,False
+Luca Marelli,1,2,False,False
+Peter Hedström,1,2,False,False
+Wang Ngai Yeung,1,2,True,False
+Aditi Verma,1,2,False,False
+Dong Nguyen,1,2,False,False
+Donato Ricci,1,2,False,False
+Dominik Moesslang,1,2,False,False
+Douglas Teixeira,1,2,True,False
+Vincent Buskens,1,2,False,False
+Vincent A. A. Jansen,1,2,True,False
+Liuba Kogan,1,2,False,False
+Lise Endregard Hemat,1,2,False,False
+Lisa-Maria Ferent,1,2,False,False
+Lionel Tabourier,1,2,True,False
+Lorenzo Dall’Amico,1,2,True,False
+Lorenzo Canale,1,2,False,False
+Lorenzo Betti,1,2,True,False
+Loredana Bellantuono,1,2,True,False
+Longcang Wang,1,2,False,False
+Louis Shekhtman,1,2,True,False
+Peter Struijs,1,2,False,False
+Peter Paul Cauwels,1,2,False,False
+Peter Mehler,1,2,True,False
+Philipp Singer,1,2,True,False
+Pilsung Kim,1,2,False,False
+Arash Sharifi,1,2,False,False
+Apryl A. Williams,1,2,False,False
+Aphra Kerr,1,2,False,False
+Linda Rainey,1,2,False,False
+Philip E. Bourne,1,2,False,False
+Viviana Amati,1,2,False,False
+E.J.P. May,1,2,False,False
+Débora Lanzeni,1,2,False,False
+Dragos Gorduza,1,2,True,False
+Virginijus Marcinkevičius,1,2,False,False
+Edith Elkind,1,2,False,False
+Pradeep K. Atrey,1,2,False,False
+Poonam K. Saravag,1,2,False,False
+Pooja Thakur,1,2,False,False
+Liesbet van Zoonen,1,2,False,False
+Linyuan Lü,1,2,False,False
+Linlin Li,1,2,False,False
+Lingshu Hu,1,2,False,False
+Philippe M. Frowd,1,2,False,False
+Philippe Joseph Giabbanelli,1,2,False,False
+Efrat Blumenfeld-Lieberthal,1,2,True,False
+Eduardo López,1,2,False,False
+Eleni Kaldoudi,1,2,False,False
+Eleanor Drage,1,2,False,False
+Vasilis Kostakis,1,2,False,False
+Eiichiro Watamura,1,2,False,False
+Elif Eşiyok,1,2,False,False
+Prerona Das,1,2,False,False
+Amila Chethana Nanayakkara,1,2,False,False
+Lily Kong,1,2,False,False
+Liliana Bounegru,1,2,False,False
+Likun Cao,1,2,False,False
+Lihui Zheng,1,2,False,False
+Piet J. H. Daas,1,2,False,False
+Caleb Brinkman,1,2,False,False
+Caitlin Donahue Wylie,1,2,False,False
+Eliel Cohen,1,2,False,False
+Elliot Kimsey,1,2,False,False
+Elizabeth Alpert,1,2,False,False
+Elisa Oreglia,1,2,False,False
+Vanessa Richter,1,2,False,False
+Vanessa Gaete,1,2,True,False
+Leonardo Mazzoni,1,2,False,False
+Leon Ciechanowski,1,2,False,False
+Lena Hafner,1,2,False,False
+Lemi Baruh,1,2,False,False
+Liam Burke-Moore,1,2,True,False
+Po-Yuan Chang,1,2,False,False
+Priyanshi Garg,1,2,False,False
+Primož Dolenc,1,2,False,False
+Veronika Solopova,1,2,False,False
+Emerald Dilworth,1,2,False,False
+Emanuele Ferragina,1,2,True,False
+Else Giesbers,1,2,False,False
+Els M. Leclercq,1,2,False,False
+Akaash Kolluri,1,2,False,False
+Ajda Pretnar Žagar,1,2,False,False
+Vanicka Arora,1,2,False,False
+Emilia Parada‐Cabaleiro,1,2,False,False
+Emiel A. Rijshouwer,1,2,False,False
+Emily Rempel,1,2,False,False
+Tumpa Rani Shaha,1,2,False,False
+Tsvetelina Hristova,1,2,False,False
+Vaishali U. Gongane,1,2,False,False
+Leighton Evans,1,2,False,False
+Lefeng Shi,1,2,False,False
+Le Anh Nguyen Long,1,2,False,False
+Lauritz Aastrup Munch,1,2,False,False
+Levente Varga,1,2,False,False
+Ambra Amico,1,2,True,False
+Anabel Quan‐Haase,1,2,False,False
+An Zeng,1,2,False,False
+An Hu,1,2,False,False
+V. Premanand,1,2,False,False
+Emmanuel Letouzé,1,2,False,False
+Emmanouil Tranos,1,2,False,False
+Ericka Johnson,1,2,False,False
+Erica Coppolillo,1,2,True,False
+Eric T. Meyer,1,2,False,False
+Arkadiusz Stopczynski,1,2,True,False
+Arijit Dey,1,2,False,False
+Arielle Alferez,1,2,False,False
+Arie Wahyu Wijayanto,1,2,False,False
+Prateeksha Dawn Davidson,1,2,False,False
+Qianjia Huang,1,2,False,False
+Qian-Ming Zhang,1,2,False,False
+Páraic Kerrigan,1,2,False,False
+Lauri Goldkind,1,2,False,False
+Laurent Capocchi,1,2,False,False
+Tracie Farrell,1,2,False,False
+Toshiharu Sugawara,1,2,True,False
+Türkay Yolcu,1,2,False,False
+Tzu-Yang Huang,1,2,False,False
+Tzu-Lin Chang,1,2,False,False
+C. Natalie van der Wal,1,2,False,False
+Byungun Yoon,1,2,False,False
+Erdem Ozan Meral,1,2,False,False
+Tomu Tominaga,1,2,False,False
+Tomohiro Ioku,1,2,False,False
+Qixiang Fang,1,2,False,False
+Rafiazka Millanida Hilman,1,2,True,False
+Raffaele Bruno,1,2,False,False
+Lan Sang,1,2,False,False
+Lamine M. Mili,1,2,False,False
+Ladislav Krištoufek,1,2,False,False
+Qiming Gu,1,2,False,False
+Qihui He,1,2,False,False
+Qifan Zhang,1,2,False,False
+Rachel B. Warren,1,2,False,False
+Kuang-Shen Tai,1,2,False,False
+Kristoffer Laigaard Nielbo,1,2,False,False
+L Chen,1,2,False,False
+Kęstutis Baltakys,1,2,False,False
+R. M. Kapila Tharanga Rathnayaka,1,2,False,False
+R. M. Benito,1,2,False,False
+Trevor Phillips,1,2,False,False
+Esteban Mocskos,1,2,False,False
+Tom Jackson,1,2,False,False
+Tonmoy Chatterjee,1,2,False,False
+Tong Lv,1,2,False,False
+Fabio Pinelli,1,2,False,False
+Fabian Ferrari,1,2,False,False
+Fabian Braesemann,1,2,False,False
+Faridah Djellal,1,2,False,False
+Fakhri Momeni,1,2,False,False
+Faezeh Bagheri Moghaddam,1,2,False,False
+Raquel A. Baños,1,2,True,False
+Kristin Anabel Eggeling,1,2,False,False
+Krista S. Diaz-Mena,1,2,False,False
+Rajesh R. Sharma,1,2,False,False
+Rajesh Kumar Sharma,1,2,False,False
+Tobias D. Krafft,1,2,False,False
+Ting Sophia Xu,1,2,False,False
+Tomaž Hočevar,1,2,False,False
+Tomaž Curk,1,2,False,False
+Albert Doja,1,2,False,False
+Timothy F. Cribbin,1,2,False,False
+Timothy Douglas,1,2,True,False
+Timothy A. Kohler,1,2,False,False
+Keqing Deng,1,2,False,False
+Kenneth Martínez,1,2,False,False
+Kin Fai Ellick Wong,1,2,False,False
+Kimon Kieslich,1,2,False,False
+Kim Martin,1,2,False,False
+Rainer Kujala,1,2,True,False
+Rahul Goel,1,2,False,False
+Bruno Oliveira Martins,1,2,False,False
+Federico Botta,1,2,False,False
+Federico Battiston,1,2,False,False
+Fe Simeoni,1,2,False,False
+Faïz Gallouj,1,2,False,False
+Fatih Ozhamaratli,1,2,True,False
+Felix J. Hoffmann,1,2,False,False
+Tim Butler,1,2,False,False
+Renata Konrad,1,2,False,False
+Kelly Blincoe,1,2,False,False
+Kevin Morin,1,2,False,False
+Ari Holtzman,1,2,False,False
+Rebecca Zhang,1,2,True,False
+Rebecca Adler‐Nissen,1,2,False,False
+Raúl Toral,1,2,True,False
+Arghya Bhattacharya,1,2,False,False
+Tina Yu,1,2,False,False
+Timothy Thomas,1,2,False,False
+Feifan Liu,1,2,False,False
+Federico Cabitza,1,2,False,False
+Thorsten Weber,1,2,False,False
+Timm Teubner,1,2,False,False
+Tim Ken Mackey,1,2,False,False
+Firman M. Firmansyah,1,2,False,False
+Fieke Jansen,1,2,False,False
+Thomas Hillman,1,2,False,False
+Thomas Feliciani,1,2,False,False
+Tianji Cai,1,2,False,False
+Bogdana Rakova,1,2,False,False
+Bofeng Wang,1,2,False,False
+Amin Mahmoudi,1,2,False,False
+Ke Deng,1,2,False,False
+Kazuo Nishimura,1,2,False,False
+Keng‐Pei Lin,1,2,False,False
+Kemal Gürkan Küçükergin,1,2,False,False
+Kelly Tall,1,2,False,False
+Brianna I. Wiens,1,2,False,False
+Francesco Tarantelli,1,2,False,False
+Francesco Parino,1,2,True,False
+Francesco Maria De Collibus,1,2,True,False
+Thomas Baillie-Dawe,1,2,False,False
+Thilo Groß,1,2,False,False
+Katharina T. Paul,1,2,False,False
+Katja Mayer,1,2,False,False
+Katinka den Nijs,1,2,True,False
+Keith Perkins,1,2,False,False
+Keith A. Burghardt,1,2,True,False
+Kei Ichikawa,1,2,True,False
+Ke Xu,1,2,True,False
+Alwin D. Anuse,1,2,False,False
+Franziska Sofia Hafner,1,2,False,False
+Frantz Rowe,1,2,False,False
+Frank J. Kanayet,1,2,False,False
+Francisco Pizarro Obaid,1,2,False,False
+Fábio Vieira,1,2,False,False
+Thanujah Muniandy,1,2,False,False
+Katelyn M. Moussavian,1,2,False,False
+Katarzyna Siła-Nowicka,1,2,False,False
+Kathryn Henne,1,2,False,False
+Fumin Li,1,2,False,False
+Fumiko Ogushi,1,2,True,False
+Gabriele de Seta,1,2,False,False
+Gabriel Weimann,1,2,False,False
+G. Jason Jolley,1,2,False,False
+Alejandra Regla-Vargas,1,2,False,False
+Garima Babbar,1,2,False,False
+Gangmin Son,1,2,True,False
+Gahyoun Gim,1,2,True,False
+Gabrielle Dora Beacken,1,2,False,False
+George Drosatos,1,2,False,False
+Gejun Huang,1,2,False,False
+German Neubaum,1,2,False,False
+Geri Louise Dimas,1,2,False,False
+Tamás Rudas,1,2,False,False
+Tamson Pietsch,1,2,False,False
+Karnam Shanmugam,1,2,False,False
+Katharina Anna Zweig,1,2,False,False
+Richard James Webber,1,2,False,False
+Richard J. Powell,1,2,False,False
+Teng Li,1,2,False,False
+Birte Keller,1,2,False,False
+Bradley C. Love,1,2,False,False
+Georgios Kamtziridis,1,2,False,False
+Giacomini Mauro,1,2,True,False
+Ghirmai Tesfamariam Teame,1,2,False,False
+Gezhi Xiu,1,2,False,False
+Gilbert Michaud,1,2,False,False
+Tariq Osman Andersen,1,2,False,False
+Tanin Zeraati,1,2,False,False
+Gianfranco Polizzi,1,2,False,False
+Giulia Ranzini,1,2,False,False
+Takashi Amakasu,1,2,True,False
+Takahiro Yabe,1,2,False,False
+Taina Myöhänen,1,2,False,False
+Robin Rae,1,2,False,False
+Robin Erica Wagner-Pacifici,1,2,False,False
+Arne Hintz,1,2,False,False
+Ashwin Mathew,1,2,False,False
+Ashok Deb,1,2,True,False
+Kaijie Zhu,1,2,False,False
+Kachhti Satyam,1,2,False,False
+Rishemjit Kaur,1,2,False,False
+Rintaro Arita,1,2,True,False
+Gonzalo Nápoles,1,2,False,False
+Glen T. Cameron,1,2,False,False
+Giuseppe Testa,1,2,False,False
+Tadashi Yagi,1,2,False,False
+T. Sreenivasula Reddy,1,2,False,False
+T. Camber Warren,1,2,True,False
+Giuseppe Muti,1,2,False,False
+Roberto Corizzo,1,2,False,False
+Kamol Chandra Roy,1,2,True,False
+Kamil Smolak,1,2,False,False
+Kami Vinton,1,2,False,False
+Robert L. Axtell,1,2,False,False
+Robert Hofmann,1,2,False,False
+Robert Gorwa,1,2,False,False
+Guanghua Wang,1,2,False,False
+Guan Xin,1,2,False,False
+Grigorios Tsoumakas,1,2,False,False
+Graham McNeill,1,2,True,False
+Graham M. Jones,1,2,False,False
+Guillaume Dandurand,1,2,False,False
+Alberto Messina,1,2,False,False
+Alessandro Venerandi,1,2,True,False
+Julián Vicens,1,2,True,False
+Justina Berškytė,1,2,False,False
+Jure Leskovec,1,2,False,False
+Jun’ichi Ozaki,1,2,True,False
+Junyi Cai,1,2,False,False
+Susanne Öchsner,1,2,False,False
+Björn Roß,1,2,False,False
+Sveta Milyaeva,1,2,False,False
+Svenja Kratzke,1,2,False,False
+Svea Kiesewetter,1,2,False,False
+Suzanne L. Thomas,1,2,False,False
+Géza Tóth,1,2,False,False
+Gábor Vattay,1,2,False,False
+Gwen Ottinger,1,2,False,False
+Gustavo S. Jeuken,1,2,False,False
+Gustavo Landfried,1,2,False,False
+Hajar Yazdiha,1,2,False,False
+Haitam Laarabi,1,2,False,False
+Stine Lomborg,1,2,False,False
+Julian Unkel,1,2,False,False
+Juice Aleem,1,2,False,False
+Rodrigo De La Fabián,1,2,False,False
+Roshni Chakraborty,1,2,False,False
+Sunhye Kim,1,2,False,False
+H. Goto,1,2,False,False
+Stephen D. Clark,1,2,False,False
+Hanjia Lyu,1,2,False,False
+Han Zhuang,1,2,False,False
+Han Zheng,1,2,False,False
+Hans‐Bernd Brosius,1,2,False,False
+Steffen Eger,1,2,False,False
+Stefano Scotta,1,2,False,False
+Rupert Kiddle,1,2,False,False
+Ruohuang Jiao,1,2,False,False
+Arvind Satyanarayan,1,2,False,False
+Atushi Ishikawa,1,2,False,False
+Juan Wang,1,2,False,False
+Rong Lu,1,2,False,False
+Hannah Rose Kirk,1,2,False,False
+Havana Rika,1,2,False,False
+Hassan Mustafa,1,2,False,False
+Harini Suresh,1,2,False,False
+Harald Victor Schweiger,1,2,False,False
+Haoxiang Xia,1,2,False,False
+Stefan Zohren,1,2,True,False
+Stefan Wurster,1,2,False,False
+Stefan Thurner,1,2,False,False
+Stefan Stieglitz,1,2,False,False
+Stephanie Kelley,1,2,False,False
+Juan De Gregorio,1,2,True,False
+Juho Kanniainen,1,2,False,False
+Juhan Nam,1,2,False,False
+Jude Browne,1,2,False,False
+Juana Torres Cierpe,1,2,False,False
+Asger Gehrt Olesen,1,2,True,False
+Stephanie Diepeveen,1,2,False,False
+Ben‐Chang Shia,1,2,False,False
+Benoît Desmarchelier,1,2,False,False
+Benoit Ahanda,1,2,False,False
+Bilal Tahir,1,2,False,False
+Heikki Tyni,1,2,False,False
+Heetae Kim,1,2,False,False
+Heather A. Horst,1,2,False,False
+Hazal Çolak Öz,1,2,False,False
+Stefan Dietze,1,2,False,False
+Alison Harcourt,1,2,False,False
+Ryan J. Zerr,1,2,False,False
+Joseph A. Konstan,1,2,False,False
+José John Fredy González Veloza,1,2,False,False
+José Hernández‐Orallo,1,2,True,False
+José Córdova,1,2,True,False
+Rumana Lakdawala,1,2,False,False
+Rui Mata,1,2,False,False
+S. Kinoshita,1,2,False,False
+Rüdiger Buchkremer,1,2,False,False
+Róbert Pálovics,1,2,False,False
+Régis Martineau,1,2,False,False
+Joost Witteman,1,2,False,False
+Jonathan Gray,1,2,False,False
+Jonathan D. Ericson,1,2,False,False
+Jonathan Cable,1,2,False,False
+Jordi Grau-Escolano,1,2,True,False
+Joshua B. Barbour,1,2,False,False
+Joseph D. Skufca,1,2,False,False
+Alon Sela,1,2,True,False
+Srijoni Majumdar,1,2,False,False
+Sreya Dutta Chowdhury,1,2,False,False
+Stefano Ceri,1,2,True,False
+Hendrik Heuer,1,2,False,False
+Helen Zerlina Margetts,1,2,True,False
+Helen V. Pritchard,1,2,False,False
+Aleksi Knuutila,1,2,False,False
+Alex Pazaitis,1,2,False,False
+Sahana Udupa,1,2,False,False
+Saghi Hajisharif,1,2,False,False
+Saed Rezayi,1,2,False,False
+Jon Bannister,1,2,False,False
+John W. Mohr,1,2,False,False
+Sachit Mahajan,1,2,False,False
+Sacha Gutierrez,1,2,False,False
+Saber Soleymani,1,2,False,False
+Saatviga Sudhahar,1,2,True,False
+S. R. S. Iyengar,1,2,False,False
+Hester van de Bovenkamp,1,2,False,False
+Hernán Larralde,1,2,False,False
+Henriette Langstrup,1,2,False,False
+Hiroshi Deguchi,1,2,False,False
+Hiroki Sayama,1,2,False,False
+Soheil Shapouri,1,2,False,False
+Soya Miyoshi,1,2,True,False
+Soufia Kausar,1,2,False,False
+Sameer Karali,1,2,False,False
+John Pougué-Biyong,1,2,False,False
+Atom Sonoda,1,2,True,False
+Athanasios Votsis,1,2,False,False
+Axel Wisiorek,1,2,False,False
+Awais Rashid,1,2,False,False
+John F. Camobreco,1,2,False,False
+John D. Kelleher,1,2,False,False
+Alessandra Lembo,1,2,False,False
+Hitoshi Yamamoto,1,2,True,False
+Benjamin Barratt,1,2,False,False
+Benjamin A Valentino,1,2,False,False
+Snehashish Chakraverty,1,2,False,False
+Smriti Sharma,1,2,False,False
+Sonja Oliveira,1,2,False,False
+Joan Serrà,1,2,False,False
+John Burden,1,2,True,False
+John Bryant,1,2,False,False
+Saleh M. Al-Salman,1,2,False,False
+Samiul Hasan,1,2,True,False
+Sonia Yeh,1,2,False,False
+Bertie Vidgen,1,2,True,False
+Bernd Resch,1,2,False,False
+Hongjun Zhu,1,2,False,False
+Hongjie Tang,1,2,False,False
+Hui Wang,1,2,False,False
+Hyeonho Song,1,2,True,False
+Sireesh Gururaja,1,2,False,False
+Sine Nørholm Just,1,2,False,False
+Ji‐Eun Park,1,2,False,False
+Jitendra Nath Shrivastava,1,2,False,False
+Jinqiang Hou,1,2,True,False
+Jochem Tolsma,1,2,False,False
+Samantha Dies,1,2,True,False
+Samantha C. Phillips,1,2,False,False
+Sandra Bärnreuther,1,2,False,False
+Sandeep Kumar,1,2,False,False
+Simone Mungari,1,2,True,False
+Simon Schweighofer,1,2,True,False
+Hunter Vaughan,1,2,False,False
+Huiwen Wang,1,2,True,False
+Ib Tunby Gulbrandsen,1,2,False,False
+Simon J. Caton,1,2,False,False
+Simeon J. Yates,1,2,False,False
+Jindong Leo-Liu,1,2,False,False
+Jiebo Luo,1,2,False,False
+Jie Xin,1,2,False,False
+Jie Sun,1,2,False,False
+Jie Ren,1,2,False,False
+Samuel Sudhakar,1,2,False,False
+Samuel R. Rein,1,2,False,False
+Samuel H. Langton,1,2,False,False
+Jingyi Wang,1,2,False,False
+Iain J. Cruickshank,1,2,False,False
+Iknoor Singh,1,2,False,False
+Ignazio Gallo,1,2,False,False
+Ignacio Valderrama,1,2,True,False
+Ida Marie S. Lassen,1,2,False,False
+Inga Luchs,1,2,False,False
+Inga Kristina Trauthig,1,2,False,False
+Silvia Guerrini,1,2,True,False
+August De Mulder,1,2,False,False
+Banage T. G. S. Kumara,1,2,False,False
+Jiaqi Ge,1,2,False,False
+Jiantao Hu,1,2,False,False
+Sanjukta Krishnagopal,1,2,True,False
+Sanjay Sharma,1,2,False,False
+Sang Hoon Lee,1,2,True,False
+Sandra Michalska,1,2,False,False
+Sandra González‐Bailón,1,2,True,False
+Simon Plakolb,1,2,False,False
+Benjamin Muller,1,2,False,False
+Ine Gevers,1,2,False,False
+Shu‐Heng Chen,1,2,False,False
+Shuyi Yang,1,2,False,False
+Shuang Zhang,1,2,False,False
+Irena Vodenska,1,2,False,False
+Isamu Okada,1,2,True,False
+Isabelle Wildhaber,1,2,False,False
+Iuliia Alieva,1,2,False,False
+Shu-Qin Gu,1,2,False,False
+Shouji Fujimoto,1,2,False,False
+Shohei Doi,1,2,False,False
+Saransh Kumar Srivastav,1,2,False,False
+Sarah Sotoudeh,1,2,True,False
+Jessica Y. Y. Kwong,1,2,False,False
+Jiayu Chen,1,2,True,False
+Jiawei Li,1,2,False,False
+Sara Encarnação,1,2,True,False
+Sara Daraei,1,2,True,False
+Sara Dahlman,1,2,False,False
+Sanyukta Deshpande,1,2,False,False
+Sarah K. Hackfort,1,2,False,False
+Scott E. Page,1,2,False,False
+Jeroen Bakker,1,2,False,False
+Jeremias Adams‐Prassl,1,2,False,False
+Shiza Ali,1,2,False,False
+Isobel Seabrook,1,2,True,False
+Ja-Naé Duane,1,2,False,False
+J Ignacio Alvarez-Hamelin,1,2,True,False
+Alessio Gandelli,1,2,True,False
+Alessio Cardillo,1,2,True,False
+Alexander D. Hopkins,1,2,False,False
+Jaehyun Song,1,2,False,False
+Bao Tran Truong,1,2,True,False
+Jacob Gelling,1,2,False,False
+Shatha Jarrah,1,2,False,False
+Sharmi Sen,1,2,False,False
+Shaomei Wu,1,2,False,False
+Jenny Martínez,1,2,False,False
+Jennifer Turner,1,2,False,False
+Jennifer E. Lutomski,1,2,False,False
+Jesse T. Clark,1,2,False,False
+Sarah Seddig,1,2,False,False
+Sarah Marquis,1,2,False,False
+Sebastiaan A. Meijer,1,2,False,False
+James Evans,1,2,True,False
+James Burroughs,1,2,False,False
+Jakob Thrane Mainz,1,2,False,False
+Jake Goldenfein,1,2,False,False
+Jagadeesh Kumar,1,2,False,False
+Shana MacDonald,1,2,False,False
+Shan Lu,1,2,True,False
+Shakshi Sharma,1,2,False,False
+Shakila Khan Rumi,1,2,False,False
+Sebastian Funk,1,2,True,False
+Jean-François Santucci,1,2,False,False
+Jayanth Raghothama,1,2,False,False
+Javier Sánchez‐Monedero,1,2,False,False
+Jennifer Ding,1,2,False,False
+Shai Satran,1,2,False,False
+Sheldon Howard Jacobson,1,2,False,False
+Shelbey R. Call,1,2,False,False
+James Walker,1,2,True,False
+James P. Bagrow,1,2,True,False
+Serita Sargent,1,2,False,False
+Jamie Sherman,1,2,False,False
+Jasmina Burek,1,2,False,False
+Jared T. Jensen,1,2,False,False
+Janita Sanderse,1,2,False,False
+Javier Gómez Sánchez-Seco,1,2,False,False
+Javier Camacho Ibáñez,1,2,False,False
+Javier Argota Sánchez–Vaquerizo,1,2,False,False
+Seolha Lee,1,2,False,False
+Selena Nemorin,1,2,False,False
+Shahar Elisha,1,2,False,False
+Bayar Menzat,1,2,False,False
+Barteld Braaksma,1,2,False,False
+Jason A. Williams,1,2,False,False
+Jasmine R. Linabary,1,2,False,False
+Jasmine Pal,1,2,False,False
+Alexis Comber,1,2,False,False
+Alexandre Vidmer,1,2,False,False
+Sebastian Schmidt,1,2,False,False
+Sebastian P. Grynberg,1,2,True,False
+Jim Thatcher,3,2,False,False
+Jathan Sadowski,3,2,False,False
+Nnaemeka Ohamadike,3,2,False,False
+Kevin L. Durrheim,3,2,False,False
+Fernando N. van der Vlist,3,2,False,False
+Zoë Natalia Cullen,1,2,False,False
+Aarat Satsangi,1,2,False,False
+Mpho Primus,3,2,False,False
+Minas V. Liarokapis,1,2,False,False
+Mireille J. M. Broeders,1,2,False,False
+Andrew Paul Cox,1,2,False,False
+Abbas Koochari,1,2,False,False
+Aaron Reeves,1,2,False,False
+Çíçek Güven,1,2,False,False
+Özay Ezerceli,1,1,False,False
+Филимонов Владимир Александрович,1,1,False,False
+Mohammad Reza Malek,1,1,False,False
+Minsang Namgoong,1,1,False,False
+信一 本名,1,1,True,False
+Andrés Vargas,1,1,False,False
+Mohammed El Kamli,1,1,False,False
+Minheng Ni,1,1,False,False
+Mohamed A Nasef,1,1,False,False
+Modesta Tochi Alozie,1,1,False,False
+Moa Bursell,1,1,False,False
+Monique Mann,1,1,False,False
+Marshall A. Taylor,2,1,False,False
+Marta Choroszewicz,2,1,False,False
+Anna Schjøtt,2,1,True,False
+Annalisa Pelizza,2,1,False,False
+Malte Ziewitz,2,1,False,False
+Rainer Mühlhoff,2,1,False,False
+Zhiwei Zhou,1,1,True,False
+James Steinhoff,1,1,False,False
+James Smithies,1,1,False,False
+James Shaw,1,1,False,False
+Seung Jun Choi,1,1,False,False
+Seth Frey,1,1,False,False
+Seth E. Spielman,1,1,False,False
+Shannon B. Harper,1,1,False,False
+Jannik Rößler,1,1,False,False
+Jannie Reher,1,1,True,False
+Jannie Møller Hartley,1,1,False,False
+Janna Frenzel,1,1,False,False
+Sergej Wildemann,1,1,True,False
+Jake Lever,1,1,False,False
+Shane T. Mueller,1,1,False,False
+Jeanie Austin,1,1,False,False
+Jenni Partanen,1,1,False,False
+Jelena Große-Bley,1,1,False,False
+Satyendra Pratap Singh,1,1,False,False
+Satyam Mukherjee,1,1,False,False
+Sebastián Rodríguez,1,1,False,False
+Shaunette T. Ferguson,1,1,True,False
+Jack Linzhou Xing,1,1,False,False
+Jennifer Gradecki,1,1,False,False
+Jessica P. Needle,1,1,False,False
+Jessica Holloway,1,1,False,False
+Jeroen van den Hoven,1,1,False,False
+Sears Merritt,1,1,False,False
+Shinichiro Haruyama,1,1,False,False
+Shijia Song,1,1,False,False
+Shih‐Chieh Wang,1,1,False,False
+James Bowles,1,1,False,False
+James Allen‐Robertson,1,1,False,False
+Mustafa Hakan Eratalay,1,1,False,False
+Musa al‐Gharbi,1,1,False,False
+Murray Goulden,1,1,False,False
+Monica M. Lee,1,1,False,False
+Momin M. Malik,1,1,False,False
+Mojgan Askarizade,1,1,False,False
+Longxuan Zhao,2,1,False,False
+Margaret Boone Rappaport,2,1,False,False
+Rohit Ram,2,1,False,False
+Lisa Marie Reutter,2,1,False,False
+Mário J. Silva,1,1,False,False
+Shirley Kempeneer,1,1,False,False
+Ismail Uluturk,1,1,True,False
+Iván Pastor Sanz,1,1,False,False
+Jacob Ørmen,1,1,False,False
+Ben Marwick,1,1,False,False
+Ben Egliston,1,1,False,False
+Jacob Hellman,1,1,False,False
+Andreas Møller Jørgensen,1,1,False,False
+Miguel Won,1,1,False,False
+Michiel de Lange,1,1,False,False
+Mike Savage,1,1,False,False
+Julia Velkova,2,1,False,False
+Joseph Donia,2,1,False,False
+Bartosz Ślosarski,2,1,False,False
+Shai Mulinari,2,1,False,False
+Jonnie Penn,2,1,False,False
+Andrew Richard Schrock,1,1,False,False
+Andrew Reece,1,1,True,False
+Jiaxu Lou,1,1,False,False
+Sarah E Kreps,1,1,False,False
+Scott Wark,1,1,False,False
+Scarlet Wilcock,1,1,False,False
+Sawyer Bowman,1,1,False,False
+Saurabh Nagrecha,1,1,False,False
+Jeremy W. Crampton,1,1,False,False
+Jeremiah O. Onaolapo,1,1,False,False
+Jeppe Agger Nielsen,1,1,False,False
+Jianhong Luo,1,1,False,False
+Jian Lin,1,1,False,False
+Jiaming Liu,1,1,False,False
+Sarah Burkhardt,1,1,False,False
+Sarah A. El‐Azab,1,1,False,False
+Sara Najem,1,1,False,False
+Shlomo Engelson Argamon,1,1,False,False
+Benjamin Lipp,1,1,False,False
+Irena Pletikosa Cvijikj,1,1,False,False
+Irena Knežević,1,1,False,False
+Isabel K. Darcy,1,1,False,False
+Sarah-Louise Ruder,1,1,False,False
+Sarah Wadmann,1,1,False,False
+Anindya Sundar Chakrabarti,1,1,False,False
+Michael Veale,1,1,False,False
+Muhammad Tufail Khan,1,1,False,False
+James A. Evans,2,1,False,False
+Jenna Burrell,2,1,False,False
+Yushi Sun,1,1,False,False
+Najmeh Mozaffaree Pour,1,1,False,False
+Naicheng Wei,1,1,False,False
+Silvan Pollozek,1,1,False,False
+Silke Schicktanz,1,1,False,False
+Balázs Vedres,1,1,False,False
+Babak Ravandi,1,1,False,False
+Sangjae Lee,1,1,False,False
+Sigrid Hartong,1,1,False,False
+Signe Sophus Lai,1,1,False,False
+Siddharth Peter de Souza,1,1,False,False
+Simon Schaupp,1,1,False,False
+Begüm Erol,1,1,False,False
+Siti Mariyah,1,1,False,False
+Sara Lenzi,1,1,False,False
+Jie Gu,1,1,False,False
+Alice Mattoni,1,1,False,False
+Samuel J. Bell,1,1,False,False
+Ian Drumm,1,1,False,False
+Ilpo Helén,1,1,False,False
+Nahed T. Zeini,1,1,False,False
+Nada Bendahman,1,1,False,False
+Michele Loberto,1,1,False,False
+Michaela Padden,1,1,False,False
+Shuaishuai Wang,2,1,False,False
+Sophie Mützel,2,1,False,False
+Yunjie Calvin Xu,1,1,False,False
+Yulu Ouyang,1,1,False,False
+Melissa K. Chalmers,1,1,False,False
+Sinead Prince,1,1,False,False
+Sina Fazelpour,1,1,False,False
+Jingxin Tan,1,1,False,False
+Jinghui Chen,1,1,False,False
+Joachim Wiewiura,1,1,False,False
+Sandeepa Kannangara,1,1,False,False
+Simone Piaggesi,1,1,True,False
+Sofie Vlaad,1,1,False,False
+Sofie Flensburg,1,1,False,False
+Simon Aagaard Enni,1,1,False,False
+Melissa Aronczyk,1,1,False,False
+Mette Kragh-Furbo,1,1,False,False
+Mengyuan Fu,1,1,True,False
+Mustafa Hussain,1,1,False,False
+Taylor Marion Cruz,2,1,False,False
+Florian Jaton,2,1,False,False
+Yuki Ogawa,1,1,False,False
+Alexandre Gonçalves,1,1,False,False
+Alexandra Stefanov,1,1,False,False
+Joanne Elizabeth Gray,1,1,False,False
+John Bingham‐Hall,1,1,False,False
+John A. Murray,1,1,False,False
+Sal Hagen,1,1,False,False
+Samson Yuen,1,1,False,False
+Samir Passi,1,1,False,False
+Beryl Pong,1,1,False,False
+Bertin Martens,1,1,False,False
+Hugo Jeanningros,1,1,False,False
+Napat Seelpipat,1,1,False,False
+Netta Avnoon,1,1,False,False
+Mayank Kejriwal,1,1,False,False
+Maya Malik,1,1,False,False
+Maximiliane Uhlich,1,1,False,False
+Angelo Francisco Sirtoli Delamare,1,1,False,False
+Anna Helene Kvist Møller,1,1,False,False
+Anna Dmowska,1,1,False,False
+Natalia Zenkova,1,1,False,False
+Elena Esposito,2,1,False,False
+David Rozado,2,1,False,False
+Johannes Starkbaum,1,1,False,False
+John Symons,1,1,False,False
+Atefeh Tate,1,1,False,False
+Sajjad Alizadeh,1,1,False,False
+Sahar Saeed Rezk,1,1,False,False
+Sahar Idwan,1,1,False,False
+Hoyt J. Long,1,1,False,False
+Hossein Kermani,1,1,False,False
+Hossein Bahadorizadeh,1,1,False,False
+Hongyang Wang,1,1,False,False
+Siân Brooke,1,1,False,False
+Sonja Trifuljesko,1,1,False,False
+Sophie Webb,1,1,False,False
+Sagnik Dutta,1,1,False,False
+Jonas C.L. Valente,1,1,False,False
+Jonas Andersson Schwarz,1,1,False,False
+Sakiko Ikoma,1,1,False,False
+Henri Boullier,1,1,False,False
+Hong Xiong,1,1,False,False
+Hong Fan,1,1,False,False
+Ho-Chun Herbert Chang,1,1,True,False
+Souvik Sengupta,1,1,False,False
+Sophie Weerts,1,1,False,False
+Ville Aula,2,1,False,False
+Nick Rogers,1,1,False,False
+Matthew Babcock,1,1,False,False
+Matthias Leese,1,1,False,False
+Max Soar,1,1,False,False
+Yulia Kareeva,1,1,False,False
+Dustin S. Stoltz,2,1,False,False
+Cantay Caliskan,2,1,False,False
+Wouter Rudi Van Rossem,2,1,False,False
+Ryuichi Saito,1,1,False,False
+Jonathan J. H. Zhu,1,1,False,False
+Jonathan Gruber,1,1,False,False
+Jorge Miguel Fernandes,1,1,False,False
+Jordan Ali,1,1,False,False
+Joseph Pozsgai Alvarez,1,1,False,False
+Aliya Hamid Rao,1,1,False,False
+Srividya Ramasubramanian,1,1,False,False
+Hendrik D. Ploeger,1,1,False,False
+Hema Date,1,1,False,False
+Helen Thornham,1,1,False,False
+Helen Manchester,1,1,False,False
+João Plínio Juchem Neto,1,1,False,False
+José van Dijck,1,1,False,False
+Judith Simon,1,1,False,False
+Rowena Rodrigues,1,1,False,False
+Rossella Arcucci,1,1,False,False
+Ross Graham,1,1,False,False
+Benoît Dupont,1,1,False,False
+Haodong Qi,1,1,True,False
+Heinrich Harald Nax,1,1,False,False
+Heather Broomfield,1,1,False,False
+Hayoung Seo,1,1,False,False
+José Lages,1,1,False,False
+Ruth D. Carlitz,1,1,False,False
+Atticus McWhorter,1,1,False,False
+Juan Sebastián Olier,1,1,False,False
+Juan Julián Merelo,1,1,False,False
+Roozbeh Yousefzadeh,1,1,False,False
+Hannah Wohl,1,1,False,False
+Harita Reddy,1,1,False,False
+Bernardo A. Huberman,1,1,False,False
+Stefano Calzati,1,1,False,False
+Joshua Lilley,1,1,False,False
+Nicholas J Lord,1,1,False,False
+Nicole Groß,1,1,False,False
+Nicolas Tsapatsoulis,1,1,False,False
+Nicolas Pierre Suzor,1,1,False,False
+Mathieu Génois,1,1,True,False
+Massimo Airoldi,1,1,False,False
+Matthew W. Wilson,1,1,False,False
+Matthew Kupilik,1,1,False,False
+Neil Selwyn,1,1,False,False
+Nick Seaver,2,1,False,False
+Daigo Umemoto,2,1,False,False
+Stephen Skalicky,1,1,False,False
+Stephen Law,1,1,False,False
+Stephen Hilgartner,1,1,False,False
+Sudarshan Kumar,1,1,False,False
+Subrajeet Mohapatra,1,1,False,False
+Handong Li,1,1,False,False
+Halla Kim,1,1,False,False
+Hao Cui,1,1,True,False
+Stefanía Milan,1,1,False,False
+Steven Lewis,1,1,False,False
+Hans Gersbach,1,1,False,False
+Hannes Scheffter,1,1,False,False
+Ryan Burns,1,1,False,False
+Julia Adams,1,1,False,False
+Junfeng Jiao,1,1,False,False
+Roger J. Burrows,1,1,False,False
+Robyn Caplan,1,1,False,False
+Stijn Daenekindt,1,1,False,False
+Stevie Docherty,1,1,False,False
+Suruchi Mazumdar,1,1,False,False
+H. Christoph Steinhardt,1,1,False,False
+Hannah K. Wittman,1,1,False,False
+Hannah Brückner,1,1,False,False
+Stephen Timmons,1,1,False,False
+Abdülhamit Subaşı,1,1,False,False
+Niels van Dijk,1,1,False,False
+Anjali Anjali,1,1,False,False
+Anna-Carolina Haensch,1,1,False,False
+Nick Couldry,1,1,False,False
+Abdulmaleek Kadiri,1,1,False,False
+Abdullah Alrhmoun,1,1,True,False
+Abdulaziz Alkhonin,1,1,False,False
+강세형,1,1,True,False
+A. Valarmathi,1,1,False,False
+O. Gayathri,2,1,False,False
+Adam Badawy,1,1,True,False
+Abigail Z. Jacobs,1,1,False,False
+Björn Lundgren,1,1,False,False
+H Richard McFarland,1,1,False,False
+Sunanda Bose,1,1,False,False
+Sun Sun Lim,1,1,False,False
+Alec Macmillen,1,1,False,False
+Göran Bolin,1,1,False,False
+Gwen Lisa Shaffer,1,1,False,False
+Stuart Townley,1,1,False,False
+Ruggero G. Pensa,1,1,False,False
+Julian Schwabe,1,1,False,False
+Julian Schaap,1,1,False,False
+Julian Savulescu,1,1,False,False
+Justine Gangneux,1,1,False,False
+Jungseock Joo,1,1,True,False
+Jérémy Grosman,1,1,False,False
+Amartya Chakraborty,1,1,False,False
+Amariah Becker,1,1,False,False
+Amanda Meng,1,1,False,False
+Aman Deep Singh,1,1,False,False
+Amalya Lumerman Oliver,1,1,False,False
+Susi Geiger,1,1,False,False
+Susanne Bauer,1,1,False,False
+Betül Erkantarcı,1,1,False,False
+Bo Sun,1,1,False,False
+Bo Hee Min,1,1,False,False
+Blair Attard-Frost,1,1,False,False
+Kaitlin Beegle,1,1,False,False
+Aron Darmody,1,1,False,False
+Robert Prey,1,1,False,False
+Robert L. Goldstone,1,1,False,False
+Robert J. Topinka,1,1,False,False
+Robert Guay,1,1,False,False
+Gordon P. Walker,1,1,False,False
+Guillaume Rollin,1,1,False,False
+Bhargav Srinivasa Desikan,1,1,False,False
+Alberto Cevolini,1,1,False,False
+Alberto Ceria,1,1,False,False
+Alessandra Renzi,1,1,False,False
+Justus Uitermark,1,1,False,False
+Ritwick Ghosh,1,1,False,False
+Riikka Koulu,1,1,False,False
+Ridvan Peshkopia,1,1,False,False
+Ridhi Kashyap,1,1,False,False
+Girish Kadamathikuttiyil Karthikeyan,1,1,False,False
+Giovanna Mascheroni,1,1,False,False
+Gordon Kuo Siong Tan,1,1,False,False
+Gokhan Bakal,1,1,False,False
+Tad Hogg,1,1,True,False
+Jutta Haider,1,1,False,False
+Kamal Samy Selim,1,1,False,False
+Niek C. de Schipper,1,1,False,False
+Martin Hilbert,1,1,False,False
+Marta Krzyzanska,1,1,False,False
+Marzieh Adham,1,1,False,False
+Ann-Kathrin Meyer,1,1,False,False
+Рафикова Антонина Семеновна,1,1,False,False
+Charlotte Knorr,1,1,False,False
+Charlotte Fischer,1,1,False,False
+Yki Kortesniemi,1,1,False,False
+Marion Fourcade,1,1,False,False
+Markus Unternährer,1,1,False,False
+Martin Lukáč,1,1,False,False
+Andrew Collins,1,1,False,False
+Ghaleb Faour,1,1,False,False
+Gert Meyers,1,1,False,False
+Gernot Rieder,1,1,False,False
+Gili Vidan,1,1,False,False
+Giles Moss,1,1,False,False
+Tariq Hadrachi,1,1,False,False
+Tara Patricia Cookson,1,1,False,False
+Gilad L. Rosner,1,1,False,False
+Gianluca Iazzolino,1,1,False,False
+Takako Fujiwara‐Greve,1,1,False,False
+Taiyo Nakatani,1,1,False,False
+Taehee Kim,1,1,False,False
+Asher Brandon Caplan,1,1,False,False
+Rob Gallagher,1,1,False,False
+Roberta Raffaetà,1,1,False,False
+Karolis Matikonis,1,1,False,False
+Karl Löfgren,1,1,False,False
+Karen Roberts-Licklider,1,1,False,False
+Karen M. Wickett,1,1,False,False
+Karen Louise Smith,1,1,False,False
+Karen E. C. Levy,1,1,False,False
+Kang-Yu Ni,1,1,False,False
+Rida Qadri,1,1,False,False
+Richard Jean So,1,1,False,False
+Alaz Kilicaslan,1,1,False,False
+Alan Rubel,1,1,False,False
+Bolun Zhang,1,1,False,False
+Georgia van Toorn,1,1,False,False
+Thomas Chadefaux,1,1,False,False
+Frederik Heylen,1,1,False,False
+Gavin McArdle,1,1,False,False
+Tasoula Georgiou Hadjitofi,1,1,False,False
+Taro Takaguchi,1,1,True,False
+Gary M. Feinman,1,1,False,False
+Gaia Amadori,1,1,False,False
+Genia Kostka,1,1,False,False
+Biswajit R. Bhowmik,1,1,False,False
+Teo Sušnjak,1,1,False,False
+Andreas Öjehag‐Pettersson,1,1,False,False
+Anna Launberg,1,1,False,False
+Annina Förschler,1,1,False,False
+Nina Hallowell,1,1,False,False
+Nimesh Dhungana,1,1,False,False
+Chaoqi Jin,1,1,False,False
+Chau-Wai Wong,1,1,False,False
+Charlotte R. James,1,1,False,False
+Marianne Boenink,1,1,False,False
+Marilena Agathokleous,1,1,False,False
+Tessa I. van Rijssel,1,1,False,False
+Terhi Esko,1,1,False,False
+Ricardo Vinuesa,1,1,False,False
+Katerina Sideri,1,1,False,False
+Kate Crawford,1,1,False,False
+Kasper Trolle Elmholdt,1,1,False,False
+Karthick Seshadri,1,1,False,False
+Kathryne Metcalf,1,1,False,False
+Kathleen H. Pine,1,1,False,False
+Reham Hosny,1,1,False,False
+Theodore B. Trafalis,1,1,False,False
+Katherine Whitworth,1,1,False,False
+Katherine O’Toole,1,1,True,False
+Katharine Sarikakis,1,1,False,False
+Katia Schwerzmann,1,1,False,False
+Kathyrn R Fair,1,1,False,False
+Thomas Schincariol,1,1,False,False
+Frank Schlosser,1,1,False,False
+Frank D. W. Witmer,1,1,False,False
+Theo Berger,1,1,False,False
+Thao Phan,1,1,False,False
+Mark Strembeck,1,1,False,False
+Mark R Altaweel,1,1,False,False
+Nitin Kumar Agarwal,1,1,False,False
+Ying Fan,1,1,False,False
+Yin-Yin Sarah Tan,1,1,False,False
+Chiara Bonacchi,1,1,False,False
+Christian Göbel,1,1,False,False
+Yarden Skop,1,1,False,False
+Yaqub Chaudhary,1,1,False,False
+Yi-Fan Sun,1,1,False,False
+Maria De‐Arteaga,1,1,False,False
+Maria Appel Nissen,1,1,False,False
+Amina A. Abdu,1,1,False,False
+Kelly McKinnie,1,1,False,False
+Raymond Taudin Chabot,1,1,False,False
+Renato Schwambach Vieira,1,1,False,False
+Boaz Lerner,1,1,False,False
+Bo Zhao,1,1,False,False
+Brian Lystgaard Due,1,1,False,False
+Florianne C. J. Verkroost,1,1,False,False
+Francesco Decarolis,1,1,False,False
+Thomas Asikis,1,1,False,False
+Thilagavathi Ramamoorthy,1,1,False,False
+Theresa Willem,1,1,False,False
+Felicia Lundstedt,1,1,False,False
+Federico Musciotto,1,1,False,False
+Tianguang Meng,1,1,False,False
+Théo Voldoire,1,1,False,False
+Théo Lepage-Richer,1,1,False,False
+Fernanda Odilla,1,1,False,False
+Fen Lin,1,1,False,False
+Filippo Simini,1,1,False,False
+Filbert H. Juwono,1,1,False,False
+Amirhosein Bodaghi,1,1,False,False
+Amir Abdul Reda,1,1,False,False
+Tim Corballis,1,1,False,False
+Renata Włoch,1,1,False,False
+Alžbeta Garajová,1,1,False,False
+Kevin K. W. Ip,1,1,False,False
+Ariana Paola Cortés Ángel,1,1,False,False
+Ramón Alvarado,1,1,False,False
+Ari Ezra Waldman,1,1,False,False
+Arturo Arriagada,1,1,False,False
+Tien Dung Ha,1,1,False,False
+Felicitas Macgilchrist,1,1,False,False
+Margot Hanley,1,1,False,False
+Margath A. Walker,1,1,False,False
+Oliver Nachtwey,1,1,False,False
+Carsten Krabbe Nielsen,1,1,False,False
+Christian Shaunlyn Chan,1,1,False,False
+Christian S. Czymara,1,1,False,False
+Yasuyuki Todo,1,1,False,False
+Yasser Zouzou,1,1,True,False
+Os Keyes,1,1,False,False
+Orsolya Vásárhelyi,1,1,False,False
+Orkideh Gharehgozli,1,1,False,False
+Anaïs Rességuier,1,1,False,False
+Anatoliy A. Gruzd,1,1,False,False
+Branislav Bleha,1,1,False,False
+Buddhi Jayatilleke,1,1,False,False
+Arthur T. E. Capozzi,1,1,False,False
+Artem Sedakov,1,1,False,False
+Khandker Sadia Rahman,1,1,False,False
+Kohei Tamura,1,1,True,False
+Rajesh Kumar,1,1,False,False
+Bryce Nishikawa,1,1,False,False
+Federica Russo,1,1,False,False
+Fatma Mili,1,1,False,False
+Fatemeh Torabi Asr,1,1,False,False
+Farzana Dudhwala,1,1,False,False
+Ranjit Singh,1,1,False,False
+Kjersti Aalbu,1,1,False,False
+Kirsten Edrie Martin,1,1,False,False
+Kiran Sharma,1,1,False,False
+Radhakrishnan Delhibabu,1,1,False,False
+Rachit Bagga,1,1,False,False
+Rachel Spronk,1,1,False,False
+Tobias Matzner,1,1,False,False
+Tobias Brandt,1,1,False,False
+Tingting Liu,1,1,False,False
+Tomasz F. Stepinski,1,1,False,False
+Marcus Carter,1,1,False,False
+Marco Pangallo,1,1,False,False
+Marco Menale,1,1,False,False
+Maria Letizia Bertotti,1,1,False,False
+Maria Isabel Espinoza,1,1,False,False
+Christoffer Florczak,1,1,False,False
+Chuncheng Liu,1,1,False,False
+Chukwudi Festus Uwasomba,1,1,False,False
+Claire Laurier Decoteau,1,1,False,False
+Claes H. de Vreese,1,1,False,False
+Erin Szalda-Petree,1,1,False,False
+Eugenio Valdano,1,1,False,False
+Eszter Hargittai,1,1,False,False
+Esther Weltevrede,1,1,False,False
+Eyal Ben‐Zion,1,1,False,False
+Tope Christopher Falade,1,1,False,False
+Tony HW Tam,1,1,False,False
+Evgeni Aizenberg,1,1,False,False
+Eva Lindell,1,1,False,False
+Eva Cetinić,1,1,False,False
+Fani Tsapeli,1,1,True,False
+Fabrício Zanghelini,1,1,False,False
+Rahim Dehkharghani,1,1,False,False
+Rajesh Kumar Dhanaraj,1,1,False,False
+Koray Çalışkan,1,1,False,False
+Koji Maruhashi,1,1,False,False
+Kubra Sezen Erkuvun,1,1,False,False
+Kristoffer Lind Glavind,1,1,True,False
+Tsai-Ching Lu,1,1,False,False
+Troels Magelund Krarup,1,1,False,False
+Esma Aïmeur,1,1,False,False
+Erwiza Erman,1,1,False,False
+Erman Aminullah,1,1,False,False
+Erkan Gunes,1,1,False,False
+Laura A. Wagner,1,1,False,False
+Päivi Seppälä,1,1,False,False
+Tyler Reigeluth,1,1,False,False
+Bronwyn Bailey‐Charteris,1,1,False,False
+Byung Gon Kim,1,1,False,False
+Tomáš Diviák,1,1,False,False
+R. Geethanjali,1,1,False,False
+Lambros Roumbanis,1,1,False,False
+Qiao Wang,1,1,True,False
+Cindy Irby,1,1,False,False
+Anastasia Gorodzeisky,1,1,False,False
+Andrea Meyer Landulpho Medrado,1,1,False,False
+Andrea K. Thomer,1,1,False,False
+Oscar Arruda d’Alva,1,1,False,False
+Chunyan Wang,1,1,False,False
+Claus Bossen,1,1,False,False
+Claudio Coletta,1,1,False,False
+Claudio Ascione,1,1,False,False
+Clarissa Valli Buttow,1,1,False,False
+Lea Karbevska,1,1,False,False
+Leslie Regan Shade,1,1,False,False
+V. Mary Anita Rajam,1,1,False,False
+Upendar Rao Rayala,1,1,False,False
+Engin F. Isin,1,1,False,False
+Eric Weber,1,1,False,False
+Trevor J. Barnes,1,1,False,False
+Rabiya Khalid,1,1,False,False
+Clara Strasser Ceballos,1,1,False,False
+Colin Koopman,1,1,False,False
+Xuenan Cao,1,1,False,False
+Xuanlong Qin,1,1,False,False
+Catherine Stinson,1,1,False,False
+Cristina Giorgiantonio,1,1,False,False
+Courtney Peña,1,1,False,False
+Corelia Baibarac-Duignan,1,1,False,False
+Cong Lin,1,1,False,False
+Oscar M. Granados,1,1,False,False
+Manjin Shao,1,1,False,False
+Ema Kušen,1,1,False,False
+Elliott Prasse‐Freeman,1,1,False,False
+Agnieszka Leszczynski,1,1,False,False
+Agnes Liminga,1,1,False,False
+Akshata Balasaheb Badade,1,1,False,False
+Ensieh Davoodijam,1,1,False,False
+Ennan Wu,1,1,False,False
+Tu Lan,1,1,False,False
+V. V. Zhorin,1,1,False,False
+Laurence Barry,1,1,False,False
+Laura Watts,1,1,False,False
+Elise Li Zheng,1,1,False,False
+Elise Jing,1,1,True,False
+Pratik Nyaupane,1,1,False,False
+Pratik Mukerji,1,1,False,False
+Lena Ulbricht,1,1,False,False
+Leila Zemmouchi-Ghomari,1,1,False,False
+Valentine Crosset,1,1,False,False
+Marc Lenglet,1,1,False,False
+Manzoor Ahmad Chachoo,1,1,False,False
+Anne Jonas,1,1,False,False
+Anton Törnberg,1,1,False,False
+Anthony R. Mills,1,1,False,False
+Xixian Su,1,1,False,False
+Xinyan Zhao,1,1,False,False
+César Ricardo Siqueira Bolaño,1,1,False,False
+César A. Hidalgo,1,1,False,False
+Cristina Kadar,1,1,False,False
+Danah Boyd,1,1,False,False
+Pablo M. Flores,1,1,False,False
+Eglantina Kalluçi,1,1,False,False
+Elisa Letizia,1,1,False,False
+Preston Welker,1,1,False,False
+Prema Smith,1,1,False,False
+Amelia Lee Doğan,1,1,False,False
+Amelia C. Arsenault,1,1,False,False
+Lia Bozarth,1,1,False,False
+Lewis Cameron,1,1,False,False
+Lin Zhang,1,1,False,False
+Pieter Verdegem,1,1,False,False
+Byron Graham,1,1,False,False
+Cal Lee Garrett,1,1,False,False
+Elgar Teo,1,1,False,False
+Edin Lind Ikanovic,1,1,False,False
+Edemilson Paraná,1,1,False,False
+Prashant Priyadarshi,1,1,False,False
+Prabhat Kumar,1,1,False,False
+Lihui Jiang,1,1,False,False
+Lihan He,1,1,False,False
+Lingzi Hong,1,1,True,False
+Eamon Duede,1,1,False,False
+Edward Pinkney,1,1,False,False
+Eduardo Paz Díaz,1,1,False,False
+Paraskevas Vezyridis,1,1,False,False
+Makoto Takeuchi,1,1,True,False
+Makanani Bell,1,1,False,False
+Majid Khabbazian,1,1,False,False
+Maja Horst,1,1,False,False
+Manran Zhu,1,1,True,False
+Pablo F. Cabrera-Barona,1,1,False,False
+Ozgur Can Seckin,1,1,True,False
+Ov Cristian Norocel,1,1,False,False
+Xin Liu,1,1,True,False
+Damola Adediji,1,1,False,False
+Damian N. Dailisan,1,1,False,False
+Xingsheng He,1,1,False,False
+Aravinda Kanchana Ruwanpathirana,1,1,False,False
+Pierre François,1,1,False,False
+Phoebe Sengers,1,1,False,False
+Liza Dahiya,1,1,False,False
+Liz McFall,1,1,False,False
+Livio Bioglio,1,1,False,False
+Douglas Guilbeault,1,1,False,False
+Dorsaf Sallami,1,1,False,False
+Dongju Park,1,1,False,False
+Drew Margolin,1,1,False,False
+Eduardo Amaral Haddad,1,1,False,False
+Vicki Squire,1,1,False,False
+Vishwang Dave,1,1,False,False
+Philip Mai,1,1,False,False
+Lotta Björklund Larsen,1,1,False,False
+Lorina Buhr,1,1,False,False
+Lucas Böttcher,1,1,False,False
+Donald A. MacKenzie,1,1,False,False
+Dominique Carlon,1,1,False,False
+Dounia Lotfi,1,1,False,False
+Vincent Blok,1,1,False,False
+Wael Etaiwi,1,1,False,False
+Louisa Prause,1,1,False,False
+Piotr Ozierański,1,1,False,False
+Peter A. Chow-White,1,1,False,False
+Peter Winter,1,1,False,False
+Anders Mollgaard,1,1,False,False
+Anders Johansson,1,1,False,False
+Pegah Nokhiz,1,1,False,False
+Lu Zheng,1,1,False,False
+Di Di,1,1,False,False
+Dmitriy Serebrennikov,1,1,False,False
+Dmitriy A. Skougarevskiy,1,1,False,False
+C. William R. Webster,1,1,False,False
+Dirk Lewandowski,1,1,False,False
+Dirk Brockmann,1,1,False,False
+Adam John Andreotta,1,1,False,False
+Daniel Domínguez Figaredo,1,1,False,False
+Paola Ricaurte Quijano,1,1,False,False
+Patrick S. Park,1,1,True,False
+Mahmut Zeki Akarsu,1,1,False,False
+Mahieddine Maroua,1,1,False,False
+Malte B. Rödl,1,1,False,False
+Pamela Mondliwa,1,1,False,False
+Pakinam Mahmoud Fikry,1,1,False,False
+Paige Nong,1,1,False,False
+Daniel Bojar,1,1,False,False
+Daniel Ashton,1,1,False,False
+Daniel A. McFarland,1,1,False,False
+Danial Vahabli,1,1,False,False
+Daniel Neyland,1,1,False,False
+Calvin G. Isch,1,1,False,False
+Wei Xiao,1,1,False,False
+Wei Kitt Wong,1,1,False,False
+Wenlong Yang,1,1,False,False
+Detlev Zwick,1,1,False,False
+Derek Curry,1,1,False,False
+Dieuwertje Maria Rebecca Luitse,1,1,False,False
+Ahmad Wali Ahmad Yar,1,1,True,False
+Peter Grajzl,1,1,False,False
+Peter A. Gloor,1,1,False,False
+David Watson,1,1,False,False
+Lucilla Barchetta,1,1,False,False
+Luci Pangrazio,1,1,False,False
+Paula Maddigan,1,1,False,False
+Paul Samuel Ignacio,1,1,False,False
+Willem Schinkel,1,1,False,False
+Camilla Spadavecchia,1,1,False,False
+Cameron Dobbie,1,1,False,False
+Calvin Lam,1,1,False,False
+Daniel N. Kluttz,1,1,False,False
+Daniel Leix Palumbo,1,1,False,False
+Daniel Whelan-Shamy,1,1,False,False
+Carl Öhman,1,1,False,False
+Carl Francis DiSalvo,1,1,False,False
+Paul S. F. Yip,1,1,False,False
+Magdalena Małecka,1,1,False,False
+Madhura Jayaratne,1,1,False,False
+Pengfei Fu,1,1,False,False
+Anouk Mols,1,1,False,False
+Antti Rannisto,1,1,False,False
+Lucía Argüelles,1,1,False,False
+David Merritt Johns,1,1,False,False
+David Mathieu,1,1,False,False
+Davide Carpano,1,1,False,False
+Davide Beraldo,1,1,False,False
+Maja Bak Herrie,1,1,False,False
+Maitreyee Ganguly,1,1,False,False
+Maite Taboada,1,1,False,False
+Paramita Dey,1,1,False,False
+Xiao Li,1,1,False,False
+Daniël de Zeeuw,1,1,False,False
+Danielle Caled,1,1,False,False
+Daniela Linkevicius de Andrade,1,1,False,False
+Daricha Sutivong,1,1,False,False
+Dara Gold,1,1,False,False
+Wim A. Naudé,1,1,False,False
+Pauline Hope Cheong,1,1,False,False
+M. Cristina Molinari,1,1,False,False
+Lydia Nok Chin Chan,1,1,False,False
+Maha Rafi Atal,1,1,False,False
+Patricia de Vries,1,1,False,False
+Patricia Garcia,1,1,False,False
+Xavier Vamparys,1,1,False,False
+David Demortain,1,1,False,False
+David M. Carballo,1,1,False,False
+Wiebke Denkena,1,1,False,False
+Wenting Qi,1,1,False,False
+Wonyoung So,1,1,False,False
+Angel Petricia Vijayakumar,1,1,False,False
+А. Н. Воронин,1,1,False,False
+Árni Már Einarsson,1,1,False,False
+Charlotte Högberg,3,1,False,False
+Christopher J. Corbally,2,1,False,False
+Zhasmina Tacheva,2,1,False,False
+Paul Dourish,2,1,False,False
+P R Biju,2,1,False,False
+Yao‐Tai Li,2,1,False,False
+Zhicong Chen,1,1,False,False
+Ziyue Zhu,1,1,False,False
+Moisés Kopper,1,1,False,False
+Mohsen Ghasemizade,1,1,False,False
+Mohmad Azhar Teli,1,1,False,False
+Semire Yekta,1,1,False,False
+Bas Hofstra,1,1,False,False
+Jason Pridmore,1,1,False,False
+David Beer,4,1,False,False
+Sam Hind,3,1,False,False
+Andrew McStay,3,1,False,False
+Anders Koed Madsen,3,1,True,False
+Minda Hu,1,1,False,False
+Minati Rath,1,1,False,False
+Miriam El-Mahdi,1,1,False,False
+Andrew Iliadis,1,1,False,False
+Aaron Tucker,1,0,False,True
+Aaron K. Martin,1,0,False,True
+Zouhaier Dhifaoui,1,0,False,True
+James W. Love,1,0,False,True
+Jack Ng-Soon-Chye,1,0,False,True
+Jenny Ungbha Korn,1,0,False,True
+Sarah Logan,1,0,False,True
+Sarah Lenz,1,0,False,True
+Sean M. Fitzhugh,1,0,False,True
+Louis Ravn,2,0,False,True
+Mikael Brunila,1,0,False,True
+Mikael Bask,1,0,False,True
+Zane Griffin Talley Cooper,1,0,False,True
+Mél Hogan,1,0,False,True
+Shiro Horiuchi,1,0,False,True
+J. Benjamin Hurlbut,1,0,False,True
+Alessia Tranchese,1,0,False,True
+Jae Yeon Kim,1,0,False,True
+Barbara R. Jasny,1,0,False,True
+Paul Trauttmansdorff,1,0,False,True
+Perle Møhl,1,0,False,True
+Will B. Payne,1,0,False,True
+Daniel Marciniak,1,0,False,True
+Daniel Joyce,1,0,False,True
+Daniela Agostinho,1,0,False,True
+Carolina E. S. Mattsson,1,0,False,True
+Wouter de Nooy,1,0,False,True
+Parissa Mokhtabad Amrei,1,0,False,True
+Paul DiMaggio,1,0,False,True
+Madisson Whitman,1,0,False,True
+Luis F. Alvarez León,1,0,False,True
+Lucy Resnyansky,1,0,False,True
+Luqing Zhou,1,0,False,True
+Lungta Seki,1,0,False,True
+Luke Stark,1,0,False,True
+Louis Magowan,1,0,False,True
+Pete Jones,1,0,False,True
+Amogh Dhar Sharma,1,0,False,True
+Camille Girard-Chanudet,1,0,False,True
+Peter J. Polack,1,0,False,True
+Pablo Picazo‐Sanchez,1,0,False,True
+Weidi Zheng,1,0,False,True
+Dean Curran,1,0,False,True
+Dietmar Offenhuber,1,0,False,True
+Ahmed Al‐Rawi,1,0,False,True
+Peter Bearman,1,0,False,True
+Peter Andrew Mantello,1,0,False,True
+Lu Miao,1,0,False,True
+Lucia M. Rafanelli,1,0,False,True
+Lucas Gautheron,1,0,False,True
+Anthony Amicelle,1,0,False,True
+Prabhakar Raghavan,1,0,False,True
+Phillip Post,1,0,False,True
+Edward B. Kang,1,0,False,True
+Eduardo Tapia,1,0,False,True
+Venkatesha Kurumayya,1,0,False,True
+Victoria Yantseva,1,0,False,True
+Adrian Mackenzie,1,0,False,True
+Daniel G. Cockayne,1,0,False,True
+Daniel Estrada,1,0,False,True
+Lindsay Weinberg,1,0,False,True
+Linda Huber,1,0,False,True
+Dragoș M. Obreja,1,0,False,True
+Aden Van Noppen,1,0,False,True
+Dominique Boullier,1,0,False,True
+Václav Janeček,1,0,False,True
+Lonneke van der Velden,1,0,False,True
+Ellinor Blom Lussi,1,0,False,True
+Liang Ge,1,0,False,True
+Liam James Heaphy,1,0,False,True
+Piro Rexhepi,1,0,False,True
+Przemyslaw Matt Lukacz,1,0,False,True
+Valerie Steeves,1,0,False,True
+Valentina Rizzoli,1,0,False,True
+Emanuele Ratti,1,0,False,True
+Emad Khazraee,1,0,False,True
+Anthony Ryan Hatch,1,0,False,True
+Xinyu Deng,1,0,False,True
+Xinwei Xu,1,0,False,True
+Dan McQuillan,1,0,False,True
+Lily J. Hu,1,0,False,True
+Burcu Baykurt,1,0,False,True
+Elettra Bietti,1,0,False,True
+Erik Aarden,1,0,False,True
+Eric P. S. Baumer,1,0,False,True
+Brooke Singer,1,0,False,True
+Brooke Foucault Welles,1,0,False,True
+Trang Le,1,0,False,True
+Laura Rothfritz,1,0,False,True
+Clare Birchall,1,0,False,True
+Y. Zhang,1,0,False,True
+Y. Lheureux,1,0,False,True
+Cristina Juverdeanu,1,0,False,True
+Ossi Sirkka,1,0,False,True
+Emilie Szwajnoch,1,0,False,True
+Emma Rose Madden,1,0,False,True
+Emma Garnett,1,0,False,True
+Emily Maemura,1,0,False,True
+Lauren E. Bridges,1,0,False,True
+R. Stuart Geiger,1,0,False,True
+Laura J. Ellyson,1,0,False,True
+Arijit Paladhi,1,0,False,True
+Tyler J. Horan,1,0,False,True
+Tomás Guarna,1,0,False,True
+R. L. Meier,1,0,False,True
+Rafael Quintana,1,0,False,True
+Qirui Ju,1,0,False,True
+Ori Schwarz,1,0,False,True
+Orhan Ağırdağ,1,0,False,True
+Marco Civico,1,0,False,True
+Marc M. Anderson,1,0,False,True
+Mareile Kaufmann,1,0,False,True
+Olivier Jutel,1,0,False,True
+Ana Pop Stefanija,1,0,False,True
+Ana Beduschi,1,0,False,True
+Rachel Rowe,1,0,False,True
+Brett Aho,1,0,False,True
+Timon Elmer,1,0,False,True
+Marcus John Hamilton,1,0,False,True
+Olga Boichak,1,0,False,True
+Christopher Miles,1,0,False,True
+Christopher A. Bail,1,0,False,True
+Clancy Wilmott,1,0,False,True
+Claire Stravato Emes,1,0,False,True
+Ewelina Gajewska,1,0,False,True
+Evan Light,1,0,False,True
+Fabian Stöhr,1,0,False,True
+Ksenia Polson,1,0,False,True
+Kristofer Rolf Söderström,1,0,False,True
+Kristin Veel,1,0,False,True
+Kyle F. Kubler,1,0,False,True
+Amir Goldberg,1,0,False,True
+Tim Christiaens,1,0,False,True
+Till Straube,1,0,False,True
+Kevin Lewis,1,0,False,True
+Tina Comes,1,0,False,True
+Tin-yuet Ting,1,0,False,True
+Timothy R. Hannigan,1,0,False,True
+Margarita Boenig-Liptsin,1,0,False,True
+Yi Wang,1,0,False,True
+Yanni Alexander Loukissas,1,0,False,True
+Artur Pokropek,1,0,False,True
+Khanh Duong,1,0,False,True
+Kevin Scott Jobe,1,0,False,True
+Raj Bridgelall,1,0,False,True
+Kjetil Rommetveit,1,0,False,True
+Rachel Sagner Buurma,1,0,False,True
+Kayla Schulte,1,0,False,True
+Alvin Hoi-Chun Hung,1,0,False,True
+François Thoreau,1,0,False,True
+Francisco José León Medina,1,0,False,True
+Mark Eshwar Lokanan,1,0,False,True
+Yingyao Wang,1,0,False,True
+Chris Till,1,0,False,True
+Onur Bakıner,1,0,False,True
+Remy Stewart,1,0,False,True
+Kelsie Nabben,1,0,False,True
+Renate R. Baumgartner,1,0,False,True
+Florian Stalph,1,0,False,True
+Felicitas Heßelmann,1,0,False,True
+Thomas Zenkl,1,0,False,True
+Thomas P. Walsh,1,0,False,True
+Thomas Hegghammer,1,0,False,True
+Gavin J. D. Smith,1,0,False,True
+Taylor Shelton,1,0,False,True
+Gerhard N. Schmitt,1,0,False,True
+Nir B Kshetri,1,0,False,True
+Nino Antulov-Fantulin,1,0,False,True
+Nina F. de Groot,1,0,False,True
+Chelsea Peterson‐Salahuddin,1,0,False,True
+Yehan Wang,1,0,False,True
+Marianna Capasso,1,0,False,True
+Terrence Ting-Yen Chen,1,0,False,True
+Riccardo Pronzato,1,0,False,True
+Robert Dorschel,1,0,False,True
+Rianne Riemens,1,0,False,True
+Renée Ridgway,1,0,False,True
+Renyi Hong,1,0,False,True
+Kazi Omar Siddiqi,1,0,False,True
+Jun Liu,1,0,False,True
+Tamar Sharon,1,0,False,True
+Gordon Hull,1,0,False,True
+Sylvia E. Peacock,1,0,False,True
+Giulio Corsi,1,0,False,True
+Roberto Cerina,1,0,False,True
+Chamee Yang,1,0,False,True
+Yizhang Quan,1,0,False,True
+Andrej Zwitter,1,0,False,True
+Tahani Nadim,1,0,False,True
+Ashwin Varghese,1,0,False,True
+Robert W. Lake,1,0,False,True
+Kaarina Nikunen,1,0,False,True
+Thomas Birtchnell,1,0,False,True
+Frederik Schade,1,0,False,True
+Gabriel Alcaras,1,0,False,True
+Rolien Hoyng,1,0,False,True
+Roderic N. Crooks,1,0,False,True
+Jun Zhou,1,0,False,True
+Hadley Beresford,1,0,False,True
+Hannah Knox,1,0,False,True
+Nigel J. Thrift,1,0,False,True
+Anna Ruelens,1,0,False,True
+Özgün Erdener Topak,1,0,False,True
+Sungyong Ahn,1,0,False,True
+Güneş Tavmen,1,0,False,True
+Gábor Berend,1,0,False,True
+Rudy Arthur,1,0,False,True
+Justin Chun‐ting Ho,1,0,False,True
+Beáta Paragi,1,0,False,True
+Guilherme Maia de Oliveira Wood,1,0,False,True
+Bianca Prietl,1,0,False,True
+Ryosuke Gotoh,1,0,False,True
+José Campino,1,0,False,True
+Ryan B. Shaw,1,0,False,True
+Atsushi Ishida,1,0,False,True
+Roos Hopman,1,0,False,True
+Stefano Canali,1,0,False,True
+Juan Gomez-Cruces,1,0,False,True
+Juan Armando Torres Munguía,1,0,False,True
+Adedayo Samuel Ogunsanya,1,0,False,True
+Adams Issaka,1,0,False,True
+Adam T. Burke,1,0,False,True
+Nicole Schwitter,2,0,False,True
+Yuan Hsiao,1,0,False,True
+Hao Cao,1,0,False,True
+Steven A. Wernke,1,0,False,True
+Rosie Graham,1,0,False,True
+Hirofumi Takesue,1,0,False,True
+Ho Ting Hung,1,0,False,True
+Sami Nenno,1,0,False,True
+Yuanhao Sun,1,0,False,True
+Matti Nelimarkka,1,0,False,True
+Matthias Plennert,1,0,False,True
+Naveen Thayyil,1,0,False,True
+Nicholas Francis Havey,1,0,False,True
+David Lyon,2,0,False,True
+Антон Олейник,2,0,False,True
+Jonathan A. Obar,1,0,False,True
+Josh Lauer,1,0,False,True
+Stefan Baack,1,0,False,True
+Hichang Cho,1,0,False,True
+Asela Hevapathige,1,0,False,True
+Bilel Benbouzid,1,0,False,True
+Joanne Cheung,1,0,False,True
+Joanna Redden,1,0,False,True
+Johannes Wachs,1,0,False,True
+Hongkai Mao,1,0,False,True
+Hubert Etienne,1,0,False,True
+Nancy Ettlinger,1,0,False,True
+Nathalie Casemajor,1,0,False,True
+Ann-Kathrin Rothermel,1,0,False,True
+Natalia Stanusch,1,0,False,True
+Dennis J. Mazur,2,0,False,True
+Astrid Mager,1,0,False,True
+Hiroyuki Kawakatsu,1,0,False,True
+Ho‐Yin Chan,1,0,False,True
+Slávko Splichal,1,0,False,True
+John West,1,0,False,True
+SJ Bennett,1,0,False,True
+Yu‐Shan Tseng,1,0,False,True
+Jing Wang,1,0,False,True
+Jiuheng He,1,0,False,True
+Johanna Eggers,1,0,False,True
+Samuele Fratini,1,0,False,True
+Hwankyung Janet Lee,1,0,False,True
+Ian Morris,1,0,False,True
+Melissa Gasparotto,1,0,False,True
+Mia M. Bennett,1,0,False,True
+Mette Simonsen Abildgaard,1,0,False,True
+Tarleton Gillespie,2,0,False,True
+Sun‐ha Hong,2,0,False,True
+Blair Fix,2,0,False,True
+Natalia Chrobak,1,0,False,True
+Maxime Harvey,1,0,False,True
+Melih Yeşilbağ,1,0,False,True
+Becky Kazansky,1,0,False,True
+Silvia Semenzin,1,0,False,True
+Siri Frisli,1,0,False,True
+Jillian Crandall,1,0,False,True
+Jill Walker Rettberg,1,0,False,True
+Aliakbar Akbaritabar,1,0,False,True
+Ian Lowrie,1,0,False,True
+Hyunsun Kim-Hahm,1,0,False,True
+Ingo Schulz-Schaeffer,1,0,False,True
+Ingmar Lippert,1,0,False,True
+Nahid Nawrin Sultana,1,0,False,True
+Nadav Hochman,1,0,False,True
+Andrew W Alexander,1,0,False,True
+Ben Green,2,0,False,True
+Guoning Zhao,2,0,False,True
+Yuner Zhu,1,0,False,True
+Iulia Cioroianu,1,0,False,True
+Saskia Huc-Hepher,1,0,False,True
+Sarah Shugars,1,0,False,True
+Mykhailo Bogachov,1,0,False,True
+Anissa Tanweer,1,0,False,True
+Angèle Christin,1,0,False,True
+Michael Van Ginkel,1,0,False,True
+Zac Zimmer,1,0,False,True
+Zhaoqi Zhou,1,0,False,True
+Zhan Xu,1,0,False,True
+Yutong Li,1,0,False,True
+Sarah Cheung,1,0,False,True
+Bahareh Rahmanzadeh Heravi,1,0,False,True
+Badredine Arfi,1,0,False,True
+Sandra Wankmüller,1,0,False,True
+Bedri Kamil Onur Taş,1,0,False,True
+Barbara Prainsack,1,0,False,True
+Baptiste Kotras,1,0,False,True
+Ben Williamson,1,0,False,True
+Ben Klemens,1,0,False,True
+Mickey Vallee,1,0,False,True
+Michelle C. Forelle,1,0,False,True
+Jasmine E. McNealy,2,0,False,True
+Zackary Okun Dunivin,1,0,False,True
+Mylynn Felt,1,0,False,True
+Benjamin Shestakofsky,1,0,False,True
+Benjamin Grosser,1,0,False,True
+Ina Sander,1,0,False,True
+Silvia Masiero,1,0,False,True
+Isak Engdahl,1,0,False,True
+Isabelle Donatz-Fest,1,0,False,True
+Isabel Kusche,1,0,False,True
+Zhou Min,1,0,False,True
+Mircea Popa,1,0,False,True
+Éléonore Fournier-Tombs,1,0,False,True
+Moses Boudourides,1,0,False,True
+Mohamed SalahEldin Salama,1,0,False,True
+Maiju Tanninen,2,0,False,True
+Seyed‐Ali Sadegh‐Zadeh,1,0,False,True
+Shangwei Wu,1,0,False,True
+Jana Schaich Borg,1,0,False,True
+Jascha Bareis,1,0,False,True
+Jean-Baptiste M.B. Sanfo,1,0,False,True
+Satoshi Chiba,1,0,False,True
+Sebastián Cole,1,0,False,True
+Jeffrey W. Lockhart,1,0,False,True
+Jens Hälterlein,1,0,False,True
+Sheila Jasanoff,1,0,False,True
+Luke R. Hansen,1,0,False,True
+Dawei Liu,1,0,False,True
+David Yoo,1,0,False,True
+Madeleine Sorapure,1,0,False,True
+Paolo Cardullo,1,0,False,True
+David Barbera‐Tomás,1,0,False,True
+Paul Bouchaud,1,0,False,True
+Paško Bilić,1,0,False,True
+Patrick Brodie,1,0,False,True
+William D. Fries,1,0,False,True
+David Chavalarias,1,0,False,True
+David M. Bholat,1,0,False,True
+Édith Darin,1,0,False,True
+Philippe Collard,2,0,False,True
+Ayan-Yue Gupta,1,0,False,True
+Richard Rogers,3,0,False,True

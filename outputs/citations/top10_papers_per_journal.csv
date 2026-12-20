@@ -1,0 +1,41 @@
+﻿journal,Year,Title,Author,Citation count,DOI
+Big Data & Society,2016,The ethics of algorithms: Mapping the debate,Brent Daniel Mittelstadt|Patrick Allo|Mariarosaria Taddeo|Sandra Wachter|Luciano Floridi,6801,https://doi.org/10.1177/2053951716679679
+Big Data & Society,2016,How the machine ‘thinks’: Understanding opacity in machine learning algorithms,Jenna Burrell,5790,https://doi.org/10.1177/2053951715622512
+Big Data & Society,2014,"Big Data, new epistemologies and paradigm shifts",Rob Kitchin,3449,https://doi.org/10.1177/2053951714528481
+Big Data & Society,2018,"Understanding perception of algorithmic decisions: Fairness, trust, and emotion in response to algorithmic management",Min Kyung Lee,1946,https://doi.org/10.1177/2053951718756684
+Big Data & Society,2020,Algorithmic content moderation: Technical and political challenges in the automation of platform governance,Robert Gorwa|Reuben Binns|Christian Katzenbach,1841,https://doi.org/10.1177/2053951719897945
+Big Data & Society,2019,"When data is capital: Datafication, accumulation, and extraction",Jathan Sadowski,1632,https://doi.org/10.1177/2053951718820549
+Big Data & Society,2017,Algorithms as culture: Some tactics for the ethnography of algorithmic systems,Nick Seaver,1578,https://doi.org/10.1177/2053951717738104
+Big Data & Society,2017,What is data justice? The case for connecting digital rights and freedoms globally,Linnet Taylor,1316,https://doi.org/10.1177/2053951717736335
+Big Data & Society,2014,"Surveillance, Snowden, and Big Data: Capacities, consequences, critique",David Lyon,1243,https://doi.org/10.1177/2053951714541861
+Big Data & Society,2020,Personalization as a promise: Can Big Data change the practice of insurance?,Laurence Barry|Arthur Charpentier,1192,https://doi.org/10.1177/2053951720935143
+EPJ Data Science,2017,A roadmap for the computation of persistent homology,Nina Otter|Mason A. Porter|Ulrike Tillmann|Peter Grindrod|Heather A. Harrington,1165,https://doi.org/10.1140/epjds/s13688-017-0109-5
+EPJ Data Science,2017,Instagram photos reveal predictive markers of depression,Andrew Reece|Christopher M. Danforth,707,https://doi.org/10.1140/epjds/s13688-017-0110-z
+EPJ Data Science,2016,The emotional arcs of stories are dominated by six basic shapes,Andrew J. Reagan|Lewis Mitchell|Dilan Kiley|Christopher M. Danforth|Peter Sheridan Dodds,699,https://doi.org/10.1140/epjds/s13688-016-0093-1
+EPJ Data Science,2016,SentiBench - a benchmark comparison of state-of-the-practice sentiment analysis methods,Filipe Nunes Ribeiro|Matheus Araújo|Pollyanna Gonçalves|Marcos André Gonçalves|Fabrício Benevenuto,608,https://doi.org/10.1140/epjds/s13688-016-0085-1
+EPJ Data Science,2016,Us and them: identifying cyber hate on Twitter across multiple protected characteristics,Pete Burnap|Matthew L. Williams,512,https://doi.org/10.1140/epjds/s13688-016-0072-6
+EPJ Data Science,2012,Crowd disasters as systemic failures: analysis of the Love Parade disaster,Dirk Helbing|Pratik Mukerji,487,https://doi.org/10.1140/epjds7
+Journal of Computational Social Science,2020,Conspiracy in the time of corona: automatic detection of emerging COVID-19 conspiracy theories in social media and the news,Shadi Shahsavari|Pavan Holur|Tianyi Wang|Timothy R. Tangherlini|Vwani Roychowdhury,482,https://doi.org/10.1007/s42001-020-00086-5
+Journal of Computational Social Science,2024,GenAI against humanity: nefarious applications of generative artificial intelligence and large language models,Emilio Ferrara,454,https://doi.org/10.1007/s42001-024-00250-1
+EPJ Data Science,2012,Partisan asymmetries in online political activity,Michael Conover|Bruno Gonçalves|Alessandro Flammini|Filippo Menczer,389,https://doi.org/10.1140/epjds6
+Journal of Computational Social Science,2020,Social influence and unfollowing accelerate the emergence of echo chambers,Kazutoshi Sasahara|Wen Chen|Hao Peng|Giovanni Luca Ciampaglia|Alessandro Flammini|Filippo Menczer,373,https://doi.org/10.1007/s42001-020-00084-7
+EPJ Data Science,2018,Can co-location be used as a proxy for face-to-face contacts?,Mathieu Génois|Alain Barrat,332,https://doi.org/10.1140/epjds/s13688-018-0140-1
+EPJ Data Science,2017,The shape of collaborations,Alice Patania|Giovanni Petri|Francesco Vaccarino,298,https://doi.org/10.1140/epjds/s13688-017-0114-8
+Journal of Computational Social Science,2024,Open-source LLMs for text annotation: a practical guide for model setting and fine-tuning,Meysam Alizadeh|Maël Kubli|Zeynab Samei|Shirin Dehghani|Mohammadmasiha Zahedivafa|Juan Diego Bermeo|Maria Korobeynikova|Fabrizio Gilardi,277,https://doi.org/10.1007/s42001-024-00345-9
+EPJ Data Science,2023,Russian propaganda on social media during the 2022 invasion of Ukraine,Dominique Geissler|Dominik Bär|Nicolas Pröllochs|Stefan Feuerriegel,260,https://doi.org/10.1140/epjds/s13688-023-00414-5
+Journal of Computational Social Science,2021,Digital media and misinformation: An outlook on multidisciplinary strategies against manipulation,Danielle Caled|Mário J. Silva,249,https://doi.org/10.1007/s42001-021-00118-8
+Journal of Computational Social Science,2020,"Misinformation, manipulation, and abuse on social media in the era of COVID-19",Emilio Ferrara|Stefano Cresci|Luca Luceri,242,https://doi.org/10.1007/s42001-020-00094-5
+Journal of Social Computing,2021,The Contestation of Tech Ethics: A Sociotechnical Approach to Technology Ethics in Practice,Ben Green,231,https://doi.org/10.23919/jsc.2021.0018
+Journal of Social Computing,2021,Data Science as Political Action: Grounding Data Science in a Politics of Justice,Ben Green,231,https://doi.org/10.23919/jsc.2021.0029
+Journal of Computational Social Science,2022,Botometer 101: social bot practicum for computational social scientists,Kai-Cheng Yang|Emilio Ferrara|Filippo Menczer,229,https://doi.org/10.1007/s42001-022-00177-5
+Journal of Computational Social Science,2021,"OCR with Tesseract, Amazon Textract, and Google Document AI: a benchmarking experiment",Thomas Hegghammer,227,https://doi.org/10.1007/s42001-021-00149-1
+Journal of Computational Social Science,2017,Network models of financial systemic risk: a review,Fabio Caccioli|Paolo Barucca|Teruyoshi Kobayashi,220,https://doi.org/10.1007/s42001-017-0008-3
+Journal of Computational Social Science,2019,Enhanced news sentiment analysis using deep learning methods,Wataru Souma|Irena Vodenska|Hideaki Aoyama,177,https://doi.org/10.1007/s42001-019-00035-x
+Journal of Social Computing,2021,From Ethics Washing to Ethics Bashing: A Moral Philosophy View on Tech Ethics,Elettra Bietti,165,https://doi.org/10.23919/jsc.2021.0031
+Journal of Social Computing,2021,Using Twitter Bios to Measure Changes in Self-Identity: Are Americans Defining Themselves More Politically Over Time?,Nick Rogers|Jason Jeffrey Jones,76,https://doi.org/10.23919/jsc.2021.0002
+Journal of Social Computing,2021,What Contributes to a Crowdfunding Campaign's Success? Evidence and Analyses from GoFundMe Data,Xupin Zhang|Hanjia Lyu|Jiebo Luo,58,https://doi.org/10.23919/jsc.2021.0010
+Journal of Social Computing,2023,Prediction of Academic Performance of Students in Online Live Classroom Interactions—An Analysis Using Natural Language Processing and Deep Learning Methods,Yuanyi Zhen|Jar‐Der Luo|Hui Chen,55,https://doi.org/10.23919/jsc.2023.0007
+Journal of Social Computing,2021,"The Promise and Limits of Lawfulness: Inequality, Law, and the Techlash",Salomé Viljoen,48,https://doi.org/10.23919/jsc.2021.0025
+Journal of Social Computing,2020,Measuring Cities with Software-Defined Sensors,Charlie Catlett|Pete Beckman|Nicola Ferrier|Howard C. Nusbaum|Michael E. Papka|Marc G. Berman|Rajesh Sankaran,45,https://doi.org/10.23919/jsc.2020.0003
+Journal of Social Computing,2025,Generative Models as a Complex Systems Science: How Can We Make Sense of Large Language Model Behavior?,Ari Holtzman|Peter West|Luke S. Zettlemoyer,43,https://doi.org/10.23919/jsc.2025.0009
+Journal of Social Computing,2021,Critical Technical Awakenings,Maya Malik|Momin M. Malik,42,https://doi.org/10.23919/jsc.2021.0035

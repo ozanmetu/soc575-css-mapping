@@ -1,0 +1,5 @@
+﻿journal,n_papers,total_citations,mean,median,q25,q75,max,pct_zero,iqr
+Big Data & Society,924,84713,91.68,27.5,7.75,72.0,6801,8.01,64.25
+EPJ Data Science,709,26515,37.4,15.0,5.0,41.0,1165,7.33,36.0
+Journal of Computational Social Science,490,9514,19.42,6.0,2.0,16.0,482,12.65,14.0
+Journal of Social Computing,158,2035,12.88,4.0,1.0,12.75,231,24.05,11.75
