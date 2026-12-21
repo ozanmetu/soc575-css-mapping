@@ -1,0 +1,41 @@
+{
+  "n_authors": 15,
+  "sector_counts": {
+    "academia": 10,
+    "joint": 5
+  },
+  "confidence_counts": {
+    "high": 15
+  },
+  "origin_country_counts": {
+    "Italy": 5,
+    "United States": 3,
+    "Belgium": 1,
+    "Finland": 1,
+    "Spain": 1,
+    "Japan": 1,
+    "Iran": 1,
+    "Argentina": 1,
+    "Denmark": 1
+  },
+  "current_country_mentions_counts": {
+    "United States": 5,
+    "Italy": 3,
+    "United Kingdom": 3,
+    "Finland": 1,
+    "Germany": 1,
+    "Japan": 1,
+    "Ireland": 1,
+    "Chile": 1,
+    "Denmark": 1
+  },
+  "moved_origin_to_current_n": 6,
+  "moved_origin_to_current_pct": 40.0,
+  "dual_nationality_n": 2,
+  "empty_nationalities_n": 9,
+  "phd_year_min": 1981,
+  "phd_year_median": 2006.0,
+  "phd_year_max": 2012,
+  "authors_with_sector_switches_n": 8,
+  "authors_with_postdocs_n": 10
+}

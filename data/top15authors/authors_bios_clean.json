@@ -1,0 +1,2166 @@
+[
+  {
+    "query_name": "Bruno Lepri",
+    "canonical_name": "Bruno Lepri",
+    "name_variants": [
+      "B. Lepri",
+      "Bruno Lepri"
+    ],
+    "identifiers": {
+      "orcid": "0000-0003-1275-2333",
+      "scholar_or_openalex_url": "https://scholar.google.com/citations?user=JfcopG0AAAAJ",
+      "primary_profile_url": "https://magazine.fbk.eu/en/spotlight/bruno-lepri/"
+    },
+    "origin_and_nationality": {
+      "birthplace_city_country": null,
+      "origin_country": "Italy",
+      "nationalities": [],
+      "mobility_notes": "Completed secondary and university education in Italy (University of Bologna, University of Trento), spent 2010-2013 in the United States as a Marie Curie Cofund postdoctoral fellow at the MIT Media Lab, and returned to Italy in 2014 to lead the Mobile and Social Computing (MobS) Lab at Fondazione Bruno Kessler in Trento."
+    },
+    "education": [
+      {
+        "level": "other",
+        "degree_title": "Laurea Vecchio Ordinamento",
+        "discipline_or_field": "Philosophy",
+        "secondary_field": null,
+        "institution": "University of Bologna",
+        "country": "Italy",
+        "year": 2005,
+        "advisors": []
+      },
+      {
+        "level": "phd",
+        "degree_title": "PhD",
+        "discipline_or_field": "Computer Science",
+        "secondary_field": "Artificial Intelligence",
+        "institution": "University of Trento",
+        "country": "Italy",
+        "year": 2009,
+        "advisors": []
+      }
+    ],
+    "current_position": {
+      "title": "Senior Researcher and Head of Mobile and Social Computing (MobS) Lab; Chief Scientific Officer (Ipazia S.p.A.)",
+      "department_or_lab": "Mobile and Social Computing (MobS) Lab, Center for Augmented Intelligence",
+      "institution": "Fondazione Bruno Kessler (FBK)",
+      "city": "Trento",
+      "country": "Italy",
+      "sector": "joint",
+      "start_year": 2014
+    },
+    "career_trajectory": {
+      "notable_past_affiliations": [
+        "Fondazione Bruno Kessler (FBK), Junior Researcher (2008-2010)",
+        "MIT Media Lab, Human Dynamics Group, Marie Curie Cofund Postdoctoral Fellow (2010-2013)",
+        "Profilio, Co-Founder (2017-2024)",
+        "Data-Pop Alliance, Senior Research Affiliate / Senior Scientific Advisor (2018-present)",
+        "ManpowerGroup Italia, Chief AI Scientist (2019-2022)",
+        "Ipazia S.p.A., Chief Scientific Officer (2022-present)",
+        "National Tourism Observatory (Italy), Member of Scientific Committee (2024-present)"
+      ],
+      "sector_switches": [
+        "Research foundation / academia (FBK, MIT Media Lab) to concurrent industry and startup leadership (co-founded Profilio in 2017; Chief AI Scientist at ManpowerGroup Italia 2019-2022; Chief Scientific Officer at Ipazia S.p.A. 2022-present) while continuing to lead the MobS Lab at FBK"
+      ],
+      "postdoc_institutions": [
+        "Massachusetts Institute of Technology (MIT Media Lab)"
+      ]
+    },
+    "research_profile": {
+      "primary_disciplines": [
+        "Computational Social Science",
+        "Computer Science",
+        "Machine Learning",
+        "Network Science",
+        "Ubiquitous Computing"
+      ],
+      "research_topics": [
+        "Human mobility and urban computing",
+        "Computational models of human behavior",
+        "Personality computing and computational psychology",
+        "Cooperative AI and generative social agents",
+        "Algorithmic fairness, explainable AI (XAI), and AI ethics",
+        "Personal data sharing models and AI for social good",
+        "Data-driven epidemiology and urban safety"
+      ],
+      "methods": [
+        "Machine learning and deep learning",
+        "Graph neural networks and temporal network analysis",
+        "Mobile phone and digital trace data analysis",
+        "Large language models and generative agents",
+        "Multimodal behavioral sensing"
+      ],
+      "notable_awards_or_roles": [
+        "Marie Curie Cofund Postdoctoral Fellowship (2010)",
+        "Best Paper Award, ACM UbiComp (2014)",
+        "James Chen Annual Award for Best UMUAI Paper (2016)",
+        "10-Year Impact Award, MUM (2021)",
+        "ELLIS Fellow and Unit Director, ELLIS Unit Trento",
+        "Head of Mobile and Social Computing (MobS) Lab, Fondazione Bruno Kessler",
+        "Chief Scientific Officer, Ipazia S.p.A."
+      ]
+    },
+    "verification": {
+      "confidence": "high",
+      "source_urls": [
+        "https://www.ministeroturismo.gov.it/wp-content/uploads/2026/10/Lepri-CV.pdf",
+        "https://magazine.fbk.eu/en/spotlight/bruno-lepri/",
+        "https://orcid.org/0000-0003-1275-2333",
+        "https://scholar.google.com/citations?user=JfcopG0AAAAJ",
+        "https://openreview.net/profile?id=~Bruno_Lepri1",
+        "https://ellis.eu/person/bruno-lepri",
+        "https://ellisalicante.org/people/brunolepri/",
+        "https://dblp.org/pid/99/6489"
+      ],
+      "notes": "Pre-PhD degree is an Italian Laurea Vecchio Ordinamento in Philosophy (1999-2005, University of Bologna), a single-cycle pre-Bologna degree combining undergraduate and master's-level study without separate Bachelor's and Master's degrees. Exact birthplace and formal citizenship are not explicitly listed in the retrieved public profiles, though secondary and university education were completed in Italy; PhD advisor name was not explicitly verified in primary sources."
+    },
+    "csv_row": {
+      "query_name": "Bruno Lepri",
+      "canonical_name": "Bruno Lepri",
+      "origin_country": "Italy",
+      "nationalities": "",
+      "undergrad_field": "Philosophy (Laurea Vecchio Ordinamento)",
+      "undergrad_institution": "University of Bologna",
+      "masters_field": "",
+      "masters_institution": "",
+      "phd_field": "Computer Science; Artificial Intelligence",
+      "phd_institution": "University of Trento",
+      "phd_year": "2009",
+      "current_title": "Senior Researcher and Head of Mobile and Social Computing (MobS) Lab; Chief Scientific Officer (Ipazia S.p.A.)",
+      "current_institution": "Fondazione Bruno Kessler (FBK)",
+      "current_country": "Italy",
+      "current_sector": "joint",
+      "primary_disciplines": "Computational Social Science; Computer Science; Machine Learning; Network Science; Ubiquitous Computing",
+      "confidence": "high",
+      "source_urls": "https://www.ministeroturismo.gov.it/wp-content/uploads/2026/10/Lepri-CV.pdf; https://magazine.fbk.eu/en/spotlight/bruno-lepri/; https://orcid.org/0000-0003-1275-2333; https://scholar.google.com/citations?user=JfcopG0AAAAJ; https://openreview.net/profile?id=~Bruno_Lepri1; https://ellis.eu/person/bruno-lepri; https://ellisalicante.org/people/brunolepri/; https://dblp.org/pid/99/6489"
+    }
+  },
+  {
+    "query_name": "Emilio Ferrara",
+    "canonical_name": "Emilio Ferrara",
+    "name_variants": [
+      "E. Ferrara",
+      "Emilio Ferrara"
+    ],
+    "identifiers": {
+      "orcid": "0000-0002-1942-2831",
+      "scholar_or_openalex_url": "https://scholar.google.com/citations?user=0r7Syh0AAAAJ",
+      "primary_profile_url": "https://viterbi.usc.edu/directory/faculty/Ferrara/Emilio"
+    },
+    "origin_and_nationality": {
+      "birthplace_city_country": null,
+      "origin_country": "Italy",
+      "nationalities": [],
+      "mobility_notes": "Completed undergraduate, master's, and doctoral studies in Italy at the University of Messina (2003-2011), with visiting doctoral stays at TU Wien (Austria) and Royal Holloway, University of London (UK). Moved to the United States in 2011 for a postdoctoral fellowship and Research Assistant Professor position at Indiana University Bloomington, joined the University of Southern California (USC) in Los Angeles in 2015, and added a visiting Research Scientist role at Google DeepMind in 2026."
+    },
+    "education": [
+      {
+        "level": "undergraduate",
+        "degree_title": "BSc",
+        "discipline_or_field": "Computer Science",
+        "secondary_field": null,
+        "institution": "University of Messina",
+        "country": "Italy",
+        "year": 2006,
+        "advisors": []
+      },
+      {
+        "level": "masters",
+        "degree_title": "MSc",
+        "discipline_or_field": "Computer Science",
+        "secondary_field": null,
+        "institution": "University of Messina",
+        "country": "Italy",
+        "year": 2008,
+        "advisors": []
+      },
+      {
+        "level": "phd",
+        "degree_title": "PhD",
+        "discipline_or_field": "Machine Learning",
+        "secondary_field": "Computer Science",
+        "institution": "University of Messina",
+        "country": "Italy",
+        "year": 2011,
+        "advisors": [
+          "Giacomo Fiumara",
+          "Alessandro Provetti"
+        ]
+      }
+    ],
+    "current_position": {
+      "title": "Professor of Computer Science and Communication; Associate Chair, Ph.D. Program and Research Faculty Affairs; Research Scientist (Visiting), Google DeepMind",
+      "department_or_lab": "Thomas Lord Department of Computer Science; USC Annenberg School for Communication and Journalism; Information Sciences Institute (ISI); HUMANS Lab",
+      "institution": "University of Southern California (USC)",
+      "city": "Los Angeles",
+      "country": "United States",
+      "sector": "joint",
+      "start_year": 2015
+    },
+    "career_trajectory": {
+      "notable_past_affiliations": [
+        "TU Wien (Technical University of Vienna), Visiting PhD Researcher (2009-2012)",
+        "Royal Holloway, University of London, Visiting PhD Researcher (2009-2012)",
+        "Indiana University Bloomington, Network Science Institute, Postdoctoral Fellow (2011-2012)",
+        "Indiana University Bloomington, School of Informatics and Computing, Research Assistant Professor (2012-2015)",
+        "University of Southern California (USC) & Information Sciences Institute (ISI), Faculty & Principal Investigator (2015-present; Full Professor since 2022)",
+        "Google DeepMind, Research Scientist (Visiting) (2026-present)"
+      ],
+      "sector_switches": [
+        "Academia (Indiana University, USC) to joint academia-industry affiliation as Visiting Research Scientist at Google DeepMind (2026-present)"
+      ],
+      "postdoc_institutions": [
+        "Indiana University Bloomington"
+      ]
+    },
+    "research_profile": {
+      "primary_disciplines": [
+        "Computational Social Science",
+        "Computer Science",
+        "Machine Learning",
+        "Network Science",
+        "Social Computing",
+        "Communication"
+      ],
+      "research_topics": [
+        "Social bots and coordinated inauthentic behavior",
+        "Misinformation, disinformation, and political manipulation",
+        "AI safety, algorithmic fairness, and generative AI bias",
+        "Human-centered AI and human-machine societies",
+        "Information diffusion and emotional contagion in social networks"
+      ],
+      "methods": [
+        "Machine learning and deep learning",
+        "Network science and graph analysis",
+        "Social media and digital trace data mining",
+        "Large language model auditing and red-teaming",
+        "Natural language processing"
+      ],
+      "notable_awards_or_roles": [
+        "IBM Watson Big Data Influencer (2015)",
+        "DARPA Young Faculty Award (2016)",
+        "Complex Systems Society Junior Scientific Award (2016)",
+        "DARPA Director's Fellowship (2018)",
+        "Viterbi Junior Faculty Research Award (2019)",
+        "Research.com Rising Stars of Science (2022)",
+        "AAAI Fellow (2025)",
+        "Viterbi Use-Inspired Faculty Research Award (2026)",
+        "Director, HUMANS Lab (USC)"
+      ]
+    },
+    "verification": {
+      "confidence": "high",
+      "source_urls": [
+        "https://viterbi.usc.edu/directory/faculty/Ferrara/Emilio",
+        "https://annenberg.usc.edu/faculty/emilio-ferrara",
+        "https://www.isi.edu/directory/emilio-ferrara/",
+        "https://www.emilio.ferrara.name/",
+        "https://orcid.org/0000-0002-1942-2831",
+        "https://scholar.google.com/citations?user=0r7Syh0AAAAJ&hl=en",
+        "https://peerj.com/emilio/",
+        "https://en.wikipedia.org/wiki/Emilio_Ferrara",
+        "https://www.alphaxiv.org/zh/@emilio-ferrara"
+      ],
+      "notes": "USC Viterbi lists his PhD field as Machine Learning (2011, University of Messina), while Wikipedia lists Computer Science. Exact birthplace city and formal citizenship are not explicitly stated in retrieved official university profiles, though all higher education degrees were completed in Italy. Joined USC in 2015 (promoted to Full Professor in 2022) and added a visiting Research Scientist affiliation at Google DeepMind in 2026."
+    },
+    "csv_row": {
+      "query_name": "Emilio Ferrara",
+      "canonical_name": "Emilio Ferrara",
+      "origin_country": "Italy",
+      "nationalities": "",
+      "undergrad_field": "Computer Science",
+      "undergrad_institution": "University of Messina",
+      "masters_field": "Computer Science",
+      "masters_institution": "University of Messina",
+      "phd_field": "Machine Learning; Computer Science",
+      "phd_institution": "University of Messina",
+      "phd_year": "2011",
+      "current_title": "Professor of Computer Science and Communication; Associate Chair, Ph.D. Program and Research Faculty Affairs; Research Scientist (Visiting), Google DeepMind",
+      "current_institution": "University of Southern California (USC)",
+      "current_country": "United States",
+      "current_sector": "joint",
+      "primary_disciplines": "Computational Social Science; Computer Science; Machine Learning; Network Science; Social Computing; Communication",
+      "confidence": "high",
+      "source_urls": "https://viterbi.usc.edu/directory/faculty/Ferrara/Emilio; https://annenberg.usc.edu/faculty/emilio-ferrara; https://www.isi.edu/directory/emilio-ferrara/; https://www.emilio.ferrara.name/; https://orcid.org/0000-0002-1942-2831; https://scholar.google.com/citations?user=0r7Syh0AAAAJ&hl=en; https://peerj.com/emilio/; https://en.wikipedia.org/wiki/Emilio_Ferrara; https://www.alphaxiv.org/zh/@emilio-ferrara"
+    }
+  },
+  {
+    "query_name": "Alex Pentland",
+    "canonical_name": "Alex Paul Pentland",
+    "name_variants": [
+      "Alex Pentland",
+      "Alex 'Sandy' Pentland",
+      "Alex P. Pentland",
+      "A. P. Pentland",
+      "Sandy Pentland"
+    ],
+    "identifiers": {
+      "orcid": "0000-0002-8053-9983",
+      "scholar_or_openalex_url": "https://scholar.google.com/citations?user=P4nfoKYAAAAJ",
+      "primary_profile_url": "https://www.media.mit.edu/people/sandy/overview/"
+    },
+    "origin_and_nationality": {
+      "birthplace_city_country": "Ann Arbor, Michigan, United States",
+      "origin_country": "United States",
+      "nationalities": [
+        "United States"
+      ],
+      "mobility_notes": "Born and educated in the United States (University of Michigan, MIT). Worked in California at SRI International and Stanford University (1982-1987) before joining the MIT faculty in Cambridge, Massachusetts in 1986/1987, later co-founding Media Lab Asia in India and adding a Stanford HAI Fellow appointment in California while maintaining his Toshiba Chair at MIT."
+    },
+    "education": [
+      {
+        "level": "undergraduate",
+        "degree_title": "BGS",
+        "discipline_or_field": "Mathematics",
+        "secondary_field": "Statistics",
+        "institution": "University of Michigan",
+        "country": "United States",
+        "year": 1976,
+        "advisors": []
+      },
+      {
+        "level": "phd",
+        "degree_title": "PhD",
+        "discipline_or_field": "Artificial Intelligence",
+        "secondary_field": "Psychology",
+        "institution": "Massachusetts Institute of Technology (MIT)",
+        "country": "United States",
+        "year": 1982,
+        "advisors": [
+          "Whitman Richards"
+        ]
+      }
+    ],
+    "current_position": {
+      "title": "HAI Fellow (Stanford University); Toshiba Professor of Media Arts and Sciences (MIT)",
+      "department_or_lab": "Stanford Institute for Human-Centered Artificial Intelligence (HAI); MIT Media Lab / MIT Connection Science",
+      "institution": "Stanford University; Massachusetts Institute of Technology (MIT)",
+      "city": "Stanford / Cambridge",
+      "country": "United States",
+      "sector": "academia",
+      "start_year": 1987
+    },
+    "career_trajectory": {
+      "notable_past_affiliations": [
+        "SRI International, AI Center, Senior Computer Scientist (1982-1987)",
+        "Stanford University, Department of Computer Science, Industrial Lecturer (1983-1987)",
+        "Massachusetts Institute of Technology (MIT), Associate Professor of Media Arts and Sciences and Civil and Environmental Engineering (1987-1995)",
+        "Massachusetts Institute of Technology (MIT), Toshiba Professor of Media Arts and Sciences; Professor in MIT Sloan School of Management and School of Engineering (1995-present)",
+        "MIT Media Lab, Academic Head, Program in Media Arts and Sciences (1996-2001)",
+        "Media Lab Asia (India), Co-Founder and Co-Director",
+        "World Economic Forum Global Council (2007-present)",
+        "UN Secretary-General's Data Advisory Board / UN Global Partnership for Sustainable Development Data (2013-present)",
+        "Stanford Institute for Human-Centered Artificial Intelligence (HAI), HAI Fellow"
+      ],
+      "sector_switches": [
+        "Industry research (SRI International, 1982-1987) combined with lecturing at Stanford (1983-1987), transitioning to full-time academia at MIT (1987-present) alongside extensive policy advisory roles (UN, WEF, OECD) and serial entrepreneurship (co-founder/advisor of ventures including Ginger.io, Cogito, Wise Systems, Akoya, and Dimagi)"
+      ],
+      "postdoc_institutions": []
+    },
+    "research_profile": {
+      "primary_disciplines": [
+        "Computational Social Science",
+        "Computer Science",
+        "Artificial Intelligence",
+        "Network Science",
+        "Computer Vision",
+        "Wearable Computing"
+      ],
+      "research_topics": [
+        "Social physics and human dynamics",
+        "Collective intelligence and deliberative democracy",
+        "Data privacy, decentralized data governance, and AI governance",
+        "Human-AI coevolution and loyal AI agents",
+        "Wearable computing and honest signals",
+        "Computer vision, face recognition (eigenfaces), and human body tracking"
+      ],
+      "methods": [
+        "Reality mining and mobile/wearable sensor networks",
+        "Network and complexity science modeling",
+        "Machine learning and probabilistic computer vision",
+        "Large-scale behavioral and digital trace data analysis",
+        "Living labs and field experiments"
+      ],
+      "notable_awards_or_roles": [
+        "Most Influential Paper of Decade Award, International Association for Pattern Recognition (2000)",
+        "40th Anniversary of the Internet Grand Challenge Winner (2010)",
+        "McKinsey Award, Harvard Business Review (2013)",
+        "Member, U.S. National Academy of Engineering (2015)",
+        "Brandeis Patient Privacy Award (2015)",
+        "Lifetime Achievement Award, AI for Better World, MIT Alumni Association (2020)",
+        "America at 250: AI Pioneers Award, Boston Global Forum (2026)",
+        "Founder, MIT Connection Science and Human Dynamics Lab"
+      ]
+    },
+    "verification": {
+      "confidence": "high",
+      "source_urls": [
+        "https://www.media.mit.edu/people/sandy/overview/",
+        "https://profiles.stanford.edu/alex-pentland",
+        "https://scholar.google.com/citations?user=P4nfoKYAAAAJ&hl=en",
+        "https://dblp.org/pid/p/AlexPentland",
+        "https://www.scribd.com/document/487701940/Pentland-CV-2017",
+        "https://bostonglobalforum.org/america250/profiles/alex_pentland_special_profile.pdf",
+        "https://en.wikipedia.org/wiki/Alex_Pentland"
+      ],
+      "notes": "CV confirms direct progression from B.G.S. in Mathematics and Statistics (University of Michigan, 1976) to Ph.D. in AI and Psychology (MIT, 1982, advisor Whitman Richards) with no separate Master's degree or postdoctoral appointment listed. Holds dual current academic appointments as HAI Fellow at Stanford University and Toshiba Professor at MIT (faculty member at MIT since 1986/1987, Toshiba Chair since 1995)."
+    },
+    "csv_row": {
+      "query_name": "Alex Pentland",
+      "canonical_name": "Alex Paul Pentland",
+      "origin_country": "United States",
+      "nationalities": "United States",
+      "undergrad_field": "Mathematics; Statistics",
+      "undergrad_institution": "University of Michigan",
+      "masters_field": "",
+      "masters_institution": "",
+      "phd_field": "Artificial Intelligence; Psychology",
+      "phd_institution": "Massachusetts Institute of Technology (MIT)",
+      "phd_year": "1982",
+      "current_title": "HAI Fellow (Stanford University); Toshiba Professor of Media Arts and Sciences (MIT)",
+      "current_institution": "Stanford University; Massachusetts Institute of Technology (MIT)",
+      "current_country": "United States",
+      "current_sector": "academia",
+      "primary_disciplines": "Computational Social Science; Computer Science; Artificial Intelligence; Network Science; Computer Vision; Wearable Computing",
+      "confidence": "high",
+      "source_urls": "https://www.media.mit.edu/people/sandy/overview/; https://profiles.stanford.edu/alex-pentland; https://scholar.google.com/citations?user=P4nfoKYAAAAJ&hl=en; https://dblp.org/pid/p/AlexPentland; https://www.scribd.com/document/487701940/Pentland-CV-2017; https://bostonglobalforum.org/america250/profiles/alex_pentland_special_profile.pdf; https://en.wikipedia.org/wiki/Alex_Pentland"
+    }
+  },
+  {
+    "query_name": "Daniele Quercia",
+    "canonical_name": "Daniele Quercia",
+    "name_variants": [
+      "D. Quercia",
+      "Daniele Quercia"
+    ],
+    "identifiers": {
+      "orcid": "0000-0001-9461-5804",
+      "scholar_or_openalex_url": "https://scholar.google.com/citations?user=nPyDLd0AAAAJ",
+      "primary_profile_url": "https://www.polito.it/en/staff?p=daniele.quercia"
+    },
+    "origin_and_nationality": {
+      "birthplace_city_country": null,
+      "origin_country": "Italy",
+      "nationalities": [],
+      "mobility_notes": "Completed his university degree in Computer Engineering at Politecnico di Torino in Italy (1997-2003), interned at NII in Tokyo, Japan (2004-2005), earned his PhD at University College London in the United Kingdom (2005-2009), completed a postdoctoral fellowship at MIT in the United States (2009-2010), and subsequently held research and faculty roles in the UK (University of Cambridge, Nokia Bell Labs Cambridge, King's College London), Spain (Yahoo! Labs), and Italy (Politecnico di Torino)."
+    },
+    "education": [
+      {
+        "level": "masters",
+        "degree_title": "MSc",
+        "discipline_or_field": "Computer Engineering",
+        "secondary_field": null,
+        "institution": "Politecnico di Torino",
+        "country": "Italy",
+        "year": 2003,
+        "advisors": []
+      },
+      {
+        "level": "other",
+        "degree_title": "MBA Technology Electives / MBA Technology Fellow",
+        "discipline_or_field": "Business Administration",
+        "secondary_field": "Technology",
+        "institution": "London Business School",
+        "country": "United Kingdom",
+        "year": 2009,
+        "advisors": []
+      },
+      {
+        "level": "phd",
+        "degree_title": "PhD",
+        "discipline_or_field": "Computer Science",
+        "secondary_field": null,
+        "institution": "University College London (UCL)",
+        "country": "United Kingdom",
+        "year": 2009,
+        "advisors": []
+      }
+    ],
+    "current_position": {
+      "title": "Full Professor (Politecnico di Torino); Director of Responsible AI (Nokia Bell Labs Cambridge)",
+      "department_or_lab": "Department of Control and Computer Engineering (DAUIN) / MINDS Group; Responsible AI, Nokia Bell Labs",
+      "institution": "Politecnico di Torino; Nokia Bell Labs Cambridge",
+      "city": "Turin / Cambridge",
+      "country": "Italy; United Kingdom",
+      "sector": "joint",
+      "start_year": 2024
+    },
+    "career_trajectory": {
+      "notable_past_affiliations": [
+        "National Institute of Informatics (NII), Tokyo, Intern (2004-2005)",
+        "Microsoft Research Cambridge, PhD Scholar (2005-2009)",
+        "Massachusetts Institute of Technology (MIT), Postdoctoral Associate in Urban Informatics (2009-2010)",
+        "University of Cambridge, Horizon Senior Researcher (2010-2012)",
+        "Yahoo! Labs, Research Scientist",
+        "Nokia Bell Labs Cambridge, Department Head, Social Dynamics (2015-2024)",
+        "GoodCityLife.org, Co-Founder (2015-present)",
+        "King's College London, Professor in Urban Informatics (2018-present)",
+        "Nokia Bell Labs Cambridge, Director of Responsible AI (2024-present)",
+        "Politecnico di Torino, Full Professor, Department of Control and Computer Engineering (DAUIN)"
+      ],
+      "sector_switches": [
+        "Academia (MIT, University of Cambridge) to industry research (Yahoo! Labs, Nokia Bell Labs Cambridge), maintaining joint academic-industry appointments with King's College London (from 2018) and Politecnico di Torino"
+      ],
+      "postdoc_institutions": [
+        "Massachusetts Institute of Technology (MIT)"
+      ]
+    },
+    "research_profile": {
+      "primary_disciplines": [
+        "Computational Social Science",
+        "Urban Computing",
+        "Computer Science",
+        "Human-Computer Interaction",
+        "Responsible AI"
+      ],
+      "research_topics": [
+        "Urban informatics, sensory mapping (happy maps, smelly maps, chatty maps), and urban health",
+        "Responsible AI, AI impact assessment, and algorithmic fairness",
+        "Human-AI interaction and future of work",
+        "Social media, personality computing, and community well-being",
+        "Mobile and wearable sensing"
+      ],
+      "methods": [
+        "Urban and digital trace data mining",
+        "Machine learning and graph neural networks",
+        "Crowdsourcing and human-centered evaluation",
+        "Social network analysis",
+        "Natural language processing and multimodal sensing"
+      ],
+      "notable_awards_or_roles": [
+        "Microsoft Research PhD Scholarship (2005-2009)",
+        "Nominee, BCS Best British PhD Dissertation in Computer Science",
+        "Fortune Magazine Data All-Star (2014)",
+        "TED Speaker ('Happy Maps')",
+        "General Chair, AAAI ICWSM (2015)",
+        "Co-Founder, GoodCityLife.org"
+      ]
+    },
+    "verification": {
+      "confidence": "high",
+      "source_urls": [
+        "https://www.polito.it/en/staff?p=daniele.quercia",
+        "https://minds.polito.it/people/daniele-quercia/",
+        "https://www.nokia.com/people/daniele-quercia/",
+        "https://www.kcl.ac.uk/people/daniele-quercia",
+        "https://www.cambridge.org/core/books/operationalizing-responsible-ai/operationalizing-responsible-ai/3DB071F7DA14348CF08839FDF388ACFF",
+        "https://scholar.google.com/citations?user=nPyDLd0AAAAJ&hl=en",
+        "https://dblp.org/pid/04/1995",
+        "https://www.wikidata.org/wiki/Q23768726",
+        "https://www.alphaxiv.org/@daniele-quercia"
+      ],
+      "notes": "His 1997-2003 degree at Politecnico di Torino is listed as Master of Science in Computer Engineering (a 5-year single-cycle Italian engineering degree with no separate Bachelor's listed). Exact birthplace and formal citizenship are not explicitly stated in retrieved official profiles. Cambridge University Press (December 2026) and Politecnico di Torino confirm his current joint roles as Director of Responsible AI at Nokia Bell Labs Cambridge (since 2024) and Full Professor at Politecnico di Torino; King's College London also maintains his profile as Professor in Urban Informatics. PhD advisor names were not explicitly confirmed in primary biographical sources."
+    },
+    "csv_row": {
+      "query_name": "Daniele Quercia",
+      "canonical_name": "Daniele Quercia",
+      "origin_country": "Italy",
+      "nationalities": "",
+      "undergrad_field": "",
+      "undergrad_institution": "",
+      "masters_field": "Computer Engineering",
+      "masters_institution": "Politecnico di Torino",
+      "phd_field": "Computer Science",
+      "phd_institution": "University College London (UCL)",
+      "phd_year": "2009",
+      "current_title": "Full Professor (Politecnico di Torino); Director of Responsible AI (Nokia Bell Labs Cambridge)",
+      "current_institution": "Politecnico di Torino; Nokia Bell Labs Cambridge",
+      "current_country": "Italy; United Kingdom",
+      "current_sector": "joint",
+      "primary_disciplines": "Computational Social Science; Urban Computing; Computer Science; Human-Computer Interaction; Responsible AI",
+      "confidence": "high",
+      "source_urls": "https://www.polito.it/en/staff?p=daniele.quercia; https://minds.polito.it/people/daniele-quercia/; https://www.nokia.com/people/daniele-quercia/; https://www.kcl.ac.uk/people/daniele-quercia; https://www.cambridge.org/core/books/operationalizing-responsible-ai/operationalizing-responsible-ai/3DB071F7DA14348CF08839FDF388ACFF; https://scholar.google.com/citations?user=nPyDLd0AAAAJ&hl=en; https://dblp.org/pid/04/1995; https://www.wikidata.org/wiki/Q23768726; https://www.alphaxiv.org/@daniele-quercia"
+    }
+  },
+  {
+    "query_name": "Renaud Lambiotte",
+    "canonical_name": "Renaud Lambiotte",
+    "name_variants": [
+      "R. Lambiotte",
+      "Renaud Lambiotte"
+    ],
+    "identifiers": {
+      "orcid": "0000-0002-0583-4595",
+      "scholar_or_openalex_url": "https://scholar.google.com/citations?user=lftXi28AAAAJ&hl=en",
+      "primary_profile_url": "https://www.maths.ox.ac.uk/people/renaud.lambiotte"
+    },
+    "origin_and_nationality": {
+      "birthplace_city_country": "Namur, Belgium",
+      "origin_country": "Belgium",
+      "nationalities": [],
+      "mobility_notes": "Born in Namur, Belgium, and educated in Physics at the Université libre de Bruxelles (ULB). Completed postdoctoral appointments in France (ENS Lyon), Belgium (Université de Liège, UCLouvain), and the United Kingdom (Imperial College London), returned to Belgium as Professor of Mathematics at the University of Namur, and moved to the United Kingdom in 2017 to join the Mathematical Institute at the University of Oxford."
+    },
+    "education": [
+      {
+        "level": "masters",
+        "degree_title": "MS",
+        "discipline_or_field": "Physics",
+        "secondary_field": null,
+        "institution": "Université libre de Bruxelles",
+        "country": "Belgium",
+        "year": null,
+        "advisors": []
+      },
+      {
+        "level": "phd",
+        "degree_title": "PhD",
+        "discipline_or_field": "Physics",
+        "secondary_field": null,
+        "institution": "Université libre de Bruxelles",
+        "country": "Belgium",
+        "year": 2004,
+        "advisors": [
+          "Leon Brenig"
+        ]
+      }
+    ],
+    "current_position": {
+      "title": "Professor of Networks and Nonlinear Systems; Fellow and Tutor in Mathematics (Somerville College); Professorial Research Fellow (INET Oxford)",
+      "department_or_lab": "Mathematical Institute (Oxford Centre for Industrial and Applied Mathematics); Somerville College; Institute for New Economic Thinking (INET)",
+      "institution": "University of Oxford",
+      "city": "Oxford",
+      "country": "United Kingdom",
+      "sector": "academia",
+      "start_year": 2017
+    },
+    "career_trajectory": {
+      "notable_past_affiliations": [
+        "École Normale Supérieure de Lyon (ENS Lyon), Postdoctoral Researcher",
+        "Université de Liège, Postdoctoral Researcher",
+        "Université catholique de Louvain (UCLouvain), Research Associate (2007-2009)",
+        "Imperial College London, Research Associate (2009-2011)",
+        "University of Namur, Department of Mathematics and Namur Institute for Complex Systems (naXys), Professor",
+        "L'Arbre de Diane Editions, Co-Founder"
+      ],
+      "sector_switches": [],
+      "postdoc_institutions": [
+        "École Normale Supérieure de Lyon (ENS Lyon)",
+        "Université de Liège",
+        "Université catholique de Louvain (UCLouvain)",
+        "Imperial College London"
+      ]
+    },
+    "research_profile": {
+      "primary_disciplines": [
+        "Network Science",
+        "Applied Mathematics",
+        "Statistical Physics",
+        "Complex Systems",
+        "Computational Social Science"
+      ],
+      "research_topics": [
+        "Community detection and modularity (co-author of the Louvain method)",
+        "Higher-order networks, multiplex networks, hypergraphs, and temporal networks",
+        "Random walks, Markov processes, and non-Markovian dynamics on networks",
+        "Social networks, online debates, and human mobility",
+        "Brain networks and connectomics",
+        "Economic networks and labor market dynamics"
+      ],
+      "methods": [
+        "Graph theory and modularity optimization",
+        "Stochastic processes and Markov chain modeling",
+        "Temporal and higher-order network analysis",
+        "Statistical physics and nonlinear dynamical systems",
+        "Data mining and agent-based modeling"
+      ],
+      "notable_awards_or_roles": [
+        "Prix Wernaers (2013, 2016, 2020)",
+        "Prix Verdickt-Rijdams, Académie royale de langue et de littérature françaises de Belgique (2015/2016)",
+        "Associate Editor, Science Advances (2020-present)",
+        "Editor, Advances in Complex Systems and European Physical Journal B",
+        "Fellow of the Network Science Society (2025)",
+        "Co-Founder, L'Arbre de Diane Editions"
+      ]
+    },
+    "verification": {
+      "confidence": "high",
+      "source_urls": [
+        "https://www.maths.ox.ac.uk/people/renaud.lambiotte",
+        "https://www.inet.ox.ac.uk/people/renaud-lambiotte",
+        "https://orcid.org/0000-0002-0583-4595",
+        "https://scholar.google.com/citations?user=lftXi28AAAAJ&hl=en",
+        "https://www.some.ox.ac.uk/study-here/undergraduate/meet-the-tutors/",
+        "https://csh.ac.at/renaud-lambiotte/",
+        "https://www.alphaxiv.org/@renaud-lambiotte",
+        "https://jianxu.net/en/files/Tutorial_HigherOrder.pdf",
+        "https://en.wikipedia.org/wiki/Renaud_Lambiotte"
+      ],
+      "notes": "Education records confirm MS and PhD in Physics from Université libre de Bruxelles (PhD completed in 2004 under Leon Brenig); exact graduation year for the MS and any separate undergraduate degree title were not explicitly verified in retrieved sources. Formal citizenship is not explicitly stated in official university profiles, though birthplace is verified as Namur, Belgium. Joined the University of Oxford in 2017."
+    },
+    "csv_row": {
+      "query_name": "Renaud Lambiotte",
+      "canonical_name": "Renaud Lambiotte",
+      "origin_country": "Belgium",
+      "nationalities": "",
+      "undergrad_field": "",
+      "undergrad_institution": "",
+      "masters_field": "Physics",
+      "masters_institution": "Université libre de Bruxelles",
+      "phd_field": "Physics",
+      "phd_institution": "Université libre de Bruxelles",
+      "phd_year": "2004",
+      "current_title": "Professor of Networks and Nonlinear Systems; Fellow and Tutor in Mathematics (Somerville College); Professorial Research Fellow (INET Oxford)",
+      "current_institution": "University of Oxford",
+      "current_country": "United Kingdom",
+      "current_sector": "academia",
+      "primary_disciplines": "Network Science; Applied Mathematics; Statistical Physics; Complex Systems; Computational Social Science",
+      "confidence": "high",
+      "source_urls": "https://www.maths.ox.ac.uk/people/renaud.lambiotte; https://www.inet.ox.ac.uk/people/renaud-lambiotte; https://orcid.org/0000-0002-0583-4595; https://scholar.google.com/citations?user=lftXi28AAAAJ&hl=en; https://www.some.ox.ac.uk/study-here/undergraduate/meet-the-tutors/; https://csh.ac.at/renaud-lambiotte/; https://www.alphaxiv.org/@renaud-lambiotte; https://jianxu.net/en/files/Tutorial_HigherOrder.pdf; https://en.wikipedia.org/wiki/Renaud_Lambiotte"
+    }
+  },
+  {
+    "query_name": "Filippo Menczer",
+    "canonical_name": "Filippo Menczer",
+    "name_variants": [
+      "F. Menczer",
+      "Fil Menczer",
+      "Filippo Menczer"
+    ],
+    "identifiers": {
+      "orcid": "0000-0003-4384-2876",
+      "scholar_or_openalex_url": "https://scholar.google.com/citations?user=f_kGJwkAAAAJ&hl=en",
+      "primary_profile_url": "https://luddy.iu.edu/people/menczer-filippo.html"
+    },
+    "origin_and_nationality": {
+      "birthplace_city_country": "Rome, Italy",
+      "origin_country": "Italy",
+      "nationalities": [
+        "Italy",
+        "United States"
+      ],
+      "mobility_notes": "Born in Rome, Italy, where he earned his Laurea in Physics at Sapienza University of Rome (1990) and worked as a Research Fellow at Italy's National Research Council (CNR, 1989-1991). Moved to the United States in 1991 for his PhD at UC San Diego (1991-1998), held an Assistant Professorship at the University of Iowa (1998-2003), and joined Indiana University Bloomington in 2003, while also holding visiting/fellowship appointments in Italy (ISI Foundation, Turin)."
+    },
+    "education": [
+      {
+        "level": "other",
+        "degree_title": "Laurea",
+        "discipline_or_field": "Physics",
+        "secondary_field": null,
+        "institution": "Sapienza University of Rome",
+        "country": "Italy",
+        "year": 1990,
+        "advisors": []
+      },
+      {
+        "level": "phd",
+        "degree_title": "PhD",
+        "discipline_or_field": "Computer Science",
+        "secondary_field": "Cognitive Science",
+        "institution": "University of California, San Diego",
+        "country": "United States",
+        "year": 1998,
+        "advisors": []
+      }
+    ],
+    "current_position": {
+      "title": "Luddy Distinguished Professor of Informatics and Computer Science; University Distinguished Professor; Director, Observatory on Social Media (OSoMe)",
+      "department_or_lab": "Luddy School of Informatics, Computing, and Engineering; Observatory on Social Media (OSoMe); Center for Complex Networks and Systems Research (CNetS)",
+      "institution": "Indiana University Bloomington",
+      "city": "Bloomington",
+      "country": "United States",
+      "sector": "academia",
+      "start_year": 2003
+    },
+    "career_trajectory": {
+      "notable_past_affiliations": [
+        "National Research Council (CNR), Institute of Cognitive Sciences and Technologies, Rome, Research Fellow (1989-1991)",
+        "University of Iowa, Department of Management Sciences, Assistant Professor (1998-2003)",
+        "Indiana University Bloomington, Associate Professor of Informatics and Computer Science (2003-2011)",
+        "Institute for Scientific Interchange (ISI) Foundation, Turin, Lagrange Senior Fellow (2007-2008) and Fellow (2013-2016)",
+        "Santa Fe Institute, Fellow-at-Large",
+        "Indiana University Bloomington, Professor / University Distinguished Professor / Luddy Distinguished Professor (2011-present)",
+        "Kinsey Institute, Senior Research Fellow (2013-present)"
+      ],
+      "sector_switches": [],
+      "postdoc_institutions": []
+    },
+    "research_profile": {
+      "primary_disciplines": [
+        "Computational Social Science",
+        "Network Science",
+        "Web Science",
+        "Computer Science",
+        "Informatics"
+      ],
+      "research_topics": [
+        "Online misinformation, disinformation, and fake news",
+        "Social bots, astroturfing, and coordinated information operations",
+        "Social media manipulation and algorithmic bias",
+        "Information diffusion, meme competition, and virality in social networks",
+        "Web crawlers, science of science, and decentralized social media"
+      ],
+      "methods": [
+        "Network science and graph analytics",
+        "Machine learning and bot detection systems (e.g., Botometer / Botornot)",
+        "Agent-based modeling",
+        "Large-scale social media and digital trace data mining",
+        "Computational fact-checking and LLM evaluation"
+      ],
+      "notable_awards_or_roles": [
+        "Fulbright, Rotary Foundation, and NATO Fellowships",
+        "NSF CAREER Award",
+        "General Chair, ACM Web Science Conference (WebSci 2014)",
+        "General Co-Chair, NetSci (2017)",
+        "ACM Fellow (2020)",
+        "AAAS Fellow (2024)",
+        "Director, Observatory on Social Media (OSoMe), Indiana University"
+      ]
+    },
+    "verification": {
+      "confidence": "high",
+      "source_urls": [
+        "https://luddy.iu.edu/people/menczer-filippo.html",
+        "https://orcid.org/0000-0003-4384-2876",
+        "https://scholar.google.com/citations?user=f_kGJwkAAAAJ&hl=en",
+        "https://news.iu.edu/live/profiles/21-filippo-menczer",
+        "https://cnets.indiana.edu/fil/",
+        "https://dblp.org/pid/79/3056",
+        "https://openreview.net/profile?id=~Filippo_Menczer1",
+        "https://www.alphaxiv.org/@filippo-menczer",
+        "https://en.wikipedia.org/wiki/Filippo_Menczer"
+      ],
+      "notes": "His pre-PhD degree is an Italian Laurea in Physics from Sapienza University of Rome (1990), a single-cycle pre-Bologna degree combining undergraduate and master's-level study. PhD advisor name was not explicitly verified in the retrieved primary profiles. Joined Indiana University Bloomington in 2003 (Associate Professor 2003-2011, Full Professor 2011-present, University Distinguished Professor 2020, Luddy Distinguished Professor 2021)."
+    },
+    "csv_row": {
+      "query_name": "Filippo Menczer",
+      "canonical_name": "Filippo Menczer",
+      "origin_country": "Italy",
+      "nationalities": "Italy; United States",
+      "undergrad_field": "Physics (Laurea)",
+      "undergrad_institution": "Sapienza University of Rome",
+      "masters_field": "",
+      "masters_institution": "",
+      "phd_field": "Computer Science; Cognitive Science",
+      "phd_institution": "University of California, San Diego",
+      "phd_year": "1998",
+      "current_title": "Luddy Distinguished Professor of Informatics and Computer Science; University Distinguished Professor; Director, Observatory on Social Media (OSoMe)",
+      "current_institution": "Indiana University Bloomington",
+      "current_country": "United States",
+      "current_sector": "academia",
+      "primary_disciplines": "Computational Social Science; Network Science; Web Science; Computer Science; Informatics",
+      "confidence": "high",
+      "source_urls": "https://luddy.iu.edu/people/menczer-filippo.html; https://orcid.org/0000-0003-4384-2876; https://scholar.google.com/citations?user=f_kGJwkAAAAJ&hl=en; https://news.iu.edu/live/profiles/21-filippo-menczer; https://cnets.indiana.edu/fil/; https://dblp.org/pid/79/3056; https://openreview.net/profile?id=~Filippo_Menczer1; https://www.alphaxiv.org/@filippo-menczer; https://en.wikipedia.org/wiki/Filippo_Menczer"
+    }
+  },
+  {
+    "query_name": "Kathleen M. Carley",
+    "canonical_name": "Kathleen Mary Carley",
+    "name_variants": [
+      "K. M. Carley",
+      "Kathleen Carley",
+      "Kathleen M. Carley",
+      "Kathleen Mary Carley"
+    ],
+    "identifiers": {
+      "orcid": "0000-0002-6356-0238",
+      "scholar_or_openalex_url": "https://scholar.google.com/citations?user=KeJfN-IAAAAJ&hl=en",
+      "primary_profile_url": "https://s3d.cmu.edu/people/core-faculty/carley-kathleen.html"
+    },
+    "origin_and_nationality": {
+      "birthplace_city_country": "Pueblo, Colorado, United States",
+      "origin_country": "United States",
+      "nationalities": [
+        "United States"
+      ],
+      "mobility_notes": "Born in Pueblo, Colorado, and educated in Massachusetts (MIT, Harvard University). Joined Carnegie Mellon University in Pittsburgh, Pennsylvania in 1984 as an Assistant Professor and has remained at CMU throughout her academic career, while also founding and serving as CEO of Netanomics (Carley Technologies Inc.) since 2002."
+    },
+    "education": [
+      {
+        "level": "undergraduate",
+        "degree_title": "SB",
+        "discipline_or_field": "Economics",
+        "secondary_field": null,
+        "institution": "Massachusetts Institute of Technology (MIT)",
+        "country": "United States",
+        "year": 1978,
+        "advisors": []
+      },
+      {
+        "level": "undergraduate",
+        "degree_title": "SB",
+        "discipline_or_field": "Political Science",
+        "secondary_field": null,
+        "institution": "Massachusetts Institute of Technology (MIT)",
+        "country": "United States",
+        "year": 1978,
+        "advisors": []
+      },
+      {
+        "level": "phd",
+        "degree_title": "PhD",
+        "discipline_or_field": "Sociology",
+        "secondary_field": null,
+        "institution": "Harvard University",
+        "country": "United States",
+        "year": 1984,
+        "advisors": [
+          "Harrison White"
+        ]
+      },
+      {
+        "level": "other",
+        "degree_title": "Honorary Doctorate (H.D.)",
+        "discipline_or_field": null,
+        "secondary_field": null,
+        "institution": "University of Zurich",
+        "country": "Switzerland",
+        "year": 2019,
+        "advisors": []
+      }
+    ],
+    "current_position": {
+      "title": "Professor of Computer Science; Director, Center for Informed Democracy and Social-cybersecurity (IDeaS); Director, Center for Computational Analysis of Social and Organizational Systems (CASOS); CEO, Netanomics",
+      "department_or_lab": "Software and Societal Systems Department (S3D), School of Computer Science; CASOS; IDeaS",
+      "institution": "Carnegie Mellon University",
+      "city": "Pittsburgh",
+      "country": "United States",
+      "sector": "joint",
+      "start_year": 1984
+    },
+    "career_trajectory": {
+      "notable_past_affiliations": [
+        "Carnegie Mellon University, Department of Social and Decision Sciences, Assistant Professor (1984-1990)",
+        "Carnegie Mellon University, Department of Social and Decision Sciences, Associate Professor (1990-1998)",
+        "Carnegie Mellon University, Department of Social and Decision Sciences, Full Professor (1998-2002)",
+        "Carnegie Mellon University, Institute for Software Research / Software and Societal Systems Department (S3D), Full Professor (2002-present)",
+        "Carley Technologies Inc. (Netanomics), CEO (2002-present)",
+        "National Academies of Sciences, Engineering, and Medicine / National Research Council, Panel Member (multiple panels, 1997-2019)"
+      ],
+      "sector_switches": [
+        "Academic career at Carnegie Mellon University (1984-present) combined with concurrent industry entrepreneurship as CEO of Carley Technologies Inc. / Netanomics (2002-present)"
+      ],
+      "postdoc_institutions": []
+    },
+    "research_profile": {
+      "primary_disciplines": [
+        "Computational Social Science",
+        "Network Science",
+        "Sociology",
+        "Computer Science",
+        "Organizational Theory",
+        "Social Cybersecurity"
+      ],
+      "research_topics": [
+        "Social cybersecurity, disinformation, and influence operations",
+        "Dynamic social network analysis and complex socio-technical systems",
+        "Computational organization theory and organizational design",
+        "Information diffusion, opinion formation, and social bot detection",
+        "Synthetic data generation and LLM-augmented social simulation"
+      ],
+      "methods": [
+        "Dynamic network analysis (developer of ORA)",
+        "Agent-based modeling and system dynamics simulation",
+        "Social media analytics and text mining",
+        "Machine learning and natural language processing",
+        "Influence and information operations modeling (BEND framework)"
+      ],
+      "notable_awards_or_roles": [
+        "Founding Co-Editor and Co-Editor-in-Chief, Computational and Mathematical Organization Theory",
+        "President, Mathematical Sociology Section of the American Sociological Association (1999-2000)",
+        "President, North American Association for Computational and Organizational Simulation (2003-2004)",
+        "IEEE Fellow",
+        "Honorary Doctorate, University of Zurich (2019)",
+        "Director, Center for Computational Analysis of Social and Organizational Systems (CASOS)",
+        "Director, Center for Informed Democracy and Social-cybersecurity (IDeaS)"
+      ]
+    },
+    "verification": {
+      "confidence": "high",
+      "source_urls": [
+        "https://s3d.cmu.edu/people/core-faculty/carley-kathleen.html",
+        "https://www.cmu.edu/casos-center/people/carley.html",
+        "https://www.cmu.edu/casos-center/people/kcvita2024-v6_web.pdf",
+        "https://scholar.google.com/citations?user=KeJfN-IAAAAJ&hl=en",
+        "https://openreview.net/profile?id=~Kathleen_M._Carley1",
+        "https://aclanthology.org/people/kathleen-m-carley/",
+        "https://en.wikipedia.org/wiki/Kathleen_Carley"
+      ],
+      "notes": "Completed two S.B. degrees (Economics and Political Science) at MIT in 1978 and went directly into the Ph.D. in Sociology at Harvard University (1978-1984, advisor Harrison White) without a separate Master's degree or postdoctoral appointment. Joined Carnegie Mellon University in 1984 (Full Professor since 1998; in the School of Computer Science / S3D since 2002) and holds courtesy appointments in Engineering and Public Policy, Heinz College, Electrical and Computer Engineering, and Tepper School of Business (GSIA). Also serves as CEO of Netanomics (Carley Technologies Inc.) since 2002."
+    },
+    "csv_row": {
+      "query_name": "Kathleen M. Carley",
+      "canonical_name": "Kathleen Mary Carley",
+      "origin_country": "United States",
+      "nationalities": "United States",
+      "undergrad_field": "Economics; Political Science",
+      "undergrad_institution": "Massachusetts Institute of Technology (MIT)",
+      "masters_field": "",
+      "masters_institution": "",
+      "phd_field": "Sociology",
+      "phd_institution": "Harvard University",
+      "phd_year": "1984",
+      "current_title": "Professor of Computer Science; Director, Center for Informed Democracy and Social-cybersecurity (IDeaS); Director, Center for Computational Analysis of Social and Organizational Systems (CASOS); CEO, Netanomics",
+      "current_institution": "Carnegie Mellon University",
+      "current_country": "United States",
+      "current_sector": "joint",
+      "primary_disciplines": "Computational Social Science; Network Science; Sociology; Computer Science; Organizational Theory; Social Cybersecurity",
+      "confidence": "high",
+      "source_urls": "https://s3d.cmu.edu/people/core-faculty/carley-kathleen.html; https://www.cmu.edu/casos-center/people/carley.html; https://www.cmu.edu/casos-center/people/kcvita2024-v6_web.pdf; https://scholar.google.com/citations?user=KeJfN-IAAAAJ&hl=en; https://openreview.net/profile?id=~Kathleen_M._Carley1; https://aclanthology.org/people/kathleen-m-carley/; https://en.wikipedia.org/wiki/Kathleen_Carley"
+    }
+  },
+  {
+    "query_name": "Kimmo K. Kaski",
+    "canonical_name": "Kimmo K. Kaski",
+    "name_variants": [
+      "K. Kaski",
+      "K. K. Kaski",
+      "Kimmo Kaski",
+      "Kimmo K. Kaski"
+    ],
+    "identifiers": {
+      "orcid": "0000-0002-3805-9687",
+      "scholar_or_openalex_url": "https://scholar.google.com/citations?user=Cpay6fYAAAAJ&hl=en",
+      "primary_profile_url": "https://research.aalto.fi/en/persons/kimmo-kaski/"
+    },
+    "origin_and_nationality": {
+      "birthplace_city_country": null,
+      "origin_country": "Finland",
+      "nationalities": [],
+      "mobility_notes": "Completed his Master's and Licentiate degrees in Electrical Engineering at Helsinki University of Technology in Finland (1969-1977), earned his D.Phil. in Theoretical Physics at the University of Oxford in the United Kingdom (1978-1981), conducted research in Germany (Forschungszentrum Jülich, 1982) and the United States (Temple University, 1986-1987), and held professorships in Finland at Tampere University of Technology (1987-1996) and Helsinki University of Technology / Aalto University (1996-present), alongside a long-term Supernumerary Fellow affiliation at Wolfson College, University of Oxford (since 2001)."
+    },
+    "education": [
+      {
+        "level": "masters",
+        "degree_title": "MSc",
+        "discipline_or_field": "Electrical Engineering",
+        "secondary_field": null,
+        "institution": "Helsinki University of Technology (Teknillinen korkeakoulu)",
+        "country": "Finland",
+        "year": 1973,
+        "advisors": []
+      },
+      {
+        "level": "other",
+        "degree_title": "Licentiate in Technology",
+        "discipline_or_field": "Electrical Engineering",
+        "secondary_field": null,
+        "institution": "Helsinki University of Technology (Teknillinen korkeakoulu)",
+        "country": "Finland",
+        "year": 1977,
+        "advisors": []
+      },
+      {
+        "level": "phd",
+        "degree_title": "DPhil",
+        "discipline_or_field": "Theoretical Physics",
+        "secondary_field": null,
+        "institution": "University of Oxford",
+        "country": "United Kingdom",
+        "year": 1981,
+        "advisors": []
+      }
+    ],
+    "current_position": {
+      "title": "Professor Emeritus and Senior Advisor, Computational Science",
+      "department_or_lab": "Department of Computer Science, School of Science",
+      "institution": "Aalto University",
+      "city": "Espoo",
+      "country": "Finland",
+      "sector": "academia",
+      "start_year": 1996
+    },
+    "career_trajectory": {
+      "notable_past_affiliations": [
+        "Forschungszentrum Jülich, Institute for Advanced Simulation, Researcher (1982)",
+        "University of Jyväskylä, Adjunct Professor of Physics (1984-present)",
+        "Temple University, Associate Professor of Microelectronics (1986-1987)",
+        "Tampere University of Technology, Professor of Microelectronics (1987-1996)",
+        "University of Helsinki, Research Institute for Theoretical Physics, Scientific Director (1992-1993)",
+        "Academy of Finland, Academy Professor in Computational Science (1996-2006)",
+        "Helsinki University of Technology / Aalto University, Professor of Computational Science (1996-2018; Professor Emeritus and Senior Advisor thereafter)",
+        "Helsinki University of Technology / Aalto University, Director, Centre of Excellence in Computational Complex Systems Research (2000-2011)",
+        "Wolfson College, University of Oxford, Supernumerary Professorial Fellow (2001-present)",
+        "Aalto University School of Science, Dean (2012-2013)",
+        "Finnish Academy of Science and Letters, President (2021-2023)"
+      ],
+      "sector_switches": [],
+      "postdoc_institutions": [
+        "Forschungszentrum Jülich"
+      ]
+    },
+    "research_profile": {
+      "primary_disciplines": [
+        "Computational Science",
+        "Statistical Physics",
+        "Complex Systems",
+        "Network Science",
+        "Computational Social Science",
+        "Data Science and AI"
+      ],
+      "research_topics": [
+        "Mobile communication networks, tie strength, and social network structure",
+        "Temporal networks, overlapping communities, and influence spreading",
+        "Social physics, human dynamics, residential mobility, and ethnic segregation",
+        "Econophysics, financial networks, and international trade networks",
+        "Science of science and academic collaboration networks",
+        "Medical AI, deep learning for medical imaging, and clinical NLP/LLMs"
+      ],
+      "methods": [
+        "Statistical physics and complex network modeling",
+        "Graph neural networks and temporal network analysis",
+        "Deep learning and uncertainty-aware machine learning",
+        "Large-scale mobile phone, digital trace, and population register data analysis",
+        "Agent-based and epidemic spreading simulations"
+      ],
+      "notable_awards_or_roles": [
+        "British Council Fellowship for Oxford University (1978-1981)",
+        "Fellow of the American Physical Society (APS) (1994)",
+        "Fellow of the Finnish Academy of Technical Sciences (1997)",
+        "Fellow and Chartered Physicist, Institute of Physics (IOP) (1998)",
+        "Member of Academia Europaea, Physics and Engineering Sciences Section (2001)",
+        "Supernumerary Fellow, Wolfson College, University of Oxford (2001)",
+        "Member of the Finnish Academy of Science and Letters (2002); President (2021-2023)",
+        "Dean, Aalto University School of Science (2012-2013)"
+      ]
+    },
+    "verification": {
+      "confidence": "high",
+      "source_urls": [
+        "https://research.aalto.fi/en/persons/kimmo-kaski/",
+        "https://www.aalto.fi/fi/ihmiset/kimmo-kaski",
+        "https://orcid.org/0000-0002-3805-9687",
+        "https://scholar.google.com/citations?user=Cpay6fYAAAAJ&hl=en",
+        "https://www.alphaxiv.org/@kimmo-kaski",
+        "https://www.sobigdata.eu/people/kimmo-kaski",
+        "https://acadsci.fi/en/about-the-academy/history/the-heads-and-secretary-generals-of-the-academy/",
+        "https://fi.wikipedia.org/wiki/Kimmo_Kaski"
+      ],
+      "notes": "ORCID and Aalto University's research portal confirm MSc (1973) and Licentiate in Technology (1977) in Electrical Engineering from Helsinki University of Technology (now Aalto University), followed by a D.Phil. in Theoretical Physics from the University of Oxford (1978-1981); no separate Bachelor's degree is listed, consistent with the pre-Bologna Finnish engineering MSc structure. Exact birthplace city, formal citizenship, and DPhil advisor name were not explicitly verified in the retrieved public profiles. Joined Helsinki University of Technology (merged into Aalto University) as Professor in 1996 and currently serves as Professor Emeritus and Senior Advisor in the Department of Computer Science."
+    },
+    "csv_row": {
+      "query_name": "Kimmo K. Kaski",
+      "canonical_name": "Kimmo K. Kaski",
+      "origin_country": "Finland",
+      "nationalities": "",
+      "undergrad_field": "",
+      "undergrad_institution": "",
+      "masters_field": "Electrical Engineering",
+      "masters_institution": "Helsinki University of Technology (Teknillinen korkeakoulu)",
+      "phd_field": "Theoretical Physics",
+      "phd_institution": "University of Oxford",
+      "phd_year": "1981",
+      "current_title": "Professor Emeritus and Senior Advisor, Computational Science",
+      "current_institution": "Aalto University",
+      "current_country": "Finland",
+      "current_sector": "academia",
+      "primary_disciplines": "Computational Science; Statistical Physics; Complex Systems; Network Science; Computational Social Science; Data Science and AI",
+      "confidence": "high",
+      "source_urls": "https://research.aalto.fi/en/persons/kimmo-kaski/; https://www.aalto.fi/fi/ihmiset/kimmo-kaski; https://orcid.org/0000-0002-3805-9687; https://scholar.google.com/citations?user=Cpay6fYAAAAJ&hl=en; https://www.alphaxiv.org/@kimmo-kaski; https://www.sobigdata.eu/people/kimmo-kaski; https://acadsci.fi/en/about-the-academy/history/the-heads-and-secretary-generals-of-the-academy/; https://fi.wikipedia.org/wiki/Kimmo_Kaski"
+    }
+  },
+  {
+    "query_name": "David Garcia",
+    "canonical_name": "David García Becerra",
+    "name_variants": [
+      "D. Garcia",
+      "David Garcia",
+      "David García",
+      "David García Becerra"
+    ],
+    "identifiers": {
+      "orcid": "0000-0002-2820-9151",
+      "scholar_or_openalex_url": "https://scholar.google.com/citations?user=nHb01mMAAAAJ&hl=en",
+      "primary_profile_url": "https://dgarcia.eu/curriculum-vitae/"
+    },
+    "origin_and_nationality": {
+      "birthplace_city_country": "Madrid, Spain",
+      "origin_country": "Spain",
+      "nationalities": [],
+      "mobility_notes": "Born in Madrid, Spain, where he completed his undergraduate degree at Universidad Autónoma de Madrid (2003-2007). Moved to Switzerland for his MSc, PhD, postdoctoral, senior researcher, and habilitation positions at ETH Zurich (2007-2017), then to Austria as a Group Leader at the Medical University of Vienna and Complexity Science Hub Vienna (2017-2022) and Full Professor at TU Graz (2020-2023), before moving to Germany in 2022 as Professor at the University of Konstanz (with visiting professorships at the Barcelona Supercomputing Center in 2024-2025)."
+    },
+    "education": [
+      {
+        "level": "undergraduate",
+        "degree_title": "BS",
+        "discipline_or_field": "Computer Engineering",
+        "secondary_field": "Computer Science",
+        "institution": "Universidad Autónoma de Madrid",
+        "country": "Spain",
+        "year": 2007,
+        "advisors": []
+      },
+      {
+        "level": "masters",
+        "degree_title": "MS",
+        "discipline_or_field": "Computer Science",
+        "secondary_field": "Theory of Computation",
+        "institution": "ETH Zurich",
+        "country": "Switzerland",
+        "year": 2009,
+        "advisors": [
+          "Peter Widmayer"
+        ]
+      },
+      {
+        "level": "phd",
+        "degree_title": "Dr. sc. ETH Zurich (PhD)",
+        "discipline_or_field": "Systems Design",
+        "secondary_field": "Management, Technology, and Economics",
+        "institution": "ETH Zurich",
+        "country": "Switzerland",
+        "year": 2012,
+        "advisors": [
+          "Frank Schweitzer"
+        ]
+      },
+      {
+        "level": "other",
+        "degree_title": "Habilitation (Venia Legendi)",
+        "discipline_or_field": "Management, Technology, and Economics",
+        "secondary_field": null,
+        "institution": "ETH Zurich",
+        "country": "Switzerland",
+        "year": 2018,
+        "advisors": []
+      },
+      {
+        "level": "other",
+        "degree_title": "Habilitation (Umhabilitierung)",
+        "discipline_or_field": "Computational Behavioral and Social Sciences",
+        "secondary_field": null,
+        "institution": "Graz University of Technology (TU Graz)",
+        "country": "Austria",
+        "year": 2022,
+        "advisors": []
+      }
+    ],
+    "current_position": {
+      "title": "Professor (W3) for Social and Behavioral Data Science",
+      "department_or_lab": "Department of Politics and Public Administration; Center for Data and Methods; Centre for HUMAN | DATA | SOCIETY",
+      "institution": "University of Konstanz",
+      "city": "Konstanz",
+      "country": "Germany",
+      "sector": "academia",
+      "start_year": 2022
+    },
+    "career_trajectory": {
+      "notable_past_affiliations": [
+        "ETH Zurich, Chair of Systems Design, Postdoctoral Researcher (2012-2014)",
+        "ETH Zurich, Chair of Systems Design, Senior Researcher / Oberassistent (2015-2017)",
+        "Complexity Science Hub Vienna, Associate Faculty (2017-present)",
+        "Medical University of Vienna, Center for Medical Statistics, Informatics and Intelligent Systems, Group Leader (2017-2022)",
+        "ETH Zurich, External Faculty / Privatdozent (2018-present)",
+        "Graz University of Technology (TU Graz), Faculty of Computer Science and Biomedical Engineering, Full Professor for Computational Behavioral and Social Sciences (2020-2023; External Faculty / Privatdozent since 2023)",
+        "Barcelona Supercomputing Center, Visiting Professor (2024, 2025)"
+      ],
+      "sector_switches": [],
+      "postdoc_institutions": [
+        "ETH Zurich"
+      ]
+    },
+    "research_profile": {
+      "primary_disciplines": [
+        "Computational Social Science",
+        "Social and Behavioral Data Science",
+        "Complexity Science",
+        "Computer Science",
+        "Network Science"
+      ],
+      "research_topics": [
+        "Collective emotions, affective AI, and social resilience",
+        "Political polarization, misinformation, and democratic backsliding",
+        "Privacy, shadow profiles, and collective privacy risks",
+        "Collective behavior of humans and LLM/AI agents",
+        "Gender inequality and algorithmic bias in digital media"
+      ],
+      "methods": [
+        "Agent-based modeling and opinion dynamics modeling",
+        "Computational text analysis, NLP, and large language models",
+        "Social network analysis and signed networks",
+        "Digital trace and social media data analysis",
+        "Computational social mixed methods"
+      ],
+      "notable_awards_or_roles": [
+        "WWTF Vienna Research Group Leader (2017-2022)",
+        "General Chair, European Symposium Series on Societal Challenges in Computational Social Science (EuroCSS 2019)",
+        "Associate Editor, EPJ Data Science (2018-2024)",
+        "Editor-in-Chief, EPJ Data Science (2025-present)",
+        "Senior Program Committee Member / Associate Editor, AAAI ICWSM (2017-present)",
+        "Member, GESIS Coordination Group for Digital Behavioral Data (2022-present)"
+      ]
+    },
+    "verification": {
+      "confidence": "high",
+      "source_urls": [
+        "https://dgarcia.eu/curriculum-vitae/",
+        "https://orcid.org/0000-0002-2820-9151",
+        "https://scholar.google.com/citations?user=nHb01mMAAAAJ&hl=en",
+        "https://dgarcia.eu/our-research/",
+        "https://csh.ac.at/david-garcia/",
+        "https://www.sg.ethz.ch/theses/theses-doctoral/",
+        "https://www.campus.uni-konstanz.de/en/science/shadow-profiles-the-data-of-others"
+      ],
+      "notes": "ORCID lists his full name variant as David García Becerra and birthplace as Madrid, Spain (1985); formal citizenship is not explicitly stated in the retrieved profiles. Undergraduate degree is listed as B.S. in Computer Engineering on his CV and Computer Science Bachelor on ORCID (Universidad Autónoma de Madrid, 2007). PhD was completed at ETH Zurich's Chair of Systems Design (Department of Management, Technology, and Economics) in 2012 under Prof. Frank Schweitzer. Currently Professor (W3) at the University of Konstanz since October 2022, while maintaining external affiliations with CSH Vienna, ETH Zurich, and TU Graz."
+    },
+    "csv_row": {
+      "query_name": "David Garcia",
+      "canonical_name": "David García Becerra",
+      "origin_country": "Spain",
+      "nationalities": "",
+      "undergrad_field": "Computer Engineering; Computer Science",
+      "undergrad_institution": "Universidad Autónoma de Madrid",
+      "masters_field": "Computer Science (Theory of Computation)",
+      "masters_institution": "ETH Zurich",
+      "phd_field": "Systems Design; Management, Technology, and Economics",
+      "phd_institution": "ETH Zurich",
+      "phd_year": "2012",
+      "current_title": "Professor (W3) for Social and Behavioral Data Science",
+      "current_institution": "University of Konstanz",
+      "current_country": "Germany",
+      "current_sector": "academia",
+      "primary_disciplines": "Computational Social Science; Social and Behavioral Data Science; Complexity Science; Computer Science; Network Science",
+      "confidence": "high",
+      "source_urls": "https://dgarcia.eu/curriculum-vitae/; https://orcid.org/0000-0002-2820-9151; https://scholar.google.com/citations?user=nHb01mMAAAAJ&hl=en; https://dgarcia.eu/our-research/; https://csh.ac.at/david-garcia/; https://www.sg.ethz.ch/theses/theses-doctoral/; https://www.campus.uni-konstanz.de/en/science/shadow-profiles-the-data-of-others"
+    }
+  },
+  {
+    "query_name": "Mirco Musolesi",
+    "canonical_name": "Mirco Musolesi",
+    "name_variants": [
+      "M. Musolesi",
+      "Mirco Musolesi"
+    ],
+    "identifiers": {
+      "orcid": "0000-0001-9712-4090",
+      "scholar_or_openalex_url": "https://scholar.google.com/citations?user=8t4SqVwAAAAJ&hl=en",
+      "primary_profile_url": "https://profiles.ucl.ac.uk/19058-mirco-musolesi"
+    },
+    "origin_and_nationality": {
+      "birthplace_city_country": "Bologna, Italy",
+      "origin_country": "Italy",
+      "nationalities": [
+        "Italy",
+        "United Kingdom"
+      ],
+      "mobility_notes": "Originally from Bologna, Italy, where he earned his Laurea in Electronic Engineering at the University of Bologna (2002). Interned at INRIA Rocquencourt in France (2003), completed his PhD in Computer Science at University College London (2003-2007), held postdoctoral fellowships in the United States (Dartmouth College, 2007-2008) and the United Kingdom (University of Cambridge, 2008-2009), and held UK faculty appointments at the University of St Andrews, University of Birmingham, and UCL before adding a concurrent Full Professorship at the University of Bologna in 2019."
+    },
+    "education": [
+      {
+        "level": "other",
+        "degree_title": "Laurea",
+        "discipline_or_field": "Electronic Engineering",
+        "secondary_field": null,
+        "institution": "University of Bologna",
+        "country": "Italy",
+        "year": 2002,
+        "advisors": []
+      },
+      {
+        "level": "phd",
+        "degree_title": "PhD",
+        "discipline_or_field": "Computer Science",
+        "secondary_field": null,
+        "institution": "University College London (UCL)",
+        "country": "United Kingdom",
+        "year": 2007,
+        "advisors": [
+          "Cecilia Mascolo"
+        ]
+      }
+    ],
+    "current_position": {
+      "title": "Professor of Computer Science (UCL); Full Professor of Computer Science (University of Bologna)",
+      "department_or_lab": "Department of Computer Science (UCL); Department of Computer Science and Engineering (University of Bologna)",
+      "institution": "University College London (UCL); University of Bologna",
+      "city": "London / Bologna",
+      "country": "United Kingdom; Italy",
+      "sector": "academia",
+      "start_year": 2015
+    },
+    "career_trajectory": {
+      "notable_past_affiliations": [
+        "INRIA Rocquencourt, Intern (2003)",
+        "University College London (UCL), Department of Computer Science, Research Fellow (2005-2007)",
+        "Dartmouth College, Department of Computer Science, ISTS Postdoctoral Research Fellow (2007-2008)",
+        "University of Cambridge, Postdoctoral Researcher (2008-2009)",
+        "University of St Andrews, Assistant Professor (2009-2011)",
+        "University of Birmingham, School of Computer Science, Senior Lecturer (2011-2014) and Reader in Networked Systems and Data Science (2014-2015)",
+        "University College London (UCL), Department of Geography, Reader in Data Science (2015-2019) and Full Professor (2019-2020)",
+        "The Alan Turing Institute, Affiliated Researcher",
+        "Google, Visiting Faculty Staff Research Scientist (2020-2021)"
+      ],
+      "sector_switches": [
+        "Academic career in the UK and Italy with a Visiting Faculty Staff Research Scientist appointment at Google (2020-2021)"
+      ],
+      "postdoc_institutions": [
+        "Dartmouth College",
+        "University of Cambridge"
+      ]
+    },
+    "research_profile": {
+      "primary_disciplines": [
+        "Computer Science",
+        "Artificial Intelligence",
+        "Machine Learning",
+        "Computational Social Science",
+        "Ubiquitous and Mobile Computing",
+        "Network Science"
+      ],
+      "research_topics": [
+        "Multi-agent systems, agentic AI, and reinforcement learning",
+        "Large language models, generative AI, and AI creativity",
+        "AI safety, AI security, and AI and society",
+        "Mathematical and computational models of human and machine behavior",
+        "Mobile sensing, human mobility, and pervasive/IoT systems",
+        "Complex social networks and spatio-temporal dynamics"
+      ],
+      "methods": [
+        "Machine learning and reinforcement learning",
+        "Large language models and generative deep learning",
+        "Multi-agent simulation and evolutionary game theory",
+        "Mobile and ubiquitous sensing data analysis",
+        "Complex network and spatio-temporal modeling"
+      ],
+      "notable_awards_or_roles": [
+        "ISTS Postdoctoral Research Fellowship, Dartmouth College (2007-2008)",
+        "Fellow of the British Computer Society (BCS)",
+        "Member of the BCS Academy of Computing",
+        "ELLIS Fellow (2026)"
+      ]
+    },
+    "verification": {
+      "confidence": "high",
+      "source_urls": [
+        "https://www.mircomusolesi.org/",
+        "https://www.mircomusolesi.org/shortbio/",
+        "https://profiles.ucl.ac.uk/19058-mirco-musolesi",
+        "https://www.unibo.it/sitoweb/mirco.musolesi/cv-en",
+        "https://scholar.google.com/citations?user=8t4SqVwAAAAJ&hl=en",
+        "https://openreview.net/profile?id=~Mirco_Musolesi2"
+      ],
+      "notes": "His pre-PhD degree is an Italian Laurea in Electronic Engineering (University of Bologna, December 2002), which his bio notes is equivalent to a British MSci (a single-cycle degree without separate Bachelor's and Master's degrees). He explicitly states on his personal bio that he is originally from Bologna, Italy, and holds dual British and Italian nationality. Joined UCL in June 2015 (Department of Geography), was promoted to Full Professor in October 2019, and moved to the UCL Department of Computer Science in September 2020, while holding a concurrent Full Professorship at the University of Bologna since October 2019."
+    },
+    "csv_row": {
+      "query_name": "Mirco Musolesi",
+      "canonical_name": "Mirco Musolesi",
+      "origin_country": "Italy",
+      "nationalities": "Italy; United Kingdom",
+      "undergrad_field": "Electronic Engineering (Laurea)",
+      "undergrad_institution": "University of Bologna",
+      "masters_field": "",
+      "masters_institution": "",
+      "phd_field": "Computer Science",
+      "phd_institution": "University College London (UCL)",
+      "phd_year": "2007",
+      "current_title": "Professor of Computer Science (UCL); Full Professor of Computer Science (University of Bologna)",
+      "current_institution": "University College London (UCL); University of Bologna",
+      "current_country": "United Kingdom; Italy",
+      "current_sector": "academia",
+      "primary_disciplines": "Computer Science; Artificial Intelligence; Machine Learning; Computational Social Science; Ubiquitous and Mobile Computing; Network Science",
+      "confidence": "high",
+      "source_urls": "https://www.mircomusolesi.org/; https://www.mircomusolesi.org/shortbio/; https://profiles.ucl.ac.uk/19058-mirco-musolesi; https://www.unibo.it/sitoweb/mirco.musolesi/cv-en; https://scholar.google.com/citations?user=8t4SqVwAAAAJ&hl=en; https://openreview.net/profile?id=~Mirco_Musolesi2"
+    }
+  },
+  {
+    "query_name": "Fujio Toriumi",
+    "canonical_name": "Fujio Toriumi",
+    "name_variants": [
+      "F. Toriumi",
+      "Fujio Toriumi",
+      "鳥海不二夫",
+      "鳥海 不二夫"
+    ],
+    "identifiers": {
+      "orcid": "0000-0003-3866-4956",
+      "scholar_or_openalex_url": "https://scholar.google.com/citations?user=RzN_HF8AAAAJ",
+      "primary_profile_url": "https://www.torilab.net/people/tori/profile"
+    },
+    "origin_and_nationality": {
+      "birthplace_city_country": "Nagano Prefecture, Japan",
+      "origin_country": "Japan",
+      "nationalities": [
+        "Japan"
+      ],
+      "mobility_notes": "Born in Nagano Prefecture, Japan, and completed all higher education degrees (BEng, MSc, PhD) at Tokyo Institute of Technology (1995-2004). Served as Research Assistant and Assistant Professor at Nagoya University (2004-2012) before joining the University of Tokyo in 2012 (Associate Professor 2012-2021; Professor since 2021)."
+    },
+    "education": [
+      {
+        "level": "undergraduate",
+        "degree_title": "BEng",
+        "discipline_or_field": "Engineering",
+        "secondary_field": null,
+        "institution": "Tokyo Institute of Technology",
+        "country": "Japan",
+        "year": 1999,
+        "advisors": []
+      },
+      {
+        "level": "masters",
+        "degree_title": "MEng",
+        "discipline_or_field": "Control Engineering",
+        "secondary_field": null,
+        "institution": "Tokyo Institute of Technology",
+        "country": "Japan",
+        "year": 2001,
+        "advisors": []
+      },
+      {
+        "level": "phd",
+        "degree_title": "PhD (Doctor of Engineering)",
+        "discipline_or_field": "Mechanical and Control Systems Engineering",
+        "secondary_field": "Control Engineering",
+        "institution": "Tokyo Institute of Technology",
+        "country": "Japan",
+        "year": 2004,
+        "advisors": []
+      }
+    ],
+    "current_position": {
+      "title": "Professor; Research Director, JST ERATO Toriumi Information Well-Being Project",
+      "department_or_lab": "Department of Systems Innovation, Graduate School of Engineering; Toriumi Lab",
+      "institution": "The University of Tokyo",
+      "city": "Tokyo",
+      "country": "Japan",
+      "sector": "academia",
+      "start_year": 2012
+    },
+    "career_trajectory": {
+      "notable_past_affiliations": [
+        "Nagoya University, Graduate School of Information Science, Research Assistant (2004-2007) and Assistant Professor (2007-2012)",
+        "The University of Tokyo, Graduate School of Engineering, Department of Systems Innovation, Associate Professor (2012-2021)",
+        "Japan Institute of Law and Information Systems (JILIS), Director (2016-present)",
+        "LINE Mirai Foundation, Director (2019-present)",
+        "Kobe University, Center for Computational Social Science, Research Fellow (2020-present)",
+        "National Institute of Informatics (NII), Visiting Associate Professor (2020-2022) and Visiting Professor (2022-present)",
+        "Osaka University, Center for Infectious Disease Education and Research (CiDER), Collaborative Researcher (2021-present)",
+        "Keio University Global Research Institute (KGRI), Visiting Professor (2025-present)",
+        "JST ERATO Toriumi Information Well-Being Project, Research Director (2025-present)"
+      ],
+      "sector_switches": [
+        "Academic career in Japan (Nagoya University, The University of Tokyo) alongside concurrent advisory and board roles in tech companies (e.g., AI TOKYO LAB, Lightblue Technology, Metaps), nonprofits (JILIS, LINE Mirai Foundation), and local government (Kanagawa Prefecture DX Promotion Advisor)"
+      ],
+      "postdoc_institutions": []
+    },
+    "research_profile": {
+      "primary_disciplines": [
+        "Computational Social Science",
+        "Artificial Intelligence",
+        "Network Science",
+        "Social Computing",
+        "Systems Engineering"
+      ],
+      "research_topics": [
+        "Social media dynamics, misinformation, and online flaming",
+        "Information health and information well-being",
+        "Political polarization, echo chambers, and Community Notes",
+        "Evolution of cooperation, game theory, and social norms",
+        "Werewolf AI (AIWolf) and human-agent communication",
+        "Disaster and pandemic social media analysis"
+      ],
+      "methods": [
+        "Agent-based and multi-agent simulation",
+        "Social network analysis and graph/hypergraph embeddings",
+        "Large-scale social media and digital trace data mining",
+        "Evolutionary game theory",
+        "Natural language processing and large language models"
+      ],
+      "notable_awards_or_roles": [
+        "IPSJ Specially Selected Paper (2017)",
+        "Best Paper Award, SocInfo (2018)",
+        "NISTEP Nice Step Researcher (2018)",
+        "Dean's Award for Research, Graduate School of Engineering, The University of Tokyo (2021)",
+        "Inaugural Academic Contribution Award, Society for Computational Social Science of Japan",
+        "Research Director, JST ERATO Toriumi Information Well-Being Project (2025-2030)"
+      ]
+    },
+    "verification": {
+      "confidence": "high",
+      "source_urls": [
+        "https://www.torilab.net/people/tori/profile",
+        "https://researchmap.jp/tori",
+        "https://orcid.org/0000-0003-3866-4956",
+        "https://scholar.google.com/citations?user=RzN_HF8AAAAJ",
+        "https://www.researchgate.net/profile/Fujio-Toriumi",
+        "https://ja.wikipedia.org/wiki/%E9%B3%A5%E6%B5%B7%E4%B8%8D%E4%BA%8C%E5%A4%AB"
+      ],
+      "notes": "Official lab profile and researchmap confirm BEng (1999), MEng in Control Engineering (2001), and PhD in Mechanical and Control Systems Engineering (Doctor of Engineering, 2004) from Tokyo Institute of Technology; PhD advisor name was not explicitly verified in retrieved sources. Joined The University of Tokyo in April 2012 as Associate Professor and was promoted to Full Professor in April 2021."
+    },
+    "csv_row": {
+      "query_name": "Fujio Toriumi",
+      "canonical_name": "Fujio Toriumi",
+      "origin_country": "Japan",
+      "nationalities": "Japan",
+      "undergrad_field": "Engineering",
+      "undergrad_institution": "Tokyo Institute of Technology",
+      "masters_field": "Control Engineering",
+      "masters_institution": "Tokyo Institute of Technology",
+      "phd_field": "Mechanical and Control Systems Engineering; Control Engineering",
+      "phd_institution": "Tokyo Institute of Technology",
+      "phd_year": "2004",
+      "current_title": "Professor; Research Director, JST ERATO Toriumi Information Well-Being Project",
+      "current_institution": "The University of Tokyo",
+      "current_country": "Japan",
+      "current_sector": "academia",
+      "primary_disciplines": "Computational Social Science; Artificial Intelligence; Network Science; Social Computing; Systems Engineering",
+      "confidence": "high",
+      "source_urls": "https://www.torilab.net/people/tori/profile; https://researchmap.jp/tori; https://orcid.org/0000-0003-3866-4956; https://scholar.google.com/citations?user=RzN_HF8AAAAJ; https://www.researchgate.net/profile/Fujio-Toriumi; https://ja.wikipedia.org/wiki/%E9%B3%A5%E6%B5%B7%E4%B8%8D%E4%BA%8C%E5%A4%AB"
+    }
+  },
+  {
+    "query_name": "Taha Yasseri",
+    "canonical_name": "Taha Yasseri",
+    "name_variants": [
+      "T. Yasseri",
+      "Taha Yasseri"
+    ],
+    "identifiers": {
+      "orcid": "0000-0002-1800-6094",
+      "scholar_or_openalex_url": "https://scholar.google.com/citations?user=AiLoMKwAAAAJ",
+      "primary_profile_url": "https://www.tcd.ie/sociology/about-us/people/academic-staff/yasserit/"
+    },
+    "origin_and_nationality": {
+      "birthplace_city_country": "Tehran, Iran",
+      "origin_country": "Iran",
+      "nationalities": [
+        "Iran"
+      ],
+      "mobility_notes": "Born in Tehran, Iran, and educated in Physics at Sharif University of Technology. Moved to Germany for his PhD at the University of Göttingen (awarded 2010), completed a postdoctoral fellowship in Hungary at Budapest University of Technology and Economics (2010-2012), worked in the United Kingdom at the Oxford Internet Institute, University of Oxford (2012-2020), and relocated to Ireland in 2020 (University College Dublin, 2020-2024; Trinity College Dublin and Technological University Dublin, 2024-present)."
+    },
+    "education": [
+      {
+        "level": "masters",
+        "degree_title": "MSc",
+        "discipline_or_field": "Physics",
+        "secondary_field": null,
+        "institution": "Sharif University of Technology",
+        "country": "Iran",
+        "year": null,
+        "advisors": []
+      },
+      {
+        "level": "phd",
+        "degree_title": "PhD",
+        "discipline_or_field": "Theoretical Physics",
+        "secondary_field": "Complex Systems",
+        "institution": "University of Göttingen",
+        "country": "Germany",
+        "year": 2010,
+        "advisors": [
+          "Reiner Kree"
+        ]
+      }
+    ],
+    "current_position": {
+      "title": "Workday Full Professor and Chair of Technology and Society; Director, TCD-TU Dublin Joint Centre for Sociology of Humans and Machines (SOHAM)",
+      "department_or_lab": "Department of Sociology (Trinity College Dublin); Faculty of Arts and Humanities (TU Dublin); Centre for Sociology of Humans and Machines (SOHAM)",
+      "institution": "Trinity College Dublin; Technological University Dublin (TU Dublin)",
+      "city": "Dublin",
+      "country": "Ireland",
+      "sector": "academia",
+      "start_year": 2024
+    },
+    "career_trajectory": {
+      "notable_past_affiliations": [
+        "Budapest University of Technology and Economics, Department of Physics, Postdoctoral Research Fellow (2010-2012)",
+        "University of Oxford, Oxford Internet Institute, Senior Research Fellow in Computational Social Science (2012-2020)",
+        "The Alan Turing Institute, Faculty Fellow",
+        "University College Dublin (UCD), School of Sociology, Associate Professor (2020-2023) and Professor (2023-2024)",
+        "University College Dublin (UCD), Geary Institute for Public Policy, Geary Fellow (2020-2024)",
+        "University College Dublin (UCD), School of Mathematics and Statistics, Adjunct Full Professor (2024-present)"
+      ],
+      "sector_switches": [],
+      "postdoc_institutions": [
+        "Budapest University of Technology and Economics"
+      ]
+    },
+    "research_profile": {
+      "primary_disciplines": [
+        "Computational Social Science",
+        "Sociology",
+        "Complex Systems",
+        "Network Science",
+        "Social Data Science"
+      ],
+      "research_topics": [
+        "Sociology of humans and machines and human-AI cooperation",
+        "AI-enhanced collective intelligence and mass collaboration (e.g., Wikipedia)",
+        "Online political behavior, collective action, and government-society interactions",
+        "Information and opinion dynamics, collective memory, and online conflict",
+        "Hate speech, content moderation, and algorithmic/gender bias in AI"
+      ],
+      "methods": [
+        "Large-scale transactional and digital trace data analysis",
+        "Behavioral experiments and randomized controlled trials",
+        "Agent-based modeling and complex systems simulation",
+        "Network analysis",
+        "Machine learning and large language model evaluation"
+      ],
+      "notable_awards_or_roles": [
+        "W. J. M. Mackenzie Book Prize, Political Studies Association (2017, for Political Turbulence)",
+        "Irish Research Council (IRC) Laureate Award (2022)",
+        "Inaugural Workday Chair of Technology and Society, Trinity College Dublin and TU Dublin (2024)",
+        "Fellow of Trinity College Dublin (2025)",
+        "Director, TCD-TU Dublin Joint Centre for Sociology of Humans and Machines (SOHAM)"
+      ]
+    },
+    "verification": {
+      "confidence": "high",
+      "source_urls": [
+        "https://www.tcd.ie/sociology/about-us/people/academic-staff/yasserit/",
+        "https://researchprofiles.tudublin.ie/en/persons/taha-yasseri/",
+        "https://tahayasseri.com/",
+        "https://people.ucd.ie/taha.yasseri",
+        "https://scholar.google.com/citations?user=AiLoMKwAAAAJ",
+        "https://www.tcd.ie/news_events/articles/2024/taha-yasseri-named-inaugural-workday-professor-for-technology-and-society-at-trinity-and-tu-dublin--/",
+        "https://ediss.uni-goettingen.de/bitstream/handle/11858/00-1735-0000-0006-B4B9-A/yasseri.pdf?sequence=1",
+        "https://en.wikipedia.org/wiki/Taha_Yasseri"
+      ],
+      "notes": "Birthplace (Tehran, Iran) and Iranian nationality are verified via his University of Göttingen PhD dissertation CV; any subsequent citizenships are not explicitly stated in retrieved public sources. Public university profiles list his MSc in Physics from Sharif University of Technology without specifying the graduation year or a separate undergraduate degree title. Joined Trinity College Dublin and Technological University Dublin on August 1, 2024 as the inaugural Workday Professor and Chair of Technology and Society, while retaining an Adjunct Full Professor appointment at UCD."
+    },
+    "csv_row": {
+      "query_name": "Taha Yasseri",
+      "canonical_name": "Taha Yasseri",
+      "origin_country": "Iran",
+      "nationalities": "Iran",
+      "undergrad_field": "",
+      "undergrad_institution": "",
+      "masters_field": "Physics",
+      "masters_institution": "Sharif University of Technology",
+      "phd_field": "Theoretical Physics; Complex Systems",
+      "phd_institution": "University of Göttingen",
+      "phd_year": "2010",
+      "current_title": "Workday Full Professor and Chair of Technology and Society; Director, TCD-TU Dublin Joint Centre for Sociology of Humans and Machines (SOHAM)",
+      "current_institution": "Trinity College Dublin; Technological University Dublin (TU Dublin)",
+      "current_country": "Ireland",
+      "current_sector": "academia",
+      "primary_disciplines": "Computational Social Science; Sociology; Complex Systems; Network Science; Social Data Science",
+      "confidence": "high",
+      "source_urls": "https://www.tcd.ie/sociology/about-us/people/academic-staff/yasserit/; https://researchprofiles.tudublin.ie/en/persons/taha-yasseri/; https://tahayasseri.com/; https://people.ucd.ie/taha.yasseri; https://scholar.google.com/citations?user=AiLoMKwAAAAJ; https://www.tcd.ie/news_events/articles/2024/taha-yasseri-named-inaugural-workday-professor-for-technology-and-society-at-trinity-and-tu-dublin--/; https://ediss.uni-goettingen.de/bitstream/handle/11858/00-1735-0000-0006-B4B9-A/yasseri.pdf?sequence=1; https://en.wikipedia.org/wiki/Taha_Yasseri"
+    }
+  },
+  {
+    "query_name": "Christopher M. Danforth",
+    "canonical_name": "Christopher M. Danforth",
+    "name_variants": [
+      "C. M. Danforth",
+      "Chris Danforth",
+      "Christopher Danforth",
+      "Christopher M. Danforth"
+    ],
+    "identifiers": {
+      "orcid": "0000-0002-9857-2845",
+      "scholar_or_openalex_url": "https://scholar.google.com/citations?user=huQnquIAAAAJ&hl=en",
+      "primary_profile_url": "https://www.uvm.edu/cems/mathstat/profile/chris-danforth"
+    },
+    "origin_and_nationality": {
+      "birthplace_city_country": null,
+      "origin_country": "United States",
+      "nationalities": [],
+      "mobility_notes": "Completed his undergraduate degree at Bates College in Maine (2001) and his MS and PhD in Applied Mathematics and Scientific Computation at the University of Maryland, College Park (2004, 2006). Joined the University of Vermont in Burlington, Vermont in 2006 as an Assistant Professor and has remained at UVM throughout his academic career."
+    },
+    "education": [
+      {
+        "level": "undergraduate",
+        "degree_title": "BS with Honors",
+        "discipline_or_field": "Mathematics",
+        "secondary_field": "Physics",
+        "institution": "Bates College",
+        "country": "United States",
+        "year": 2001,
+        "advisors": []
+      },
+      {
+        "level": "masters",
+        "degree_title": "MS",
+        "discipline_or_field": "Applied Mathematics and Scientific Computation",
+        "secondary_field": null,
+        "institution": "University of Maryland, College Park",
+        "country": "United States",
+        "year": 2004,
+        "advisors": []
+      },
+      {
+        "level": "phd",
+        "degree_title": "PhD",
+        "discipline_or_field": "Applied Mathematics and Scientific Computation",
+        "secondary_field": null,
+        "institution": "University of Maryland, College Park",
+        "country": "United States",
+        "year": 2006,
+        "advisors": [
+          "James Yorke",
+          "Eugenia Kalnay"
+        ]
+      }
+    ],
+    "current_position": {
+      "title": "Professor of Mathematics & Statistics; Director, Vermont Advanced Computing Center; Co-Director, Computational Story Lab; Associate Director, Vermont Complex Systems Institute",
+      "department_or_lab": "Department of Mathematics & Statistics; Department of Computer Science; Computational Story Lab; Vermont Complex Systems Institute; Vermont Advanced Computing Center; Gund Institute for Environment",
+      "institution": "University of Vermont",
+      "city": "Burlington",
+      "country": "United States",
+      "sector": "academia",
+      "start_year": 2006
+    },
+    "career_trajectory": {
+      "notable_past_affiliations": [
+        "University of Vermont, Department of Mathematics & Statistics, Assistant Professor (2006-2012)",
+        "University of Vermont, Department of Mathematics & Statistics, Associate Professor (2012-2019)",
+        "University of Vermont, Flint Professor of Mathematical, Natural, and Technical Science, Endowed Chair (2013-2018)",
+        "University of Vermont, Director of the Graduate Program, Department of Mathematics & Statistics (2014-2019)",
+        "University of Maryland, Earth System Science Interdisciplinary Center, Visiting Associate Scientist",
+        "University of Vermont, Director of the Graduate Program, Complex Systems & Data Science (2019-2024)"
+      ],
+      "sector_switches": [],
+      "postdoc_institutions": []
+    },
+    "research_profile": {
+      "primary_disciplines": [
+        "Computational Social Science",
+        "Applied Mathematics",
+        "Complex Systems",
+        "Data Science",
+        "Network Science",
+        "Nonlinear Dynamics"
+      ],
+      "research_topics": [
+        "Global happiness and large-scale sentiment analysis (Hedonometer)",
+        "Computational storytelling, narrative arcs, and cultural/linguistic evolution",
+        "Wearable sensing, mental health, and digital biomarkers (LEMURS study)",
+        "Chaos theory, nonlinear dynamics, and weather/climate forecasting",
+        "Misinformation, online corpora, and privacy preferences",
+        "Health benefits of nature and urban park visitation"
+      ],
+      "methods": [
+        "Large-scale text and social media data mining",
+        "Allotaxonometry and rank-turbulence divergence",
+        "Natural language processing and large language models",
+        "Complex network analysis and epidemic modeling",
+        "Wearable sensor data analysis and nonlinear dynamical systems"
+      ],
+      "notable_awards_or_roles": [
+        "Flint Professor of Mathematical, Natural, and Technical Science, Endowed Chair (2013-2018)",
+        "Outstanding CEMS Faculty Member Award, University of Vermont (2019)",
+        "Kroepsch-Maurice Excellence in Teaching Award, University of Vermont (2021-2022)",
+        "University Scholar Award, University of Vermont (2024)",
+        "Inaugural Best Paper Engaged in Quantitative Description on an Under-studied Phenomenon, Journal of Quantitative Description: Digital Media (2024)",
+        "Co-Founder, Hedonometer.org",
+        "Co-Director, Computational Story Lab",
+        "Director, Vermont Advanced Computing Center"
+      ]
+    },
+    "verification": {
+      "confidence": "high",
+      "source_urls": [
+        "https://cdanfort.w3.uvm.edu/research/danforth-cv.pdf",
+        "https://www.uvm.edu/cems/mathstat/profile/chris-danforth",
+        "https://uvm.edu/~cdanfort",
+        "https://scholar.google.com/citations?user=huQnquIAAAAJ&hl=en",
+        "https://dblp.org/pid/91/7250",
+        "https://openreview.net/profile?id=~Christopher_M._Danforth1",
+        "https://theinterplex.org/profile/christopher-danforth/"
+      ],
+      "notes": "October 2026 CV confirms BS with Honors in Mathematics & Physics (Bates College, 2001), MS (2004) and PhD (2006) in Applied Mathematics and Scientific Computation (University of Maryland, College Park, advisors James Yorke and Eugenia Kalnay), and faculty career at the University of Vermont since 2006 (Full Professor since 2019) with no separate postdoctoral appointment listed. Exact birthplace city and formal citizenship are not explicitly stated on his official CV or UVM profile."
+    },
+    "csv_row": {
+      "query_name": "Christopher M. Danforth",
+      "canonical_name": "Christopher M. Danforth",
+      "origin_country": "United States",
+      "nationalities": "",
+      "undergrad_field": "Mathematics; Physics",
+      "undergrad_institution": "Bates College",
+      "masters_field": "Applied Mathematics and Scientific Computation",
+      "masters_institution": "University of Maryland, College Park",
+      "phd_field": "Applied Mathematics and Scientific Computation",
+      "phd_institution": "University of Maryland, College Park",
+      "phd_year": "2006",
+      "current_title": "Professor of Mathematics & Statistics; Director, Vermont Advanced Computing Center; Co-Director, Computational Story Lab; Associate Director, Vermont Complex Systems Institute",
+      "current_institution": "University of Vermont",
+      "current_country": "United States",
+      "current_sector": "academia",
+      "primary_disciplines": "Computational Social Science; Applied Mathematics; Complex Systems; Data Science; Network Science; Nonlinear Dynamics",
+      "confidence": "high",
+      "source_urls": "https://cdanfort.w3.uvm.edu/research/danforth-cv.pdf; https://www.uvm.edu/cems/mathstat/profile/chris-danforth; https://uvm.edu/~cdanfort; https://scholar.google.com/citations?user=huQnquIAAAAJ&hl=en; https://dblp.org/pid/91/7250; https://openreview.net/profile?id=~Christopher_M._Danforth1; https://theinterplex.org/profile/christopher-danforth/"
+    }
+  },
+  {
+    "query_name": "Leo Ferres",
+    "canonical_name": "Leonardo Ferres",
+    "name_variants": [
+      "L. Ferres",
+      "L. A. Ferres",
+      "Leo Ferres",
+      "Leonardo Ferres"
+    ],
+    "identifiers": {
+      "orcid": "0000-0002-5899-9051",
+      "scholar_or_openalex_url": "https://scholar.google.com/citations?user=KjTakkIAAAAJ&hl=en",
+      "primary_profile_url": "https://ingenieria.udd.cl/data-science/persona/dr-leo-ferres/"
+    },
+    "origin_and_nationality": {
+      "birthplace_city_country": null,
+      "origin_country": "Argentina",
+      "nationalities": [],
+      "mobility_notes": "Completed his undergraduate Licenciado degree in Computational Linguistics at Universidad Nacional de San Juan in Argentina (1992-1996). Moved to Canada for his PhD in Cognitive Science (2000-2004), postdoctoral research (2004-2005), and Senior Researcher role (2006-2008) at Carleton University in Ottawa, with an Invited Professor appointment at the University of Edinburgh in the UK (2006-2008). Relocated to Chile in 2008 as Assistant Professor at Universidad de Concepción (2008-2016) and joined Universidad del Desarrollo in Santiago in 2016, while also holding a Research Fellow affiliation at the ISI Foundation in Turin, Italy (since 2019)."
+    },
+    "education": [
+      {
+        "level": "undergraduate",
+        "degree_title": "Licenciado",
+        "discipline_or_field": "Computational Linguistics",
+        "secondary_field": null,
+        "institution": "Universidad Nacional de San Juan",
+        "country": "Argentina",
+        "year": 1996,
+        "advisors": []
+      },
+      {
+        "level": "phd",
+        "degree_title": "PhD",
+        "discipline_or_field": "Cognitive Science",
+        "secondary_field": null,
+        "institution": "Carleton University",
+        "country": "Canada",
+        "year": 2004,
+        "advisors": []
+      }
+    ],
+    "current_position": {
+      "title": "Research Professor (Associate Professor) of Computer and Data Science; Fellow, Telefónica Research & Development; Research Fellow, ISI Foundation",
+      "department_or_lab": "Data Science Institute (IDS), Faculty of Engineering; Doctorado en Ciencias de la Complejidad Social (DCCS)",
+      "institution": "Universidad del Desarrollo (UDD)",
+      "city": "Santiago",
+      "country": "Chile",
+      "sector": "joint",
+      "start_year": 2016
+    },
+    "career_trajectory": {
+      "notable_past_affiliations": [
+        "Carleton University, Human-Oriented Technology Lab, Postdoctoral Researcher (2004-2005) and Senior Researcher (2006-2008)",
+        "University of Edinburgh, Invited Professor (2006-2008)",
+        "Universidad de Concepción, Department of Computer Science, Assistant Professor (2008-2016)",
+        "Telefónica Research & Development (I+D) Chile, Fellow (2016-present)",
+        "ISI Foundation, Turin, Research Fellow (2019-present)"
+      ],
+      "sector_switches": [
+        "Academic career (Carleton University, Universidad de Concepción, Universidad del Desarrollo) combined with concurrent industry research fellowship at Telefónica Research & Development Chile (2016-present) and research foundation fellowship at ISI Foundation (2019-present)"
+      ],
+      "postdoc_institutions": [
+        "Carleton University"
+      ]
+    },
+    "research_profile": {
+      "primary_disciplines": [
+        "Computational Social Science",
+        "Data Science",
+        "Computer Science",
+        "Cognitive Science",
+        "Network Science"
+      ],
+      "research_topics": [
+        "Human mobility, urban dynamics, and gender gaps in urban mobility",
+        "Data-driven epidemiology, COVID-19 nonpharmaceutical interventions, and pandemic fatigue",
+        "Disaster response and behavioral reactions to emergency evacuation alerts",
+        "Media bias, news consumption patterns, and social media analysis",
+        "Data accessibility for visually impaired users and succinct/compact data structures"
+      ],
+      "methods": [
+        "Mobile phone data (CDRs) and digital trace analysis",
+        "Network science and mobility network modeling",
+        "Natural language processing and computational linguistics",
+        "High-performance computing, parallel algorithms, and succinct data structures",
+        "Machine learning and spatial data analysis"
+      ],
+      "notable_awards_or_roles": [
+        "Research Professor, Data Science Institute, Universidad del Desarrollo",
+        "Fellow, Telefónica Research & Development Chile",
+        "Research Fellow, ISI Foundation",
+        "Principal Investigator, United Nations Foundation Grant on Gender and Urban Mobility (2016)"
+      ]
+    },
+    "verification": {
+      "confidence": "high",
+      "source_urls": [
+        "https://ingenieria.udd.cl/data-science/persona/dr-leo-ferres/",
+        "https://ingenieria.udd.cl/leo-ferres/",
+        "https://gobierno.udd.cl/dccs/persona/leonardo-ferres-2/",
+        "https://orcid.org/0000-0002-5899-9051",
+        "https://scholar.google.com/citations?user=KjTakkIAAAAJ&hl=en",
+        "https://carleton.ca/cognitivescience/people/leo-ferres/",
+        "https://communities.springernature.com/users/leo-ferres",
+        "https://impactdeal.eu/team/ferres/",
+        "https://www.alphaxiv.org/@leo-ferres"
+      ],
+      "notes": "Universidad del Desarrollo profiles confirm his Licenciado in Computational Linguistics (Universidad Nacional de San Juan, Argentina) and PhD in Cognitive Science (Carleton University, Canada), with no separate Master's degree listed. Exact birthplace city, formal citizenship, and PhD advisor name were not explicitly verified in the retrieved public profiles. Joined Universidad del Desarrollo in 2016 and holds concurrent fellow appointments with Telefónica Research & Development Chile and the ISI Foundation in Turin."
+    },
+    "csv_row": {
+      "query_name": "Leo Ferres",
+      "canonical_name": "Leonardo Ferres",
+      "origin_country": "Argentina",
+      "nationalities": "",
+      "undergrad_field": "Computational Linguistics",
+      "undergrad_institution": "Universidad Nacional de San Juan",
+      "masters_field": "",
+      "masters_institution": "",
+      "phd_field": "Cognitive Science",
+      "phd_institution": "Carleton University",
+      "phd_year": "2004",
+      "current_title": "Research Professor (Associate Professor) of Computer and Data Science; Fellow, Telefónica Research & Development; Research Fellow, ISI Foundation",
+      "current_institution": "Universidad del Desarrollo (UDD)",
+      "current_country": "Chile",
+      "current_sector": "joint",
+      "primary_disciplines": "Computational Social Science; Data Science; Computer Science; Cognitive Science; Network Science",
+      "confidence": "high",
+      "source_urls": "https://ingenieria.udd.cl/data-science/persona/dr-leo-ferres/; https://ingenieria.udd.cl/leo-ferres/; https://gobierno.udd.cl/dccs/persona/leonardo-ferres-2/; https://orcid.org/0000-0002-5899-9051; https://scholar.google.com/citations?user=KjTakkIAAAAJ&hl=en; https://carleton.ca/cognitivescience/people/leo-ferres/; https://communities.springernature.com/users/leo-ferres; https://impactdeal.eu/team/ferres/; https://www.alphaxiv.org/@leo-ferres"
+    }
+  },
+  {
+    "query_name": "Sune Lehmann",
+    "canonical_name": "Sune Lehmann Jørgensen",
+    "name_variants": [
+      "S. Lehmann",
+      "Sune Lehmann",
+      "Sune Lehmann Jørgensen"
+    ],
+    "identifiers": {
+      "orcid": "0000-0001-6099-2345",
+      "scholar_or_openalex_url": "https://scholar.google.com/citations?user=wvkUbiUAAAAJ&hl=en",
+      "primary_profile_url": "https://www.dtu.dk/english/person/sune-lehmann?id=25317"
+    },
+    "origin_and_nationality": {
+      "birthplace_city_country": null,
+      "origin_country": "Denmark",
+      "nationalities": [],
+      "mobility_notes": "Completed his BSc and MSc in Physics at the Niels Bohr Institute, University of Copenhagen (1997-2003) and his PhD at the Technical University of Denmark (2004-2007). Spent 2007-2010 in the United States as a postdoctoral researcher at Northeastern University, Dana-Farber Cancer Institute, and Harvard University (Institute for Quantitative Social Science) before returning to Denmark in 2010 as faculty at the Technical University of Denmark (DTU) and later adding a concurrent professorship at the University of Copenhagen (SODAS)."
+    },
+    "education": [
+      {
+        "level": "undergraduate",
+        "degree_title": "BSc",
+        "discipline_or_field": "Physics",
+        "secondary_field": null,
+        "institution": "Niels Bohr Institute, University of Copenhagen",
+        "country": "Denmark",
+        "year": 2000,
+        "advisors": [
+          "Benny Lautrup"
+        ]
+      },
+      {
+        "level": "masters",
+        "degree_title": "MSc",
+        "discipline_or_field": "Physics",
+        "secondary_field": null,
+        "institution": "Niels Bohr Institute, University of Copenhagen",
+        "country": "Denmark",
+        "year": 2003,
+        "advisors": [
+          "Benny Lautrup"
+        ]
+      },
+      {
+        "level": "phd",
+        "degree_title": "PhD",
+        "discipline_or_field": "Complex Networks",
+        "secondary_field": "Informatics",
+        "institution": "Technical University of Denmark (DTU)",
+        "country": "Denmark",
+        "year": 2007,
+        "advisors": [
+          "Lars Kai Hansen",
+          "Andrew D. Jackson",
+          "Mogens Høgh Jensen"
+        ]
+      }
+    ],
+    "current_position": {
+      "title": "Professor of Networks and Complexity Science (DTU); Professor of Social Data Science (University of Copenhagen); Chief Scientist (CAISA)",
+      "department_or_lab": "DTU Compute (Department of Applied Mathematics and Computer Science), Social Complexity Lab; Center for Social Data Science (SODAS); Danish National Centre for Artificial Intelligence in Society (CAISA)",
+      "institution": "Technical University of Denmark (DTU); University of Copenhagen",
+      "city": "Kongens Lyngby / Copenhagen",
+      "country": "Denmark",
+      "sector": "academia",
+      "start_year": 2010
+    },
+    "career_trajectory": {
+      "notable_past_affiliations": [
+        "Technical University of Denmark (DTU), Informatics and Mathematical Modeling, Postdoctoral Research Associate (2007)",
+        "Northeastern University, Center for Complex Network Research, and Dana-Farber Cancer Institute, Harvard University, Postdoctoral Research Associate / Research Fellow (2007-2009)",
+        "Harvard University, Institute for Quantitative Social Science (IQSS), and Northeastern University, Postdoctoral Researcher (2009-2010)",
+        "Technical University of Denmark (DTU), DTU Informatics / DTU Compute, Assistant Professor (2010-2012) and Associate Professor of Social Informatics (2012-2019)",
+        "University of Copenhagen, Niels Bohr Institute, Adjunct Associate Professor of Statistical Mechanics of Complex Networks (2013-2018)",
+        "University of Copenhagen, Department of Sociology, Adjunct Professor of Social Network Science (2017-2022)",
+        "Danish COVID-19 Modeling Task Force, Member (2020-2022)",
+        "Pioneer Center for AI, Collaboratory Lead (2022-present)",
+        "Danish Government Expert Group on Tech Giants, Member (2022-2024)",
+        "Danish National Centre for Artificial Intelligence in Society (CAISA), Chief Scientist (2025-present)"
+      ],
+      "sector_switches": [],
+      "postdoc_institutions": [
+        "Technical University of Denmark (DTU)",
+        "Northeastern University",
+        "Dana-Farber Cancer Institute, Harvard University",
+        "Harvard University (Institute for Quantitative Social Science)"
+      ]
+    },
+    "research_profile": {
+      "primary_disciplines": [
+        "Computational Social Science",
+        "Network Science",
+        "Complex Systems",
+        "Social Data Science",
+        "Statistical Physics",
+        "Machine Learning"
+      ],
+      "research_topics": [
+        "Complex, temporal, and multiplex social networks",
+        "Human mobility, urban dynamics, and behavioral sensing",
+        "Life-event sequence modeling and predictive modeling of human lives",
+        "Collective attention, online discourse, and social media dynamics",
+        "Epidemic modeling and infectious disease dynamics",
+        "AI in society and large language model representations"
+      ],
+      "methods": [
+        "Complex and temporal network analysis",
+        "Machine learning, deep learning, and transformer-based sequence modeling",
+        "Statistical physics and nonlinear dynamics",
+        "Smartphone, digital trace, and population registry data analysis",
+        "Hierarchical clustering and graph embeddings"
+      ],
+      "notable_awards_or_roles": [
+        "Reinholdt W. Jorck's Prize (2011)",
+        "Member, The Young Academy, Royal Danish Academy of Sciences and Letters (2012-2017)",
+        "Executive Board Member and Co-Chair of Conference Oversight Committee, Network Science Society (2012-2024)",
+        "Member, Danish Academy of Technical Sciences (ATV) (2021-present)",
+        "Elite Research Prize (EliteForsk-prisen), Denmark (2022)",
+        "Research Environment of the Year Award (Social Complexity Lab, 2023)",
+        "Member, Royal Danish Academy of Sciences and Letters (2024-present)",
+        "Chief Scientist, Danish National Centre for Artificial Intelligence in Society (CAISA) (2025-present)",
+        "Editor, PNAS"
+      ]
+    },
+    "verification": {
+      "confidence": "high",
+      "source_urls": [
+        "https://sunelehmann.com/cv/",
+        "https://www.dtu.dk/english/person/sune-lehmann?id=25317",
+        "https://orbit.dtu.dk/en/persons/sune-lehmann/",
+        "https://www.dtu.dk/-/media/calendar/4855/files/cv_lehmann.ashx",
+        "https://www.dtu.dk/english/newsarchive/2024/10/physicist-explorer-of-datasets",
+        "https://dblp.org/pid/33/7479",
+        "https://openreview.net/profile?id=~Sune_Lehmann1",
+        "https://www.wikidata.org/wiki/Q24390693"
+      ],
+      "notes": "Personal CV lists B.Sc. in Physics as 2000 (1997-2000), while DTU's profile lists 2001. Exact birthplace city and formal citizenship are not explicitly stated in the retrieved public profiles. Employed as faculty at DTU since 2010 (Full Professor since 2019), Professor of Social Data Science at the University of Copenhagen (SODAS) since 2020, and Chief Scientist at the Danish National Centre for Artificial Intelligence in Society (CAISA) since 2025."
+    },
+    "csv_row": {
+      "query_name": "Sune Lehmann",
+      "canonical_name": "Sune Lehmann Jørgensen",
+      "origin_country": "Denmark",
+      "nationalities": "",
+      "undergrad_field": "Physics",
+      "undergrad_institution": "Niels Bohr Institute, University of Copenhagen",
+      "masters_field": "Physics",
+      "masters_institution": "Niels Bohr Institute, University of Copenhagen",
+      "phd_field": "Complex Networks; Informatics",
+      "phd_institution": "Technical University of Denmark (DTU)",
+      "phd_year": "2007",
+      "current_title": "Professor of Networks and Complexity Science (DTU); Professor of Social Data Science (University of Copenhagen); Chief Scientist (CAISA)",
+      "current_institution": "Technical University of Denmark (DTU); University of Copenhagen",
+      "current_country": "Denmark",
+      "current_sector": "academia",
+      "primary_disciplines": "Computational Social Science; Network Science; Complex Systems; Social Data Science; Statistical Physics; Machine Learning",
+      "confidence": "high",
+      "source_urls": "https://sunelehmann.com/cv/; https://www.dtu.dk/english/person/sune-lehmann?id=25317; https://orbit.dtu.dk/en/persons/sune-lehmann/; https://www.dtu.dk/-/media/calendar/4855/files/cv_lehmann.ashx; https://www.dtu.dk/english/newsarchive/2024/10/physicist-explorer-of-datasets; https://dblp.org/pid/33/7479; https://openreview.net/profile?id=~Sune_Lehmann1; https://www.wikidata.org/wiki/Q24390693"
+    }
+  }
+]

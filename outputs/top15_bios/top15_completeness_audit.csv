@@ -1,0 +1,16 @@
+﻿canonical_name,missing_birthplace,empty_nationalities_list,missing_undergrad_level,missing_masters_level,missing_phd_advisor,multi_country_current_role,confidence
+Bruno Lepri,True,True,True,True,True,False,high
+Emilio Ferrara,True,True,False,False,False,False,high
+Alex Paul Pentland,False,False,False,True,False,False,high
+Daniele Quercia,True,True,True,False,True,True,high
+Renaud Lambiotte,False,True,True,False,False,False,high
+Filippo Menczer,False,False,True,True,True,False,high
+Kathleen Mary Carley,False,False,False,True,False,False,high
+Kimmo K. Kaski,True,True,True,False,True,False,high
+David García Becerra,False,True,False,False,False,False,high
+Mirco Musolesi,False,False,True,True,False,True,high
+Fujio Toriumi,False,False,False,False,True,False,high
+Taha Yasseri,False,False,True,False,False,False,high
+Christopher M. Danforth,True,True,False,False,False,False,high
+Leonardo Ferres,True,True,False,True,True,False,high
+Sune Lehmann Jørgensen,True,True,False,False,False,False,high

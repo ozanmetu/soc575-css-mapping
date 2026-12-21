@@ -1,0 +1,83 @@
+[Gemini Neon used in one chat for each author name]
+Research the academic biography and CV of "[author name]" in Computational Social Science / network science / related fields using web search. Return ONLY a single valid JSON object (no markdown fences, no commentary) matching the schema below, and also include a CSV-ready flat equivalent under "csv_row".
+
+Rules:
+- Ground every claim in verifiable public sources (university pages, CVs, ORCID, Google Scholar, publisher bios).
+- If a degree does not exist (e.g., direct PhD without a separate Master's) or cannot be verified, use null—never guess or fabricate.
+- Separate nationality/citizenship from country of origin/birthplace and current affiliation country.
+- Keep all arrays ordered chronologically where applicable.
+
+JSON schema:
+{
+  "query_name": "[author name]",
+  "canonical_name": string | null,
+  "name_variants": [string],
+  "identifiers": {
+    "orcid": string | null,
+    "scholar_or_openalex_url": string | null,
+    "primary_profile_url": string | null
+  },
+  "origin_and_nationality": {
+    "birthplace_city_country": string | null,
+    "origin_country": string | null,
+    "nationalities": [string],
+    "mobility_notes": string | null
+  },
+  "education": [
+    {
+      "level": "undergraduate" | "masters" | "phd" | "other",
+      "degree_title": string | null,
+      "discipline_or_field": string | null,
+      "secondary_field": string | null,
+      "institution": string | null,
+      "country": string | null,
+      "year": number | string | null,
+      "advisors": [string]
+    }
+  ],
+  "current_position": {
+    "title": string | null,
+    "department_or_lab": string | null,
+    "institution": string | null,
+    "city": string | null,
+    "country": string | null,
+    "sector": "academia" | "industry" | "government" | "nonprofit" | "joint" | "unknown",
+    "start_year": number | string | null
+  },
+  "career_trajectory": {
+    "notable_past_affiliations": [string],
+    "sector_switches": [string],
+    "postdoc_institutions": [string]
+  },
+  "research_profile": {
+    "primary_disciplines": [string],
+    "research_topics": [string],
+    "methods": [string],
+    "notable_awards_or_roles": [string]
+  },
+  "verification": {
+    "confidence": "high" | "medium" | "low",
+    "source_urls": [string],
+    "notes": string | null
+  },
+  "csv_row": {
+    "query_name": "[author name]",
+    "canonical_name": "",
+    "origin_country": "",
+    "nationalities": "",
+    "undergrad_field": "",
+    "undergrad_institution": "",
+    "masters_field": "",
+    "masters_institution": "",
+    "phd_field": "",
+    "phd_institution": "",
+    "phd_year": "",
+    "current_title": "",
+    "current_institution": "",
+    "current_country": "",
+    "current_sector": "",
+    "primary_disciplines": "",
+    "confidence": "",
+    "source_urls": ""
+  }
+}

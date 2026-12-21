@@ -1,0 +1,49 @@
+﻿journal,rank,term,tfidf
+Big Data & Society,1,data,0.5631
+Big Data & Society,2,algorithmic,0.2174
+Big Data & Society,3,design,0.188
+Big Data & Society,4,systems,0.1742
+Big Data & Society,5,practices,0.1304
+Big Data & Society,6,work,0.1295
+Big Data & Society,7,trans,0.128
+Big Data & Society,8,social,0.1144
+Big Data & Society,9,legitimacy,0.1095
+Big Data & Society,10,algorithms,0.1079
+Big Data & Society,11,use,0.103
+Big Data & Society,12,research,0.096
+EPJ Data Science,1,data,0.2544
+EPJ Data Science,2,page,0.2364
+EPJ Data Science,3,community,0.2259
+EPJ Data Science,4,network,0.1878
+EPJ Data Science,5,time,0.1833
+EPJ Data Science,6,model,0.1721
+EPJ Data Science,7,science page,0.165
+EPJ Data Science,8,covid,0.1623
+EPJ Data Science,9,mobility,0.1549
+EPJ Data Science,10,science,0.1279
+EPJ Data Science,11,number,0.1242
+EPJ Data Science,12,data science,0.1175
+Journal of Computational Social Science,1,data,0.2182
+Journal of Computational Social Science,2,social science,0.2
+Journal of Computational Social Science,3,social,0.1953
+Journal of Computational Social Science,4,page,0.1945
+Journal of Computational Social Science,5,group,0.1888
+Journal of Computational Social Science,6,journal,0.1599
+Journal of Computational Social Science,7,misinformation,0.1579
+Journal of Computational Social Science,8,segregation,0.1555
+Journal of Computational Social Science,9,science,0.152
+Journal of Computational Social Science,10,computational,0.1405
+Journal of Computational Social Science,11,job,0.1272
+Journal of Computational Social Science,12,communities,0.1239
+Journal of Social Computing,1,influence,0.3273
+Journal of Social Computing,2,communication,0.3093
+Journal of Social Computing,3,methods,0.2879
+Journal of Social Computing,4,diffusion,0.2702
+Journal of Social Computing,5,research,0.2394
+Journal of Social Computing,6,user,0.1953
+Journal of Social Computing,7,computational,0.1895
+Journal of Social Computing,8,based,0.1596
+Journal of Social Computing,9,model,0.1539
+Journal of Social Computing,10,data,0.1439
+Journal of Social Computing,11,new computational,0.1378
+Journal of Social Computing,12,quantitative,0.1354

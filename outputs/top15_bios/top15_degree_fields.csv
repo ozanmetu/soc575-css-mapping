@@ -1,0 +1,42 @@
+﻿query_name,canonical_name,level,degree_title,discipline_or_field,secondary_field,institution,country,year,n_advisors
+Bruno Lepri,Bruno Lepri,other,Laurea Vecchio Ordinamento,Philosophy,,University of Bologna,Italy,2005.0,0
+Bruno Lepri,Bruno Lepri,phd,PhD,Computer Science,Artificial Intelligence,University of Trento,Italy,2009.0,0
+Emilio Ferrara,Emilio Ferrara,undergraduate,BSc,Computer Science,,University of Messina,Italy,2006.0,0
+Emilio Ferrara,Emilio Ferrara,masters,MSc,Computer Science,,University of Messina,Italy,2008.0,0
+Emilio Ferrara,Emilio Ferrara,phd,PhD,Machine Learning,Computer Science,University of Messina,Italy,2011.0,2
+Alex Pentland,Alex Paul Pentland,undergraduate,BGS,Mathematics,Statistics,University of Michigan,United States,1976.0,0
+Alex Pentland,Alex Paul Pentland,phd,PhD,Artificial Intelligence,Psychology,Massachusetts Institute of Technology (MIT),United States,1982.0,1
+Daniele Quercia,Daniele Quercia,masters,MSc,Computer Engineering,,Politecnico di Torino,Italy,2003.0,0
+Daniele Quercia,Daniele Quercia,other,MBA Technology Electives / MBA Technology Fellow,Business Administration,Technology,London Business School,United Kingdom,2009.0,0
+Daniele Quercia,Daniele Quercia,phd,PhD,Computer Science,,University College London (UCL),United Kingdom,2009.0,0
+Renaud Lambiotte,Renaud Lambiotte,masters,MS,Physics,,Université libre de Bruxelles,Belgium,,0
+Renaud Lambiotte,Renaud Lambiotte,phd,PhD,Physics,,Université libre de Bruxelles,Belgium,2004.0,1
+Filippo Menczer,Filippo Menczer,other,Laurea,Physics,,Sapienza University of Rome,Italy,1990.0,0
+Filippo Menczer,Filippo Menczer,phd,PhD,Computer Science,Cognitive Science,"University of California, San Diego",United States,1998.0,0
+Kathleen M. Carley,Kathleen Mary Carley,undergraduate,SB,Economics,,Massachusetts Institute of Technology (MIT),United States,1978.0,0
+Kathleen M. Carley,Kathleen Mary Carley,undergraduate,SB,Political Science,,Massachusetts Institute of Technology (MIT),United States,1978.0,0
+Kathleen M. Carley,Kathleen Mary Carley,phd,PhD,Sociology,,Harvard University,United States,1984.0,1
+Kathleen M. Carley,Kathleen Mary Carley,other,Honorary Doctorate (H.D.),,,University of Zurich,Switzerland,2019.0,0
+Kimmo K. Kaski,Kimmo K. Kaski,masters,MSc,Electrical Engineering,,Helsinki University of Technology (Teknillinen korkeakoulu),Finland,1973.0,0
+Kimmo K. Kaski,Kimmo K. Kaski,other,Licentiate in Technology,Electrical Engineering,,Helsinki University of Technology (Teknillinen korkeakoulu),Finland,1977.0,0
+Kimmo K. Kaski,Kimmo K. Kaski,phd,DPhil,Theoretical Physics,,University of Oxford,United Kingdom,1981.0,0
+David Garcia,David García Becerra,undergraduate,BS,Computer Engineering,Computer Science,Universidad Autónoma de Madrid,Spain,2007.0,0
+David Garcia,David García Becerra,masters,MS,Computer Science,Theory of Computation,ETH Zurich,Switzerland,2009.0,1
+David Garcia,David García Becerra,phd,Dr. sc. ETH Zurich (PhD),Systems Design,"Management, Technology, and Economics",ETH Zurich,Switzerland,2012.0,1
+David Garcia,David García Becerra,other,Habilitation (Venia Legendi),"Management, Technology, and Economics",,ETH Zurich,Switzerland,2018.0,0
+David Garcia,David García Becerra,other,Habilitation (Umhabilitierung),Computational Behavioral and Social Sciences,,Graz University of Technology (TU Graz),Austria,2022.0,0
+Mirco Musolesi,Mirco Musolesi,other,Laurea,Electronic Engineering,,University of Bologna,Italy,2002.0,0
+Mirco Musolesi,Mirco Musolesi,phd,PhD,Computer Science,,University College London (UCL),United Kingdom,2007.0,1
+Fujio Toriumi,Fujio Toriumi,undergraduate,BEng,Engineering,,Tokyo Institute of Technology,Japan,1999.0,0
+Fujio Toriumi,Fujio Toriumi,masters,MEng,Control Engineering,,Tokyo Institute of Technology,Japan,2001.0,0
+Fujio Toriumi,Fujio Toriumi,phd,PhD (Doctor of Engineering),Mechanical and Control Systems Engineering,Control Engineering,Tokyo Institute of Technology,Japan,2004.0,0
+Taha Yasseri,Taha Yasseri,masters,MSc,Physics,,Sharif University of Technology,Iran,,0
+Taha Yasseri,Taha Yasseri,phd,PhD,Theoretical Physics,Complex Systems,University of Göttingen,Germany,2010.0,1
+Christopher M. Danforth,Christopher M. Danforth,undergraduate,BS with Honors,Mathematics,Physics,Bates College,United States,2001.0,0
+Christopher M. Danforth,Christopher M. Danforth,masters,MS,Applied Mathematics and Scientific Computation,,"University of Maryland, College Park",United States,2004.0,0
+Christopher M. Danforth,Christopher M. Danforth,phd,PhD,Applied Mathematics and Scientific Computation,,"University of Maryland, College Park",United States,2006.0,2
+Leo Ferres,Leonardo Ferres,undergraduate,Licenciado,Computational Linguistics,,Universidad Nacional de San Juan,Argentina,1996.0,0
+Leo Ferres,Leonardo Ferres,phd,PhD,Cognitive Science,,Carleton University,Canada,2004.0,0
+Sune Lehmann,Sune Lehmann Jørgensen,undergraduate,BSc,Physics,,"Niels Bohr Institute, University of Copenhagen",Denmark,2000.0,1
+Sune Lehmann,Sune Lehmann Jørgensen,masters,MSc,Physics,,"Niels Bohr Institute, University of Copenhagen",Denmark,2003.0,1
+Sune Lehmann,Sune Lehmann Jørgensen,phd,PhD,Complex Networks,Informatics,Technical University of Denmark (DTU),Denmark,2007.0,3
